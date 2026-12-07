@@ -1,0 +1,7 @@
+python report_benchmark/benchmark.py --sortie report_sum_size --sum-size 5 --seuils global sigma
+python report_benchmark/benchmark.py --sortie report_sum_size --sum-size 7 --seuils global sigma
+python report_benchmark/benchmark.py --sortie report_sum_size --sum-size 9 --seuils global sigma
+python report_benchmark/benchmark.py --sortie report_sum_size --sum-size 11 --seuils global sigma
+python report_benchmark/benchmark.py --sortie report_sum_size --sum-size 13 --seuils global sigma
+python report_benchmark/benchmark.py --sortie report_sum_size --sum-size 15 --seuils global sigma
+python report_benchmark/benchmark.py --sortie report_sum_size --sum-size 17 --seuils global sigma

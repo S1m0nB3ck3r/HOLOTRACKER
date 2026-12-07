@@ -120,18 +120,18 @@ dy = cam_pix_size / cam_magnification
 dz = 0.5e-6
 distance_ini = 0.0          # distance de propagation du premier plan, en metres
 filtre_passe_haut = 15      # filtre spectral, en pixels de la transformee
-filtre_passe_bas = 125
+filtre_passe_bas = 0        # 0 = pas de passe-bas: passe-haut seul, comme le GUI
 
 # --------------------------------------------------------------- critere de focus
 # Memes defauts que le GUI (core.__init__). A K egal, SUM_OF_VARIANCE detecte environ deux
 # fois plus d'objets que TENEGRAD: le critere et le K vont ensemble.
 type_focus = Focus_type.SUM_OF_VARIANCE
-sum_size = 15
+sum_size = 9                # 1,6 um, la taille d'une bacterie sur l'image (0,175 um/pixel)
 
 # --------------------------------------------------------------- seuil
-# Seuil local par mailles, par mediane et MAD. K = 20 est l'optimum mesure en simulation;
-# l'optimum est plat de 20 a 25 (F1 0,939 dans les deux cas).
-nb_StdVar_threshold = 20.0
+# Seuil local par mailles, par mediane et MAD. K = 25 est le meilleur K unique mesure en
+# simulation, de 10 a 500 bacteries par hologramme (F1 moyen 0,972).
+nb_StdVar_threshold = 25.0
 maille_xy = 64              # 11,2 um avec un pixel de 0,175 um
 maille_z = 25               # 12,5 um avec un pas de 0,5 um
 # pas_z et pas_xy sous-echantillonnent la maille avant les deux tris, et doivent diviser

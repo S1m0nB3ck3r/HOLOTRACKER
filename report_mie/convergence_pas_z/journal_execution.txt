@@ -1,0 +1,95 @@
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d0.8_pas0.5_ 20.0 fait
+n = 1.354  d = 0.8  zc = 20    pas = 0.5    corr 0.9861  contraste 0.957  pic BPM - Mie -0.008 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d0.8_pas0.25_ 20.0 fait
+n = 1.354  d = 0.8  zc = 20    pas = 0.25   corr 0.9957  contraste 1.111  pic BPM - Mie -0.004 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d0.8_pas0.125_ 20.0 fait
+n = 1.354  d = 0.8  zc = 20    pas = 0.125  corr 0.9961  contraste 1.070  pic BPM - Mie -0.006 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d0.8_pas0.5_ 20.2 fait
+n = 1.354  d = 0.8  zc = 20.2  pas = 0.5    corr 0.9878  contraste 1.204  pic BPM - Mie +0.102 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d0.8_pas0.25_ 20.2 fait
+n = 1.354  d = 0.8  zc = 20.2  pas = 0.25   corr 0.9925  contraste 1.082  pic BPM - Mie +0.080 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d0.8_pas0.125_ 20.2 fait
+n = 1.354  d = 0.8  zc = 20.2  pas = 0.125  corr 0.9964  contraste 1.027  pic BPM - Mie -0.013 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d1.5_pas0.5_ 20.0 fait
+n = 1.354  d = 1.5  zc = 20    pas = 0.5    corr 0.9937  contraste 1.038  pic BPM - Mie +0.028 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d1.5_pas0.25_ 20.0 fait
+n = 1.354  d = 1.5  zc = 20    pas = 0.25   corr 0.9980  contraste 0.968  pic BPM - Mie -0.005 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d1.5_pas0.125_ 20.0 fait
+n = 1.354  d = 1.5  zc = 20    pas = 0.125  corr 0.9985  contraste 0.978  pic BPM - Mie +0.005 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d1.5_pas0.5_ 20.2 fait
+n = 1.354  d = 1.5  zc = 20.2  pas = 0.5    corr 0.9838  contraste 0.931  pic BPM - Mie -0.388 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d1.5_pas0.25_ 20.2 fait
+n = 1.354  d = 1.5  zc = 20.2  pas = 0.25   corr 0.9978  contraste 0.999  pic BPM - Mie -0.038 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.354_d1.5_pas0.125_ 20.2 fait
+n = 1.354  d = 1.5  zc = 20.2  pas = 0.125  corr 0.9985  contraste 1.000  pic BPM - Mie +0.311 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.58_d1.9_pas0.5_ 20.0 fait
+n = 1.58   d = 1.9  zc = 20    pas = 0.5    corr 0.9613  contraste 1.068  pic BPM - Mie +0.009 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.58_d1.9_pas0.25_ 20.0 fait
+n = 1.58   d = 1.9  zc = 20    pas = 0.25   corr 0.9903  contraste 1.019  pic BPM - Mie +0.050 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.58_d1.9_pas0.125_ 20.0 fait
+n = 1.58   d = 1.9  zc = 20    pas = 0.125  corr 0.9924  contraste 1.009  pic BPM - Mie +0.046 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.58_d1.9_pas0.5_ 20.2 fait
+n = 1.58   d = 1.9  zc = 20.2  pas = 0.5    corr 0.9705  contraste 0.922  pic BPM - Mie +0.304 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.58_d1.9_pas0.25_ 20.2 fait
+n = 1.58   d = 1.9  zc = 20.2  pas = 0.25   corr 0.9856  contraste 1.023  pic BPM - Mie +0.240 um
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+BPM n1.58_d1.9_pas0.125_ 20.2 fait
+n = 1.58   d = 1.9  zc = 20.2  pas = 0.125  corr 0.9931  contraste 1.018  pic BPM - Mie +0.199 um
+ indice  diametre_um  zc_um  pas_um  correlation  ecart_relatif  rapport_contraste  pic_ez_bpm_um  pic_ez_mie_um  pic_dz_bpm_moins_mie_um
+  1.354          0.8   20.0   0.500        0.986          0.216              0.957         -0.073         -0.065                   -0.008
+  1.354          0.8   20.0   0.250        0.996          0.118              1.111         -0.069         -0.065                   -0.004
+  1.354          0.8   20.0   0.125        0.996          0.095              1.070         -0.071         -0.065                   -0.006
+  1.354          0.8   20.2   0.500        0.988          0.293              1.204          0.027         -0.075                    0.102
+  1.354          0.8   20.2   0.250        0.992          0.130              1.082          0.005         -0.075                    0.080
+  1.354          0.8   20.2   0.125        0.996          0.087              1.027         -0.089         -0.075                   -0.013
+  1.354          1.5   20.0   0.500        0.994          0.126              1.038         -0.540         -0.568                    0.028
+  1.354          1.5   20.0   0.250        0.998          0.085              0.968         -0.573         -0.568                   -0.005
+  1.354          1.5   20.0   0.125        0.999          0.062              0.978         -0.563         -0.568                    0.005
+  1.354          1.5   20.2   0.500        0.984          0.188              0.931         -1.081         -0.693                   -0.388
+  1.354          1.5   20.2   0.250        0.998          0.067              0.999         -0.731         -0.693                   -0.038
+  1.354          1.5   20.2   0.125        0.999          0.055              1.000         -0.382         -0.693                    0.311
+  1.580          1.9   20.0   0.500        0.961          0.286              1.068         -2.300         -2.309                    0.009
+  1.580          1.9   20.0   0.250        0.990          0.141              1.019         -2.259         -2.309                    0.050
+  1.580          1.9   20.0   0.125        0.992          0.125              1.009         -2.263         -2.309                    0.046
+  1.580          1.9   20.2   0.500        0.970          0.241              0.922         -2.075         -2.380                    0.304
+  1.580          1.9   20.2   0.250        0.986          0.172              1.023         -2.140         -2.380                    0.240
+  1.580          1.9   20.2   0.125        0.993          0.120              1.018         -2.180         -2.380                    0.199
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_mie\convergence_pas_z
+exit 0

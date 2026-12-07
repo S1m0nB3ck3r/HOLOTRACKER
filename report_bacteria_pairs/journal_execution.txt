@@ -1,0 +1,131 @@
+6121 hologrammes, local MAD K = 25, SUM_OF_VARIANCE sum_size 9, passe-haut 15
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+   100 / 6121 hologrammes, 0.58 s par hologramme, reste 59 min
+   200 / 6121 hologrammes, 0.58 s par hologramme, reste 57 min
+   300 / 6121 hologrammes, 0.58 s par hologramme, reste 56 min
+   400 / 6121 hologrammes, 0.58 s par hologramme, reste 55 min
+   500 / 6121 hologrammes, 0.58 s par hologramme, reste 54 min
+   600 / 6121 hologrammes, 0.58 s par hologramme, reste 53 min
+   700 / 6121 hologrammes, 0.58 s par hologramme, reste 52 min
+   800 / 6121 hologrammes, 0.58 s par hologramme, reste 51 min
+   900 / 6121 hologrammes, 0.58 s par hologramme, reste 50 min
+   1000 / 6121 hologrammes, 0.58 s par hologramme, reste 49 min
+   1100 / 6121 hologrammes, 0.58 s par hologramme, reste 48 min
+   1200 / 6121 hologrammes, 0.58 s par hologramme, reste 47 min
+   1300 / 6121 hologrammes, 0.58 s par hologramme, reste 46 min
+   1400 / 6121 hologrammes, 0.58 s par hologramme, reste 45 min
+   1500 / 6121 hologrammes, 0.58 s par hologramme, reste 45 min
+   1600 / 6121 hologrammes, 0.58 s par hologramme, reste 44 min
+   1700 / 6121 hologrammes, 0.58 s par hologramme, reste 43 min
+   1800 / 6121 hologrammes, 0.58 s par hologramme, reste 42 min
+   1900 / 6121 hologrammes, 0.58 s par hologramme, reste 41 min
+   2000 / 6121 hologrammes, 0.58 s par hologramme, reste 40 min
+   2100 / 6121 hologrammes, 0.58 s par hologramme, reste 39 min
+   2200 / 6121 hologrammes, 0.58 s par hologramme, reste 38 min
+   2300 / 6121 hologrammes, 0.58 s par hologramme, reste 37 min
+   2400 / 6121 hologrammes, 0.58 s par hologramme, reste 36 min
+   2500 / 6121 hologrammes, 0.58 s par hologramme, reste 35 min
+   2600 / 6121 hologrammes, 0.58 s par hologramme, reste 34 min
+   2700 / 6121 hologrammes, 0.58 s par hologramme, reste 33 min
+   2800 / 6121 hologrammes, 0.58 s par hologramme, reste 32 min
+   2900 / 6121 hologrammes, 0.58 s par hologramme, reste 31 min
+   3000 / 6121 hologrammes, 0.58 s par hologramme, reste 30 min
+   3100 / 6121 hologrammes, 0.58 s par hologramme, reste 29 min
+   3200 / 6121 hologrammes, 0.58 s par hologramme, reste 28 min
+   3300 / 6121 hologrammes, 0.58 s par hologramme, reste 27 min
+   3400 / 6121 hologrammes, 0.58 s par hologramme, reste 26 min
+   3500 / 6121 hologrammes, 0.58 s par hologramme, reste 25 min
+   3600 / 6121 hologrammes, 0.58 s par hologramme, reste 24 min
+   3700 / 6121 hologrammes, 0.58 s par hologramme, reste 23 min
+   3800 / 6121 hologrammes, 0.58 s par hologramme, reste 22 min
+   3900 / 6121 hologrammes, 0.58 s par hologramme, reste 21 min
+   4000 / 6121 hologrammes, 0.58 s par hologramme, reste 21 min
+   4100 / 6121 hologrammes, 0.58 s par hologramme, reste 20 min
+   4200 / 6121 hologrammes, 0.58 s par hologramme, reste 19 min
+   4300 / 6121 hologrammes, 0.58 s par hologramme, reste 18 min
+   4400 / 6121 hologrammes, 0.58 s par hologramme, reste 17 min
+   4500 / 6121 hologrammes, 0.58 s par hologramme, reste 16 min
+   4600 / 6121 hologrammes, 0.58 s par hologramme, reste 15 min
+   4700 / 6121 hologrammes, 0.58 s par hologramme, reste 14 min
+   4800 / 6121 hologrammes, 0.58 s par hologramme, reste 13 min
+   4900 / 6121 hologrammes, 0.58 s par hologramme, reste 12 min
+   5000 / 6121 hologrammes, 0.58 s par hologramme, reste 11 min
+   5100 / 6121 hologrammes, 0.58 s par hologramme, reste 10 min
+   5200 / 6121 hologrammes, 0.58 s par hologramme, reste 9 min
+   5300 / 6121 hologrammes, 0.58 s par hologramme, reste 8 min
+   5400 / 6121 hologrammes, 0.58 s par hologramme, reste 7 min
+   5500 / 6121 hologrammes, 0.58 s par hologramme, reste 6 min
+   5600 / 6121 hologrammes, 0.58 s par hologramme, reste 5 min
+   5700 / 6121 hologrammes, 0.58 s par hologramme, reste 4 min
+   5800 / 6121 hologrammes, 0.58 s par hologramme, reste 3 min
+   5900 / 6121 hologrammes, 0.58 s par hologramme, reste 2 min
+   6000 / 6121 hologrammes, 0.58 s par hologramme, reste 1 min
+   6100 / 6121 hologrammes, 0.58 s par hologramme, reste 0 min
+   6121 / 6121 hologrammes, 0.58 s par hologramme, reste 0 min
+
+Temoins SINGLE (un objet seul, 10 hologrammes par classe)
+                   classe  n  detectes  fragmentes  fausses_hors_boite  ex_moy_um  ey_moy_um  ez_moy_um  ex_std_um  ey_std_um  ez_std_um  voxels  fwhm_x_um  fwhm_y_um  fwhm_z_um
+couchees_perpendiculaires 10        10           0                   0     -0.006      0.001     -0.085      0.011      0.006      0.084  1968.0      1.586      1.623      1.975
+           couchees_axe_X 10        10           0                   0      0.000     -0.005     -0.075      0.011      0.006      0.057  1976.5      1.621      1.585      1.882
+                   debout 10        10           0                   0     -0.003      0.003     -0.069      0.007      0.005      0.041  1765.0      1.583      1.582      1.905
+               aleatoires 10        10           0                   0     -0.003     -0.002     -0.061      0.008      0.008      0.032  1878.0      1.592      1.587      2.136
+                   billes 10        10           4                   0     -0.002     -0.003     -0.658      0.003      0.004      0.037  8317.5      1.593      1.595      7.510
+
+d50 et d90 (um), centre a centre puis entre surfaces; '<=' : deja atteint a la plus petite distance generee
+   aleatoires                 alpha   0  d50     5.50 ( 4.33)   d90     6.50 ( 5.33)
+   aleatoires                 alpha  15  d50     5.83 ( 4.66)   d90     6.75 ( 5.60)
+   aleatoires                 alpha  30  d50     6.62 ( 5.51)   d90     7.50 ( 6.39)
+   aleatoires                 alpha  45  d50     7.67 ( 6.50)   d90     9.33 ( 8.17)
+   aleatoires                 alpha  60  d50    12.00 (10.87)   d90    14.40 (13.25)
+   aleatoires                 alpha  75  d50    15.00 (13.84)   d90    19.00 (17.87)
+   aleatoires                 alpha  90  d50  > 20.00 (18.84)   d90  > 20.00 (18.84)
+   billes                     alpha   0  d50     8.89 ( 6.89)   d90  > 20.00 (18.00)
+   billes                     alpha  15  d50  > 20.00 (18.00)   d90  > 20.00 (18.00)
+   billes                     alpha  30  d50     8.86 ( 6.86)   d90    10.00 ( 8.00)
+   billes                     alpha  45  d50     6.62 ( 4.62)   d90  > 20.00 (18.00)
+   billes                     alpha  60  d50     9.20 ( 7.20)   d90    17.50 (15.50)
+   billes                     alpha  75  d50    17.50 (15.50)   d90    19.50 (17.50)
+   billes                     alpha  90  d50  > 20.00 (18.00)   d90  > 20.00 (18.00)
+   couchees_axe_X             alpha   0  d50     3.75 ( 2.25)   d90     4.50 ( 3.00)
+   couchees_axe_X             alpha  15  d50     3.83 ( 2.36)   d90     4.67 ( 3.19)
+   couchees_axe_X             alpha  30  d50     4.44 ( 3.05)   d90     4.89 ( 3.50)
+   couchees_axe_X             alpha  45  d50     5.17 ( 3.90)   d90     5.83 ( 4.56)
+   couchees_axe_X             alpha  60  d50     6.00 ( 4.88)   d90     9.00 ( 7.87)
+   couchees_axe_X             alpha  75  d50    10.57 ( 9.61)   d90    11.71 (10.75)
+   couchees_axe_X             alpha  90  d50  > 20.00 (19.20)   d90  > 20.00 (19.20)
+   couchees_perpendiculaires  alpha   0  d50     6.50 ( 5.70)   d90     6.90 ( 6.10)
+   couchees_perpendiculaires  alpha  15  d50     6.56 ( 5.76)   d90     7.00 ( 6.20)
+   couchees_perpendiculaires  alpha  30  d50     7.56 ( 6.76)   d90     8.00 ( 7.20)
+   couchees_perpendiculaires  alpha  45  d50     9.00 ( 8.20)   d90     9.80 ( 9.00)
+   couchees_perpendiculaires  alpha  60  d50    13.12 (12.33)   d90    14.62 (13.82)
+   couchees_perpendiculaires  alpha  75  d50    20.00 (19.20)   d90  > 20.00 (19.20)
+   couchees_perpendiculaires  alpha  90  d50  > 20.00 (19.20)   d90  > 20.00 (19.20)
+   debout                     alpha   0  d50     6.44 ( 5.64)   d90     6.89 ( 6.09)
+   debout                     alpha  15  d50     6.29 ( 5.34)   d90     6.86 ( 5.91)
+   debout                     alpha  30  d50     6.71 ( 5.59)   d90     7.67 ( 6.54)
+   debout                     alpha  45  d50     8.89 ( 7.61)   d90     9.78 ( 8.50)
+   debout                     alpha  60  d50    11.25 ( 9.85)   d90    13.50 (12.10)
+   debout                     alpha  75  d50    16.88 (15.40)   d90    19.38 (17.90)
+   debout                     alpha  90  d50  > 20.00 (18.50)   d90  > 20.00 (18.50)
+
+Fausses detections hors de la boite: 1118 sur 6121 hologrammes
+Repartition des categories, toutes paires:
+categorie                  0  1 (fusion)  2 resolue  2 mal placees   >2
+classe                                                                 
+aleatoires                 0         673        307             52  229
+billes                     0         423        228            136  333
+couchees_axe_X             0         416        454             31  279
+couchees_perpendiculaires  0         712        273             89  256
+debout                     0         559        299             74  248
+
+Paires fusionnees: voxels de la composante / voxels d'un objet seul (mediane), par classe et alpha
+angle_deg                  0.0   15.0  30.0  45.0  60.0  75.0  90.0
+classe                                                             
+aleatoires                 3.71  3.43  3.00  2.81  2.54  2.22  2.26
+billes                     3.01  3.04  2.86  2.84  2.67  2.26  2.17
+couchees_axe_X              NaN   NaN  1.61  1.72  1.79  1.89  2.00
+couchees_perpendiculaires  3.86  3.86  3.45  2.81  2.31  2.18  2.01
+debout                     5.05  5.35  5.04  4.12  3.27  3.12  3.14
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_bacteria_pairs\resultats_K25

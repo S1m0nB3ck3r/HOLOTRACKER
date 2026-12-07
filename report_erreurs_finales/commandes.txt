@@ -1,0 +1,2 @@
+python report_benchmark/benchmark.py --sortie report_erreurs_finales --sum-size 11 --seuils local MAD --K 25
+python report_benchmark/benchmark.py --sortie report_erreurs_finales --sum-size 9 --seuils local MAD --K 25

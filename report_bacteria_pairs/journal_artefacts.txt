@@ -1,0 +1,62 @@
+Temoins SINGLE: franges / fantomes
+                           franges  fantomes
+classe                                      
+aleatoires                       0         0
+billes                           4         0
+couchees_axe_X                   0         0
+couchees_perpendiculaires        0         0
+debout                           0         0
+
+Plus grande distance d (um) ou l'on observe encore l'artefact, et nombre d'hologrammes concernes (sur ~190 par classe et alpha)
+                   classe  angle_deg  franges_d_max_um  franges_d_disparition_um  franges_hologrammes  fantomes_d_max_um  fantomes_d_disparition_um  fantomes_hologrammes  hologrammes
+               aleatoires        0.0               6.0                       7.0                   50                5.0                        6.0                    25          180
+               aleatoires       15.0               6.0                       7.0                   41                5.0                        6.0                    27          180
+               aleatoires       30.0               7.0                       8.0                   48                6.0                        7.0                    18          180
+               aleatoires       45.0               8.0                      10.0                   39                7.0                        8.0                    11          180
+               aleatoires       60.0              12.0                      15.0                   44               10.0                        NaN                     1          180
+               aleatoires       75.0              15.0                      20.0                   26                NaN                        NaN                     0          180
+               aleatoires       90.0              20.0                      20.0                   18               20.0                       20.0                     5          181
+                   billes        0.0              20.0                      20.0                   78                8.0                       10.0                    40          160
+                   billes       15.0              20.0                      20.0                   98                8.0                       10.0                    40          160
+                   billes       30.0              20.0                      12.0                   80               10.0                       12.0                    39          160
+                   billes       45.0              20.0                      20.0                   95               12.0                       15.0                    30          160
+                   billes       60.0              20.0                      20.0                  101               15.0                       20.0                    18          160
+                   billes       75.0              20.0                      20.0                   86               15.0                       20.0                    10          160
+                   billes       90.0              20.0                      20.0                   76                3.0                        3.5                    55          160
+           couchees_axe_X        0.0               4.0                       5.0                   56                3.0                        3.0                    17          150
+           couchees_axe_X       15.0              20.0                       5.0                   60                2.5                        3.0                    19          150
+           couchees_axe_X       30.0               4.0                       5.0                   62                3.5                        3.5                    16          160
+           couchees_axe_X       45.0               8.0                       6.0                   46                3.0                        3.5                     8          170
+           couchees_axe_X       60.0               8.0                      10.0                   33                4.0                        NaN                     1          180
+           couchees_axe_X       75.0              10.0                      12.0                   18                NaN                        NaN                     0          180
+           couchees_axe_X       90.0              20.0                      20.0                   18               20.0                       20.0                    10          190
+couchees_perpendiculaires        0.0               6.0                       7.0                   52                5.0                        6.0                    27          190
+couchees_perpendiculaires       15.0               7.0                       7.0                   52                6.0                        7.0                    19          190
+couchees_perpendiculaires       30.0               8.0                       8.0                   53                6.0                        7.0                    15          190
+couchees_perpendiculaires       45.0               8.0                      10.0                   53                8.0                       10.0                    13          190
+couchees_perpendiculaires       60.0              12.0                      15.0                   54               10.0                       12.0                     8          190
+couchees_perpendiculaires       75.0              20.0                      20.0                   39                NaN                        NaN                     0          190
+couchees_perpendiculaires       90.0              20.0                      20.0                   18               20.0                       20.0                    10          190
+                   debout        0.0               6.0                       7.0                   51                5.0                        6.0                    34          190
+                   debout       15.0               6.0                       7.0                   48                5.0                        6.0                    25          180
+                   debout       30.0               7.0                       8.0                   49                6.0                        7.0                    18          180
+                   debout       45.0               8.0                      10.0                   55                7.0                        8.0                    12          170
+                   debout       60.0              12.0                      15.0                   52               10.0                       12.0                     2          160
+                   debout       75.0              15.0                      20.0                   27               12.0                       15.0                     4          150
+                   debout       90.0              20.0                      20.0                   18               20.0                       20.0                     4          150
+   debout/SINGLE rep 0 : 1 detections, 0 artefacts
+   debout/angle_90/d_05.00um rep 8 : 1 detections, 0 artefacts
+   debout/angle_90/d_10.00um rep 8 : 1 detections, 0 artefacts
+   debout/angle_90/d_15.00um rep 8 : 2 detections, 1 artefacts
+   debout/angle_90/d_20.00um rep 8 : 17 detections, 15 artefacts
+   couchees_perpendiculaires/angle_00/d_03.00um rep 0 : 2 detections, 1 artefacts
+   couchees_perpendiculaires/angle_00/d_05.00um rep 0 : 10 detections, 8 artefacts
+   couchees_perpendiculaires/angle_00/d_06.00um rep 0 : 11 detections, 9 artefacts
+   couchees_perpendiculaires/angle_00/d_07.00um rep 0 : 2 detections, 0 artefacts
+   couchees_perpendiculaires/angle_00/d_08.00um rep 0 : 2 detections, 0 artefacts
+   debout/angle_90/d_15.00um rep 5 : 6 detections, 4 artefacts
+   couchees_perpendiculaires/angle_15/d_03.50um rep 8 : 7 detections, 5 artefacts
+   aleatoires/angle_00/d_03.50um rep 8 : 5 detections, 3 artefacts
+   couchees_axe_X/angle_90/d_20.00um rep 0 : 7 detections, 5 artefacts
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_bacteria_pairs\resultats_K25

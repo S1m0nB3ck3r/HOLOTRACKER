@@ -1,0 +1,66 @@
+
+Temoins SINGLE (un objet seul, 10 hologrammes par classe)
+                   classe  n  detectes  fragmentes  fausses_hors_boite  ex_moy_um  ey_moy_um  ez_moy_um  ex_std_um  ey_std_um  ez_std_um  voxels  fwhm_x_um  fwhm_y_um  fwhm_z_um
+couchees_perpendiculaires 10        10           0                   0     -0.006      0.001     -0.085      0.011      0.006      0.084  1968.0      1.586      1.623      1.975
+           couchees_axe_X 10        10           0                   0      0.000     -0.005     -0.075      0.011      0.006      0.057  1976.5      1.621      1.585      1.882
+                   debout 10        10           0                   0     -0.003      0.003     -0.069      0.007      0.005      0.041  1765.0      1.583      1.582      1.905
+               aleatoires 10        10           0                   0     -0.003     -0.002     -0.061      0.008      0.008      0.032  1878.0      1.592      1.587      2.136
+                   billes 10        10           0                   0     -0.002     -0.003     -0.658      0.003      0.004      0.037  8317.5      1.593      1.595      7.510
+
+d50 et d90 (um), centre a centre puis entre surfaces; '<=' : deja atteint a la plus petite distance generee
+   aleatoires                 alpha   0  d50     4.67 ( 3.49)   d90     5.67 ( 4.50)
+   aleatoires                 alpha  15  d50     5.17 ( 4.00)   d90     5.83 ( 4.66)
+   aleatoires                 alpha  30  d50     5.62 ( 4.47)   d90     6.50 ( 5.38)
+   aleatoires                 alpha  45  d50     6.33 ( 5.24)   d90     7.67 ( 6.50)
+   aleatoires                 alpha  60  d50     5.50 ( 4.31)   d90     5.90 ( 4.69)
+   aleatoires                 alpha  75  d50    11.33 (10.21)   d90    14.25 (13.09)
+   aleatoires                 alpha  90  d50    20.00 (18.84)   d90  > 20.00 (18.84)
+   billes                     alpha   0  d50     5.62 ( 3.63)   d90     6.50 ( 4.50)
+   billes                     alpha  15  d50     5.50 ( 3.50)   d90     5.90 ( 3.90)
+   billes                     alpha  30  d50     6.29 ( 4.29)   d90     6.86 ( 4.86)
+   billes                     alpha  45  d50     6.50 ( 4.50)   d90     6.90 ( 4.90)
+   billes                     alpha  60  d50     8.89 ( 6.89)   d90    14.25 (12.25)
+   billes                     alpha  75  d50    17.50 (15.50)   d90    19.50 (17.50)
+   billes                     alpha  90  d50  > 20.00 (18.00)   d90  > 20.00 (18.00)
+   couchees_axe_X             alpha   0  d50     3.14 ( 1.64)   d90     3.43 ( 1.93)
+   couchees_axe_X             alpha  15  d50     3.22 ( 1.75)   d90     3.44 ( 1.97)
+   couchees_axe_X             alpha  30  d50     3.28 ( 1.89)   d90     3.50 ( 2.11)
+   couchees_axe_X             alpha  45  d50     3.75 ( 2.49)   d90     3.95 ( 2.69)
+   couchees_axe_X             alpha  60  d50     5.50 ( 4.39)   d90     5.90 ( 4.78)
+   couchees_axe_X             alpha  75  d50     7.56 ( 6.61)   d90     8.00 ( 7.05)
+   couchees_axe_X             alpha  90  d50  > 20.00 (19.20)   d90  > 20.00 (19.20)
+   couchees_perpendiculaires  alpha   0  d50     5.50 ( 4.70)   d90     5.90 ( 5.10)
+   couchees_perpendiculaires  alpha  15  d50     5.83 ( 5.03)   d90     6.75 ( 5.95)
+   couchees_perpendiculaires  alpha  30  d50     6.50 ( 5.70)   d90     6.90 ( 6.10)
+   couchees_perpendiculaires  alpha  45  d50     8.33 ( 7.53)   d90     9.67 ( 8.87)
+   couchees_perpendiculaires  alpha  60  d50    10.75 ( 9.95)   d90    11.75 (10.95)
+   couchees_perpendiculaires  alpha  75  d50    12.50 (11.70)   d90    14.50 (13.70)
+   couchees_perpendiculaires  alpha  90  d50  > 20.00 (19.20)   d90  > 20.00 (19.20)
+   debout                     alpha   0  d50     5.50 ( 4.70)   d90     5.90 ( 5.10)
+   debout                     alpha  15  d50     5.50 ( 4.56)   d90     5.90 ( 4.96)
+   debout                     alpha  30  d50     6.38 ( 5.26)   d90     6.88 ( 5.75)
+   debout                     alpha  45  d50     7.50 ( 6.22)   d90     7.90 ( 6.62)
+   debout                     alpha  60  d50     4.71 ( 3.32)   d90    11.00 ( 9.60)
+   debout                     alpha  75  d50    13.50 (12.03)   d90    14.70 (13.23)
+   debout                     alpha  90  d50    18.57 (17.07)   d90  > 20.00 (18.50)
+
+Fausses detections hors de la boite: 320 sur 6121 hologrammes
+Repartition des categories, toutes paires:
+categorie                  0  1 (fusion)  2 resolue  2 mal placees  >2
+classe                                                                
+aleatoires                 0         766        408              5  82
+billes                     0         796        308              9   7
+couchees_axe_X             0         584        527             54  15
+couchees_perpendiculaires  0         853        387              2  88
+debout                     0         688        398              3  91
+
+Paires fusionnees: voxels de la composante / voxels d'un objet seul (mediane), par classe et alpha
+angle_deg                  0.0   15.0  30.0  45.0  60.0  75.0  90.0
+classe                                                             
+aleatoires                 3.95  3.61  3.15  3.14  2.55  2.36  2.36
+billes                     2.95  2.77  2.68  2.34  2.10  2.20  2.01
+couchees_axe_X             1.78  1.79  1.62  1.72  1.79  1.91  2.19
+couchees_perpendiculaires  4.03  3.86  3.50  3.04  2.48  2.31  2.21
+debout                     5.31  5.46  4.82  4.42  3.72  3.19  3.48
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_bacteria_pairs\resultats_K25\min_voxels_200

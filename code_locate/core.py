@@ -90,8 +90,10 @@ class HoloTrackerCore:
         self.cleaning_type = "subtraction"
         
         # Filtering parameters
+        # Passe-haut seul: le passe-bas reduisait l'ouverture numerique utile sans rien gagner
+        # (benchmark du 2026-12-04, report_benchmark).
         self.high_pass = 15
-        self.low_pass = 125
+        self.low_pass = 0
         
         # Focus parameters
         # SUM_OF_VARIANCE plutot que TENEGRAD: sur bacteries en batonnet, le simulateur
@@ -99,17 +101,20 @@ class HoloTrackerCore:
         # +/-0.13 um contre +/-0.36, et 85% des bacteries couchees retrouvees contre 70%.
         # Il n'est pas plus couteux (253 a 371 ms contre 383 ms pour 1024x1024x200 plans).
         self.focus_type = "SUM_OF_VARIANCE"
-        self.sum_size = 15
+        # 9 pixels = 1,6 um, la taille d'une bacterie sur l'image (pixel camera 7 um, x40, soit
+        # 0,175 um au plan objet). Teste de 5 a 17: le F1 est maximal a 9 et 11, et 9 donne la
+        # meilleure localisation (report_sum_size, report_benchmark).
+        self.sum_size = 9
         
         # Thresholding and detection parameters
-        # K du seuil LOCAL (mode "local MAD"), mesure comme optimal entre 20 et 25 sur
-        # hologrammes simules, de 5 a 200 bacteries. Le facteur 1,4826 du MAD le ramene a
-        # l'echelle d'un ecart-type, donc ce K garde l'ordre de grandeur de l'ancien.
-        # En mode "global", le meilleur K mesure est 15, et il depend de la densite: 20 a
-        # 5 bacteries, 10 a 200. C'est precisement ce defaut que le seuil local corrige.
-        # A recaler sur chaque film: les K simules le sont avec un filtre 15-250, le defaut
-        # ici est 15-125.
-        self.nb_StdVar_threshold = 20.0
+        # K du seuil LOCAL (mode "local MAD"): 25 est le meilleur K unique mesure sur les
+        # hologrammes simules de N = 10 a 500 bacteries (F1 moyen 0,972, contre 0,979 avec un
+        # K optimise pour chaque densite), avec SUM_OF_VARIANCE, sum_size 9 et le passe-haut
+        # seul (report_benchmark, 2026-12-04). Le facteur 1,4826 du MAD le ramene
+        # a l'echelle d'un ecart-type.
+        # En mode "global", le meilleur K unique est 15, et il depend de la densite: c'est
+        # precisement ce defaut que le seuil local corrige.
+        self.nb_StdVar_threshold = 25.0
         self.connectivity = 26
         self.min_voxel = 0
         self.max_voxel = 0
@@ -461,8 +466,11 @@ class HoloTrackerCore:
 
                 else:  # division (default)
                     
-                    self.h_cleaned_holo = self.h_raw_holo.astype(np.float64) / (self.h_mean_holo + 1e-10)
-                    self.h_cleaned_holo = np.power(self.h_cleaned_holo, 0.8).astype(np.float32)  # Limit extreme values
+                    # Division simple, sans autre transformation: c'est le nettoyage decrit
+                    # dans la publication et celui des benchmarks. Une puissance 0,8, jamais
+                    # evaluee, y etait appliquee jusqu'au 2026-12-04.
+                    self.h_cleaned_holo = (self.h_raw_holo.astype(np.float64)
+                                           / (self.h_mean_holo + 1e-10)).astype(np.float32)
 
             else:
                 self.h_cleaned_holo = self.h_raw_holo.copy()

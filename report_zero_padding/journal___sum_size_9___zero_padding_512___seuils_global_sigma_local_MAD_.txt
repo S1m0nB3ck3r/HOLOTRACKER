@@ -1,0 +1,122 @@
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 0.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 512 px, SUM_OF_VARIANCE sum_size 9, mailles 25 x 64 x 64, seuils ['global sigma', 'local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0]
+   N = 10 hologramme 0 fait
+   N = 10 hologramme 1 fait
+   N = 10 hologramme 2 fait
+   N = 10 hologramme 3 fait
+   N = 10 hologramme 4 fait
+   N = 10 hologramme 5 fait
+   N = 10 hologramme 6 fait
+   N = 10 hologramme 7 fait
+   N = 10 hologramme 8 fait
+   N = 10 hologramme 9 fait
+   N = 20 hologramme 0 fait
+   N = 20 hologramme 1 fait
+   N = 20 hologramme 2 fait
+   N = 20 hologramme 3 fait
+   N = 20 hologramme 4 fait
+   N = 20 hologramme 5 fait
+   N = 20 hologramme 6 fait
+   N = 20 hologramme 7 fait
+   N = 20 hologramme 8 fait
+   N = 20 hologramme 9 fait
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+   N = 300 hologramme 0 fait
+   N = 300 hologramme 1 fait
+   N = 300 hologramme 2 fait
+   N = 300 hologramme 3 fait
+   N = 300 hologramme 4 fait
+   N = 300 hologramme 5 fait
+   N = 300 hologramme 6 fait
+   N = 300 hologramme 7 fait
+   N = 300 hologramme 8 fait
+   N = 300 hologramme 9 fait
+   N = 400 hologramme 0 fait
+   N = 400 hologramme 1 fait
+   N = 400 hologramme 2 fait
+   N = 400 hologramme 3 fait
+   N = 400 hologramme 4 fait
+   N = 400 hologramme 5 fait
+   N = 400 hologramme 6 fait
+   N = 400 hologramme 7 fait
+   N = 400 hologramme 8 fait
+   N = 400 hologramme 9 fait
+   N = 500 hologramme 0 fait
+   N = 500 hologramme 1 fait
+   N = 500 hologramme 2 fait
+   N = 500 hologramme 3 fait
+   N = 500 hologramme 4 fait
+   N = 500 hologramme 5 fait
+   N = 500 hologramme 6 fait
+   N = 500 hologramme 7 fait
+   N = 500 hologramme 8 fait
+   N = 500 hologramme 9 fait
+
+global sigma  (K unique 14.99: F1 moyen 0.954 ; K par densite: F1 moyen 0.972)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    10   19.36      1.000   1.000  1.000     1.000   1.000     0.960     0.002/0.028       0.002/0.035      -0.059/0.137  
+    20   19.36      1.000   1.000  1.000     1.000   1.000     0.993    -0.003/0.037      -0.001/0.051      -0.082/0.150  
+    50    11.6      0.989   0.984  0.986     0.984   1.000     0.981    -0.004/0.043      -0.004/0.048      -0.071/0.177  
+   100    11.6      0.985   0.974  0.979     0.967   0.982     0.978    -0.000/0.050      -0.000/0.051      -0.071/0.212  
+   200    11.6      0.987   0.963  0.975     0.945   0.976     0.967    -0.002/0.061       0.001/0.061      -0.065/0.234  
+   300    11.6      0.993   0.929  0.960     0.901   0.968     0.945     0.000/0.070       0.002/0.070      -0.055/0.258  
+   400    11.6      0.989   0.906  0.945     0.870   0.963     0.919     0.000/0.070      -0.001/0.071      -0.060/0.246  
+   500    8.98      0.940   0.913  0.926     0.884   0.961     0.890    -0.001/0.082       0.000/0.090      -0.061/0.322  
+
+local MAD  (K unique 25: F1 moyen 0.984 ; K par densite: F1 moyen 0.991)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    10   32.29      1.000   1.000  1.000     1.000   1.000     0.990     0.002/0.026       0.000/0.031      -0.050/0.117  
+    20   32.29      1.000   1.000  1.000     1.000   1.000     0.988    -0.003/0.043      -0.002/0.055      -0.071/0.155  
+    50   53.86      0.998   0.992  0.995     0.992   1.000     0.986    -0.005/0.046      -0.001/0.048      -0.053/0.158  
+   100    41.7      1.000   0.988  0.994     0.984   0.991     0.988    -0.001/0.052      -0.000/0.053      -0.066/0.181  
+   200      25      0.996   0.990  0.993     0.987   0.993     0.993    -0.001/0.073       0.002/0.059      -0.057/0.252  
+   300      25      0.997   0.977  0.987     0.968   0.995     0.987     0.002/0.070       0.002/0.070      -0.055/0.276  
+   400   19.36      0.988   0.972  0.980     0.957   0.994     0.978    -0.000/0.079      -0.002/0.075      -0.063/0.285  
+   500   19.36      0.993   0.961  0.976     0.946   0.979     0.963    -0.001/0.085      -0.000/0.076      -0.050/0.320  
+
+Rappel selon la distance au bord, toutes densites, K optimal par densite
+   global sigma 1 um: 0.635 (710)  3 um: 0.764 (702)  5 um: 0.793 (658)  7 um: 0.821 (649)  9 um: 0.875 (639)  12 um: 0.919 (1528)  18 um: 0.953 (1393)  25 um: 0.975 (2519)  40 um: 0.982 (3882)  75 um: 0.984 (3120)
+   local MAD    1 um: 0.897 (710)  3 um: 0.946 (702)  5 um: 0.960 (658)  7 um: 0.971 (649)  9 um: 0.969 (639)  12 um: 0.970 (1528)  18 um: 0.976 (1393)  25 um: 0.985 (2519)  40 um: 0.984 (3882)  75 um: 0.981 (3120)
+
+Temps median par hologramme (ms)
+etape
+focus                                     231.0
+propagation                               411.0
+seuil + CCL + barycentres global sigma     82.0
+seuil + CCL + barycentres local MAD       250.0
+statistiques global MAD                     4.0
+statistiques global sigma                 413.0
+statistiques local MAD                     19.0
+statistiques local sigma                  257.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_zero_padding\resultats_ss9_hp15_m64x25_zp512_global-sigma_local-MAD

@@ -216,3 +216,11 @@ archive/
 
 #RESULT
 RESULT*
+
+# Manuscrit de la publication (hors git)
+Publication/
+Biblio/
+
+# Jeux simules (regenerables par Simu-Bacteria-Holograms)
+SIMULATED HOLO/
+

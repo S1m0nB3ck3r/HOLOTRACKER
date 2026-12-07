@@ -15,7 +15,8 @@ l'etape de detection change. Les parametres ci-dessous recopient ceux des script
 modifier ici ne change rien aux scripts, et reciproquement.
 
 Les simulations viennent du simulateur GUI du projet Simu-Bacteria-Holograms. Un dossier
-par densite, N10/<date>/, qui contient:
+par densite, N10/ ou N10/<date>/ (horodate, sortie brute du GUI ; le plus recent est pris),
+qui contient:
 
     parameters_simu_bact.json          les parametres de la simulation
     simulated_hologram/holo_<n>.npy    l'hologramme n (flottant, fond a illumination_mean)
@@ -100,13 +101,23 @@ TOL_XY, TOL_Z = 3e-6, 5e-6
 ANGLE_COUCHEE = 60.0            # phi au-dela duquel la bacterie est dite couchee
 
 
+def est_simulation(dossier):
+    """Vrai si le dossier contient directement une simulation (simulated_hologram/)."""
+    return os.path.isdir(os.path.join(dossier, "simulated_hologram"))
+
+
 def dossiers_simulation(racine_holo):
-    """Un dossier de simulation par densite (N10/<date>/, N20/<date>/...), par N croissant."""
+    """Un dossier de simulation par densite, par N croissant: N10/ lui-meme s'il contient la
+    simulation (N10/simulated_hologram/...), sinon son sous-dossier horodate le plus recent qui
+    en contient une (N10/<date>/simulated_hologram/...)."""
     dossiers = []
     for dossier_densite in sorted(glob.glob(os.path.join(racine_holo, "N*")),
                                   key=lambda d: int(os.path.basename(d)[1:])):
+        if est_simulation(dossier_densite):
+            dossiers.append(dossier_densite)
+            continue
         sous = sorted(d for d in glob.glob(os.path.join(dossier_densite, "*"))
-                      if os.path.isdir(d))
+                      if est_simulation(d))
         if sous:
             dossiers.append(sous[-1])          # la simulation la plus recente
     return dossiers

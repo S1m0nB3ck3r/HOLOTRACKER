@@ -1,0 +1,2 @@
+python report_benchmark/benchmark.py --sortie report_zero_padding --zero-padding 512 --seuils global sigma local MAD
+python report_benchmark/benchmark.py --sortie report_zero_padding --sum-size 9 --zero-padding 512 --seuils global sigma local MAD
