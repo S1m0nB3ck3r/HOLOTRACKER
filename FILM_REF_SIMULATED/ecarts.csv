@@ -1,0 +1,4 @@
+film,bacteries_par_image,ecart_min_um,paires_chevauchement,paires_sous_ecart_min,paires_ecart_lt_0_5_par_image,paires_ecart_lt_1_par_image,paires_ecart_lt_2_par_image,paires_meme_cellule_resolution_par_image
+replay_film_REF_2_0011,38.05,1.3084375451402794,0,0,0.0,0.0,0.04,0.05
+replay_film_REF_2_1621,55.05,1.7567723095308208,0,0,0.0,0.0,0.03,0.08
+replay_film_REF_2_2591,58.64,0.6508827633922752,0,0,0.0,0.02,0.34,0.07

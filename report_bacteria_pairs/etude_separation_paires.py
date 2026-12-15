@@ -10,12 +10,15 @@ deux bacteries (ou deux billes) voisines comme deux objets ?
 Jeux simules (Simu-Bacteria-Holograms, verite terrain connue), une seule paire par hologramme,
 au centre de l'image a Z = 50 um du capteur, axe de la paire dans le plan XZ:
 
-    SIMULATED HOLO/BACTERIA_PAIRS   batonnets 1,5 x 0,8 um, quatre classes d'orientation
+    HOLOGRAM_DATA/SIMULATION/BACTERIA_PAIRS   batonnets 1,5 x 0,8 um, quatre classes d'orientation
                                     (couchees_perpendiculaires, couchees_axe_X, debout, aleatoires)
-    SIMULATED HOLO/SPHERE_PAIRS     billes de 2 um, pour comparaison (classe "billes")
+    HOLOGRAM_DATA/SIMULATION/SPHERE_PAIRS_D08_n1.354   (jeu "SPHERE_PAIRS_D08")
+                                    billes de 0,8 um, l'epaisseur d'une bacterie, meme
+                                    indice 1,354 (classe "billes_08"): l'objet isotrope de
+                                    reference de l'article, sans effet d'orientation
 
     angle de la paire alpha: 0 deg (selon X, laterale) a 90 deg (selon Z, axiale), pas de 15 deg
-    distance centre a centre d: 0,8 a 20 um (billes: 2 a 20 um), 10 hologrammes par cas
+    distance centre a centre d: 0,8 a 20 um, 10 hologrammes par cas
     temoins SINGLE/: un objet seul
 
 Le protocole est celui des README_HOLOTRACKER.md des deux jeux (section 4).
@@ -54,7 +57,8 @@ Un batonnet de longueur L et d'epaisseur t est un cylindre a bouts hemispherique
 est le segment de longueur L - t centre sur la bacterie, de direction
 (sin phi cos theta, sin phi sin theta, cos phi).
 
-Sorties de la mesure, dans report_bacteria_pairs/resultats_K<K>/:
+Sorties de la mesure, dans report_bacteria_pairs/resultats_K<K>[_<focus>][_billes08][_rep<N>]/
+(_billes08 quand le jeu SPHERE_PAIRS_D08 est traite):
     index_traite.csv                 les lignes des index.csv traitees (deux jeux)
     detections.csv                   une ligne par detection: position (m), voxels
     largeurs_single.csv              largeurs a mi-hauteur des temoins
@@ -78,6 +82,9 @@ Usage:
     python report_bacteria_pairs/etude_separation_paires.py --sans-mesure
         (refait le classement et les graphes a partir des CSV, sans GPU)
     python report_bacteria_pairs/etude_separation_paires.py --sans-mesure --min-voxels 200
+    python report_bacteria_pairs/etude_separation_paires.py --jeux BACTERIA_PAIRS \
+        --repetitions 2 --focus TENEGRAD --K 10
+        (comparaison des criteres de focus, chacun a son K, sur les 2 premieres repetitions)
 
 Author: Simon BECKER
 mail: simon.becker@univ-lorraine.fr
@@ -93,10 +100,12 @@ import sys
 import time
 
 import numpy as np
+from PIL import Image
 
 ICI = os.path.dirname(os.path.abspath(__file__))
 RACINE = os.path.dirname(ICI)
 sys.path.insert(0, os.path.join(RACINE, "code_locate"))
+sys.path.insert(0, os.path.join(RACINE, "utils"))
 
 # Les reductions CuPy passent sinon par CUB, que nvcc doit compiler, et nvcc ne compile pas
 # sur la machine de developpement (voir CLAUDE.md). A fixer avant l'import de cupy.
@@ -107,14 +116,25 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
+import style_figures as sf                  # traces et marqueurs lisibles en noir et blanc
+
 # --- jeux simules -----------------------------------------------------------------------
 JEUX = {
-    "BACTERIA_PAIRS": os.path.join(RACINE, "SIMULATED HOLO", "BACTERIA_PAIRS"),
-    "SPHERE_PAIRS": os.path.join(RACINE, "SIMULATED HOLO", "SPHERE_PAIRS"),
+    "BACTERIA_PAIRS": os.path.join(RACINE, "HOLOGRAM_DATA", "SIMULATION", "BACTERIA_PAIRS"),
+    "SPHERE_PAIRS_D08": os.path.join(RACINE, "HOLOGRAM_DATA", "SIMULATION",
+                                     "SPHERE_PAIRS_D08_n1.354"),
+    # paires tirees au hasard (axe et orientations), 30 par distance: lu par
+    # etude_paires_aleatoires.py, qui reutilise mesure() et classement() d'ici
+    "BACTERIA_PAIRS_ALEATOIRES": os.path.join(RACINE, "HOLOGRAM_DATA", "SIMULATION",
+                                              "BACTERIA_PAIRS_ALEATOIRES"),
 }
-CLASSES = ("couchees_perpendiculaires", "couchees_axe_X", "debout", "aleatoires", "billes")
+CLASSES = ("couchees_perpendiculaires", "couchees_axe_X", "debout", "aleatoires", "billes",
+           "billes_08")
 LONGUEUR_BACTERIE, EPAISSEUR_BACTERIE = 1.5e-6, 0.8e-6
-DIAMETRE_BILLE = 2.0e-6
+# classe et diametre des billes de chaque jeu de billes. "billes" (2 um, jeu SPHERE_PAIRS
+# supprime le 2026-12-12) ne sert plus qu'a relire les anciens resultats.
+CLASSE_BILLES = {"SPHERE_PAIRS_D08": "billes_08"}
+DIAMETRE_BILLES = {"billes": 2.0e-6, "billes_08": 0.8e-6}
 
 # --- optique et volume: verifies contre le fichier de parametres de chaque simulation ---
 NB_PIX = 1024
@@ -128,6 +148,9 @@ NB_PLANE, DZ, DISTANCE_INI = 200, 0.5e-6, 0.0
 # --- reglages de l'article ----------------------------------------------------------------
 PASSE_HAUT, PASSE_BAS = 15, 0               # 0 = pas de passe-bas
 SUM_SIZE = 9
+FOCUS_DEFAUT = "SUM_OF_VARIANCE"            # celui du GUI
+FOCUS_COMPARES = ("SUM_OF_VARIANCE", "SUM_OF_GRADIENT", "SUM_OF_INTENSITY", "TENEGRAD",
+                  "SUM_OF_LAPLACIAN")
 MAILLE_XY, MAILLE_Z = 64, 25
 K_DEFAUT = 25.0
 CONNECTIVITE = 26
@@ -147,9 +170,20 @@ def lire_index(jeu):
     if "orientation" in index:
         index["classe"] = index["orientation"]
     else:
-        index["classe"] = "billes"
+        index["classe"] = CLASSE_BILLES[jeu]
     index["single"] = index["case"].str.endswith("SINGLE")
     return index
+
+
+def lire_hologramme(chemin):
+    """Hologramme simule, en float32, depuis son .bmp 8 bits (colonne hologram_bmp de index.csv).
+
+    Les .npy flottants ont ete supprimes le 2026-12-15 pour que les donnees tiennent dans git.
+    Le simulateur etire chaque .bmp sur 0-255 (un gain et un decalage par image): sans effet
+    sur la detection, puisque l'hologramme est divise par sa moyenne, que le passe-haut retire
+    le decalage et que le seuil comme les barycentres ignorent le gain.
+    """
+    return np.asarray(Image.open(chemin), dtype=np.float32)
 
 
 def verifie_optique(jeu, case):
@@ -186,8 +220,8 @@ def axe_batonnet(centre, theta_deg, phi_deg, nb_points=201):
 
 def distance_surfaces(ligne):
     """Ecart entre les surfaces des deux objets (m). 201 points par axe: precision 2 nm."""
-    if ligne.classe == "billes":
-        return ligne.d_um * 1e-6 - DIAMETRE_BILLE
+    if ligne.classe in DIAMETRE_BILLES:
+        return ligne.d_um * 1e-6 - DIAMETRE_BILLES[ligne.classe]
     b1, b2 = positions_vraies(ligne)
     a1 = axe_batonnet(b1, ligne.theta1_deg, ligne.phi1_deg)
     a2 = axe_batonnet(b2, ligne.theta2_deg, ligne.phi2_deg)
@@ -280,7 +314,7 @@ def largeurs_reponse(d_focus, objet):
 
 
 # --- mesure (GPU) -------------------------------------------------------------------------
-def mesure(index, K):
+def mesure(index, K, nom_focus):
     """Toutes les detections de chaque hologramme, et les largeurs de reponse des temoins.
 
     Le classement se fait ensuite sans GPU (classement()), a partir de ces detections: on
@@ -305,14 +339,14 @@ def mesure(index, K):
     debut = time.perf_counter()
     for i, ligne in enumerate(index.itertuples(index=False)):
         # 1. hologramme nettoye
-        h = np.load(os.path.join(JEUX[ligne.jeu], ligne.hologram_npy)).astype(np.float32)
+        h = lire_hologramme(os.path.join(JEUX[ligne.jeu], ligne.hologram_bmp))
         h_net = h / h.mean()
 
         # 2. volume de module, puis volume de focus en place
         propag.volume_propag_angular_spectrum_to_module(
             cp.asarray(h_net), *bufs, d_volume, WAVELENGTH / INDEX_MEDIUM, MAGNIFICATION,
             PIX_SIZE, NB_PIX, NB_PIX, DISTANCE_INI, DZ, NB_PLANE, PASSE_HAUT, PASSE_BAS)
-        focus.focus(d_volume, d_volume, SUM_SIZE, Focus_type.SUM_OF_VARIANCE)
+        focus.focus(d_volume, d_volume, SUM_SIZE, Focus_type[nom_focus])
 
         # 3. seuil local MAD, CCL3D, barycentres
         infos = mailles_fond_mad(d_volume, K, MAILLE_XY, MAILLE_Z)
@@ -341,7 +375,11 @@ def mesure(index, K):
             print("   {} / {} hologrammes, {:.2f} s par hologramme, reste {:.0f} min".format(
                 i + 1, len(index), ecoule / (i + 1),
                 ecoule / (i + 1) * (len(index) - i - 1) / 60), flush=True)
-    return pd.DataFrame(detections), pd.DataFrame(largeurs)
+    # colonnes explicites: un jeu sans temoins (SPHERE_PAIRS_D08 reduit le 2026-12-15) donne
+    # une table de largeurs vide, que le classement doit pouvoir indexer
+    return (pd.DataFrame(detections, columns=["jeu", "case", "rep", "x_m", "y_m", "z_m", "voxels"]),
+            pd.DataFrame(largeurs, columns=["jeu", "case", "rep",
+                                            "fwhm_x_um", "fwhm_y_um", "fwhm_z_um"]))
 
 
 # --- classement (sans GPU) ----------------------------------------------------------------
@@ -459,6 +497,8 @@ def tableau_d50_d90(taux):
 
 
 def tableau_temoins(singles):
+    if singles.empty:                       # jeu sans temoins SINGLE
+        return pd.DataFrame()
     lignes = []
     for classe, g in singles.groupby("classe"):
         lignes.append(dict(
@@ -513,37 +553,39 @@ def graphe_taux(taux, colonne_x, titre_x, nom, sortie, titre):
 
 def graphe_d50_d90(d5090, sortie, titre):
     classes = [c for c in CLASSES if c in set(d5090.classe)]
-    couleurs = dict(zip(CLASSES, ("#257de0", "#f47230", "#00b894", "#d63384", "#555555")))
+    # une couleur, un trace et un marqueur par classe, lisibles en noir et blanc; le
+    # triangle est reserve aux niveaux jamais atteints
+    styles = {classe: dict(color=sf.COULEURS[i % len(sf.COULEURS)],
+                           linestyle=sf.TRAITS[i % len(sf.TRAITS)], marker=marqueur)
+              for i, (classe, marqueur) in enumerate(zip(CLASSES, ("o", "s", "D", "v", "P", "X")))}
     fig, axes = plt.subplots(2, 2, figsize=(11, 8), sharex=True)
     for j, niveau in enumerate(("d50", "d90")):
         for i, (suffixe, titre_y) in enumerate(((
-                "_um", "distance centre a centre (um)"),
-                ("_surfaces_um", "distance entre surfaces (um)"))):
+                "_um", "center-to-center distance (µm)"),
+                ("_surfaces_um", "surface-to-surface distance (µm)"))):
             ax = axes[i, j]
             for classe in classes:
                 g = d5090[d5090.classe == classe].sort_values("angle_deg")
-                ax.plot(g.angle_deg, g[niveau + suffixe], color=couleurs[classe], marker="o",
-                        markersize=5, linewidth=1.5,
-                        linestyle="--" if classe == "billes" else "-", label=classe)
-                # point creux: le taux depasse deja le niveau a la plus petite distance
+                st = styles[classe]
+                ax.plot(g.angle_deg, g[niveau + suffixe], **st, markersize=5, linewidth=1.5,
+                        label=sf.NOMS_CLASSES[classe])
+                # marqueur creux: le taux depasse deja le niveau a la plus petite distance
                 borne = g[niveau + "_borne"] == "<="
-                ax.plot(g.angle_deg[borne], g[niveau + suffixe][borne], linestyle="none",
-                        marker="o", markersize=8, markerfacecolor="white",
-                        markeredgecolor=couleurs[classe])
+                ax.plot(g.angle_deg[borne], g[niveau + suffixe][borne],
+                        **dict(sf.creux(st), linestyle="none", markersize=9))
                 # triangle: niveau jamais atteint, meme a la plus grande distance
                 jamais = g[niveau + "_borne"] == ">"
-                ax.plot(g.angle_deg[jamais], g[niveau + suffixe][jamais], linestyle="none",
-                        marker="^", markersize=9, markerfacecolor="white",
-                        markeredgecolor=couleurs[classe])
+                ax.plot(g.angle_deg[jamais], g[niveau + suffixe][jamais],
+                        **dict(sf.creux(st), linestyle="none", marker="^", markersize=10))
             ax.set_ylim(bottom=0)
             ax.set_ylabel(titre_y)
-            ax.set_title("{} : {} % des paires resolues".format(niveau, niveau[1:]))
+            ax.set_title("$d_{{{}}}$: {} % of the pairs resolved".format(niveau[1:], niveau[1:]))
             ax.set_xticks(range(0, 91, 15))
     for ax in axes[1]:
-        ax.set_xlabel("angle de la paire alpha (0 = laterale selon X, 90 = axiale selon Z)")
+        ax.set_xlabel(r"pair angle $\alpha$ (°): 0 = lateral along x, 90 = axial along z")
     axes[0, 0].legend(fontsize=8, frameon=False)
-    fig.suptitle(titre + "\nrond creux: niveau deja atteint a la plus petite distance "
-                 "generee (valeur majoree) ; triangle: jamais atteint (valeur minoree)",
+    fig.suptitle(titre + "\nopen marker: level already reached at the smallest simulated "
+                 "distance (upper bound); triangle: never reached (lower bound)",
                  fontsize=9)
     fig.tight_layout()
     fig.savefig(os.path.join(sortie, "d50_d90_vs_alpha.png"), dpi=150)
@@ -654,11 +696,17 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[1])
     parser.add_argument("--K", type=float, default=K_DEFAUT,
                         help="facteur du seuil local MAD (defaut 25, celui de l'article)")
-    parser.add_argument("--jeux", nargs="+", default=list(JEUX), choices=list(JEUX),
-                        help="jeux a traiter (defaut: les deux)")
+    parser.add_argument("--jeux", nargs="+", default=["BACTERIA_PAIRS"],
+                        choices=list(JEUX),
+                        help="jeux a traiter (defaut: BACTERIA_PAIRS)")
     parser.add_argument("--echantillon", type=int, default=0,
                         help="essai: ne traiter que N hologrammes tires au hasard par jeu, "
                              "plus les temoins")
+    parser.add_argument("--focus", default=FOCUS_DEFAUT, choices=FOCUS_COMPARES,
+                        help="critere de focus (defaut SUM_OF_VARIANCE, celui du GUI)")
+    parser.add_argument("--repetitions", type=int, default=0,
+                        help="ne garder que les N premieres repetitions de chaque cas; "
+                             "les temoins restent tous")
     parser.add_argument("--min-voxels", type=int, default=0,
                         help="ignorer les composantes plus petites (defaut 0, comme le GUI); "
                              "se combine avec --sans-mesure")
@@ -667,15 +715,19 @@ def main():
     a = parser.parse_args()
 
     racine_sortie = os.path.join(ICI, "resultats_K{:g}".format(a.K)
+                                 + ("_" + a.focus if a.focus != FOCUS_DEFAUT else "")
+                                 + ("_billes08" if "SPHERE_PAIRS_D08" in a.jeux else "")
+                                 + ("_rep{}".format(a.repetitions) if a.repetitions else "")
                                  + ("_essai{}".format(a.echantillon) if a.echantillon else ""))
     # le classement depend de --min-voxels, pas la mesure: un sous-repertoire par filtre
     sortie = (racine_sortie if a.min_voxels == 0 else
               os.path.join(racine_sortie, "min_voxels_{}".format(a.min_voxels)))
     os.makedirs(sortie, exist_ok=True)
-    titre = "local MAD K = {:g}, SUM_OF_VARIANCE sum_size {}, passe-haut {}".format(
-        a.K, SUM_SIZE, PASSE_HAUT)
+    # titres des figures en anglais, comme la publication
+    titre = "local MAD K = {:g}, {} s = {}, high-pass {}".format(
+        a.K, sf.NOMS_FOCUS[a.focus], SUM_SIZE, PASSE_HAUT)
     if a.min_voxels:
-        titre += ", composantes >= {} voxels".format(a.min_voxels)
+        titre += ", components >= {} voxels".format(a.min_voxels)
 
     fichier_index = os.path.join(racine_sortie, "index_traite.csv")
     fichier_detections = os.path.join(racine_sortie, "detections.csv")
@@ -686,12 +738,16 @@ def main():
         largeurs = pd.read_csv(fichier_largeurs)
     else:
         index = pd.concat([lire_index(j) for j in a.jeux], ignore_index=True)
+        if a.repetitions:
+            # les N premieres repetitions de chaque cas; les temoins SINGLE restent tous
+            rang = index.groupby("case").rep.rank(method="first")
+            index = index[index.single | (rang <= a.repetitions)].reset_index(drop=True)
         if a.echantillon:
             tires = index[~index.single].groupby("jeu", group_keys=False).apply(
                 lambda g: g.sample(min(a.echantillon, len(g)), random_state=0))
             index = pd.concat([index[index.single], tires], ignore_index=True)
         print("{} hologrammes, {}".format(len(index), titre), flush=True)
-        detections, largeurs = mesure(index, a.K)
+        detections, largeurs = mesure(index, a.K, a.focus)
         index.to_csv(fichier_index, index=False)
         detections.to_csv(fichier_detections, index=False)
         largeurs.to_csv(fichier_largeurs, index=False)
@@ -727,7 +783,7 @@ def main():
 
     # paires fusionnees: taille de la composante, rapportee a celle d'un objet seul
     fusions = paires[paires.categorie == "1 (fusion)"]
-    if len(fusions):
+    if len(fusions) and not temoins.empty:      # sans temoins, pas d'objet seul de reference
         ref = temoins.set_index("classe").voxels
         rapport = fusions.voxels / fusions.classe.map(ref)
         print("\nPaires fusionnees: voxels de la composante / voxels d'un objet seul "

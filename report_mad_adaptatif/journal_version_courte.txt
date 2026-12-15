@@ -1,0 +1,138 @@
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+paires: 1031 hologrammes, K de base [25.0]
+   100 / 1031 hologrammes, 0.60 s par hologramme, reste 9 min
+   200 / 1031 hologrammes, 0.59 s par hologramme, reste 8 min
+   300 / 1031 hologrammes, 0.59 s par hologramme, reste 7 min
+   400 / 1031 hologrammes, 0.59 s par hologramme, reste 6 min
+   500 / 1031 hologrammes, 0.61 s par hologramme, reste 5 min
+   600 / 1031 hologrammes, 0.61 s par hologramme, reste 4 min
+   700 / 1031 hologrammes, 0.61 s par hologramme, reste 3 min
+   800 / 1031 hologrammes, 0.61 s par hologramme, reste 2 min
+   900 / 1031 hologrammes, 0.61 s par hologramme, reste 1 min
+   1000 / 1031 hologrammes, 0.61 s par hologramme, reste 0 min
+   1031 / 1031 hologrammes, 0.61 s par hologramme, reste 0 min
+
+=== Paires ===
+
+Temoins SINGLE (un objet seul): detectes et coupes a tort
+  methode  K_base                    classe  n  detectes  fragmentes  fausses_hors_boite  ez_moy_um  ez_std_um  voxels
+adaptatif    25.0 couchees_perpendiculaires 10        10           0                   0      -0.09       0.08  1968.0
+adaptatif    25.0            couchees_axe_X 10        10           0                   0      -0.08       0.06  1976.5
+adaptatif    25.0                    debout 10        10           0                   0      -0.07       0.04  1765.0
+adaptatif    25.0                aleatoires 10        10           0                   0      -0.06       0.03  1878.0
+     fixe    25.0 couchees_perpendiculaires 10        10           0                   0      -0.09       0.08  1968.0
+     fixe    25.0            couchees_axe_X 10        10           0                   0      -0.08       0.06  1976.5
+     fixe    25.0                    debout 10        10           0                   0      -0.07       0.04  1765.0
+     fixe    25.0                aleatoires 10        10           0                   0      -0.06       0.03  1878.0
+
+d50 et d90 (um, centre a centre)
+                                     d50_um_adaptatif_K25  d50_um_fixe_K25  d90_um_adaptatif_K25  d90_um_fixe_K25
+classe                    angle_deg                                                                              
+aleatoires                0.0                        5.00             5.00                  5.80             5.80
+                          15.0                       6.00             6.00                  6.80             6.80
+                          30.0                       6.50             6.50                  6.90             6.90
+                          45.0                       7.50             7.50                  7.90             7.90
+                          60.0                      10.00            10.00                 14.40            14.40
+                          75.0                      15.00            15.00                 19.00            19.00
+                          90.0                      20.00            20.00                 20.00            20.00
+couchees_axe_X            0.0                        3.50             3.50                  3.90             3.90
+                          15.0                       3.75             3.75                  3.95             3.95
+                          30.0                       4.00             4.00                  4.80             4.80
+                          45.0                       5.00             5.00                  5.80             5.80
+                          60.0                       6.00             5.00                  6.80             6.80
+                          75.0                       5.50            10.00                 11.60            11.60
+                          90.0                      20.00            20.00                 20.00            20.00
+couchees_perpendiculaires 0.0                        6.50             6.50                  6.90             6.90
+                          15.0                       6.50             6.50                  6.90             6.90
+                          30.0                       7.50             7.50                  7.90             7.90
+                          45.0                       9.00             9.00                  9.80             9.80
+                          60.0                      13.50            13.50                 14.70            14.70
+                          75.0                      20.00            20.00                 20.00            20.00
+                          90.0                      20.00            20.00                 20.00            20.00
+debout                    0.0                        6.50             6.50                  6.90             6.90
+                          15.0                       6.50             6.50                  6.90             6.90
+                          30.0                       7.00             7.00                  7.80             7.80
+                          45.0                       9.00             9.00                  9.80             9.80
+                          60.0                      11.00            11.00                 11.80            11.80
+                          75.0                      15.00            15.00                 19.00            19.00
+                          90.0                      20.00            20.00                 20.00            20.00
+
+Artefacts par hologramme (franges < 200 voxels, fantomes >= 200; les voxels d'un coeur ne sont pas ceux d'une composante entiere)
+  methode  K_base                    classe  single  franges  fantomes
+adaptatif    25.0                aleatoires   False    0.569     0.103
+adaptatif    25.0                aleatoires    True    0.000     0.000
+adaptatif    25.0            couchees_axe_X   False    0.678     0.047
+adaptatif    25.0            couchees_axe_X    True    0.000     0.000
+adaptatif    25.0 couchees_perpendiculaires   False    0.914     0.117
+adaptatif    25.0 couchees_perpendiculaires    True    0.000     0.000
+adaptatif    25.0                    debout   False    0.911     0.131
+adaptatif    25.0                    debout    True    0.000     0.000
+     fixe    25.0                aleatoires   False    0.561     0.107
+     fixe    25.0                aleatoires    True    0.000     0.000
+     fixe    25.0            couchees_axe_X   False    0.657     0.047
+     fixe    25.0            couchees_axe_X    True    0.000     0.000
+     fixe    25.0 couchees_perpendiculaires   False    0.895     0.117
+     fixe    25.0 couchees_perpendiculaires    True    0.000     0.000
+     fixe    25.0                    debout   False    0.886     0.140
+     fixe    25.0                    debout    True    0.000     0.000
+
+Categories des paires (part)
+  methode  K_base                    classe  0  1 (fusion)  2 resolue  2 mal placees    >2
+adaptatif    25.0                aleatoires  0       0.443      0.348          0.016 0.194
+adaptatif    25.0            couchees_axe_X  0       0.322      0.445          0.004 0.229
+adaptatif    25.0 couchees_perpendiculaires  0       0.462      0.271          0.041 0.226
+adaptatif    25.0                    debout  0       0.428      0.314          0.030 0.229
+     fixe    25.0                aleatoires  0       0.538      0.253          0.036 0.174
+     fixe    25.0            couchees_axe_X  0       0.373      0.398          0.017 0.212
+     fixe    25.0 couchees_perpendiculaires  0       0.541      0.195          0.071 0.192
+     fixe    25.0                    debout  0       0.492      0.254          0.042 0.212
+
+Temps moyen par hologramme (s)
+ K_base  composantes  coupees  t_fixe_s  t_decoupage_s
+   25.0        2.251    0.117     0.233          0.017
+densite: K de base [25.0]
+   30 / 30 hologrammes, 1.10 s par hologramme, reste 0 min
+
+=== Densite ===
+  methode  K_base  densite  rappel  precision    f1  coupees_par_holo  biais_z_um  ecart_type_z_um  t_par_holo_s
+adaptatif    25.0       10   1.000      0.914 0.954             0.000      -0.053            0.083         0.332
+adaptatif    25.0       20   1.000      0.914 0.954             0.000      -0.095            0.111         0.372
+adaptatif    25.0       30   0.989      0.927 0.957             0.000      -0.100            0.180         0.410
+adaptatif    25.0       40   1.000      1.000 1.000             0.000      -0.075            0.144         0.490
+adaptatif    25.0       50   1.000      0.987 0.993             0.000      -0.065            0.120         0.477
+adaptatif    25.0      100   0.987      0.983 0.985             0.667      -0.077            0.163         0.618
+adaptatif    25.0      200   0.980      0.987 0.983             0.333      -0.059            0.203         0.817
+adaptatif    25.0      300   0.967      0.983 0.975             1.333      -0.068            0.235         0.941
+adaptatif    25.0      400   0.923      0.991 0.956             1.000      -0.069            0.238         0.970
+adaptatif    25.0      500   0.923      0.991 0.955             2.667      -0.065            0.240         0.998
+     fixe    25.0       10   1.000      0.914 0.954             0.000      -0.053            0.083         0.281
+     fixe    25.0       20   1.000      0.914 0.954             0.000      -0.095            0.111         0.283
+     fixe    25.0       30   0.989      0.927 0.957             0.000      -0.100            0.180         0.282
+     fixe    25.0       40   1.000      1.000 1.000             0.000      -0.075            0.144         0.284
+     fixe    25.0       50   1.000      0.987 0.993             0.000      -0.065            0.120         0.284
+     fixe    25.0      100   0.980      0.983 0.982             0.667      -0.073            0.258         0.284
+     fixe    25.0      200   0.978      0.987 0.982             0.333      -0.061            0.206         0.285
+     fixe    25.0      300   0.962      0.983 0.972             1.333      -0.060            0.263         0.283
+     fixe    25.0      400   0.921      0.991 0.955             1.000      -0.066            0.244         0.285
+     fixe    25.0      500   0.917      0.991 0.952             2.667      -0.067            0.257         0.285
+films: replay_film_REF_2_0011, 100 hologrammes
+   100 / 100 hologrammes, 0.86 s par hologramme, reste 0 min
+films: replay_film_REF_2_1621, 100 hologrammes
+   100 / 100 hologrammes, 0.94 s par hologramme, reste 0 min
+films: replay_film_REF_2_2591, 100 hologrammes
+   100 / 100 hologrammes, 0.97 s par hologramme, reste 0 min
+link_df: min length = 20 -> 43/87 trajectories kept
+{"methode": "fixe", "K_base": 25.0, "film": "replay_film_REF_2_0011", "rappel_detection": 0.9968462549277267, "precision_detection": 0.9534942182001006, "IDF1_link": 0.9832916721484015, "IDF1": 0.9832916721484015, "MOTA": 0.9950065703022339, "bien_suivies": 1.0, "perdues": 0.0, "une_seule_piste": 0.9512195121951219, "changements_id": 2, "interruptions": 5, "fausses_trajectoires": 0, "dont_fantomes": 0, "fantomes_retires": 0, "fantomes_retires_faux": 0, "nageuses_vrai": 0.0975609756097561, "nageuses_mesure": 0.13953488372093023, "vitesse_vrai": 0.8528030269270115, "vitesse_mesure": 0.8503713221929121, "D_xy_vrai": 0.00578023277326307, "D_xy_mesure": 0.005826010040428688, "D_z_vrai": 0.009233281432398238, "D_z_mesure": 0.009534708210954795}
+link_df: min length = 20 -> 42/91 trajectories kept
+{"methode": "adaptatif", "K_base": 25.0, "film": "replay_film_REF_2_0011", "rappel_detection": 0.9986859395532195, "precision_detection": 0.9519038076152304, "IDF1_link": 0.9846153846153847, "IDF1": 0.9846153846153847, "MOTA": 0.997634691195795, "bien_suivies": 1.0, "perdues": 0.0, "une_seule_piste": 0.9512195121951219, "changements_id": 2, "interruptions": 2, "fausses_trajectoires": 0, "dont_fantomes": 0, "fantomes_retires": 0, "fantomes_retires_faux": 0, "nageuses_vrai": 0.0975609756097561, "nageuses_mesure": 0.11904761904761904, "vitesse_vrai": 0.8528030269270115, "vitesse_mesure": 0.6409202957478749, "D_xy_vrai": 0.00578023277326307, "D_xy_mesure": 0.005722504668764702, "D_z_vrai": 0.009233281432398238, "D_z_mesure": 0.009100335815731947}
+link_df: min length = 20 -> 67/141 trajectories kept
+{"methode": "fixe", "K_base": 25.0, "film": "replay_film_REF_2_1621", "rappel_detection": 0.9954586739327884, "precision_detection": 0.9692253272019808, "IDF1_link": 0.9863939366267921, "IDF1": 0.9863939366267921, "MOTA": 0.9808533916849015, "bien_suivies": 1.0, "perdues": 0.0, "une_seule_piste": 0.9696969696969697, "changements_id": 2, "interruptions": 9, "fausses_trajectoires": 1, "dont_fantomes": 0, "fantomes_retires": 0, "fantomes_retires_faux": 0, "nageuses_vrai": 0.21212121212121213, "nageuses_mesure": 0.208955223880597, "vitesse_vrai": 0.9452045534377729, "vitesse_mesure": 0.9671638053903846, "D_xy_vrai": 0.004395025672503253, "D_xy_mesure": 0.004330118197773185, "D_z_vrai": 0.010374417946269556, "D_z_mesure": 0.010873720939297147}
+link_df: min length = 20 -> 67/147 trajectories kept
+{"methode": "adaptatif", "K_base": 25.0, "film": "replay_film_REF_2_1621", "rappel_detection": 0.9985467756584923, "precision_detection": 0.9679521042437049, "IDF1_link": 0.9906321055025011, "IDF1": 0.9906321055025011, "MOTA": 0.9892414296134209, "bien_suivies": 1.0, "perdues": 0.0, "une_seule_piste": 0.9696969696969697, "changements_id": 2, "interruptions": 5, "fausses_trajectoires": 1, "dont_fantomes": 0, "fantomes_retires": 0, "fantomes_retires_faux": 0, "nageuses_vrai": 0.21212121212121213, "nageuses_mesure": 0.208955223880597, "vitesse_vrai": 0.9452045534377729, "vitesse_mesure": 0.9898236568879626, "D_xy_vrai": 0.004395025672503253, "D_xy_mesure": 0.004330118197773185, "D_z_vrai": 0.010374417946269556, "D_z_mesure": 0.010873720939297147}
+link_df: min length = 20 -> 74/289 trajectories kept
+{"methode": "fixe", "K_base": 25.0, "film": "replay_film_REF_2_2591", "rappel_detection": 0.9977830832196453, "precision_detection": 0.8587993541758403, "IDF1_link": 0.9662081847512312, "IDF1": 0.9662081847512312, "MOTA": 0.9607032057911065, "bien_suivies": 1.0, "perdues": 0.0, "une_seule_piste": 0.9375, "changements_id": 4, "interruptions": 2, "fausses_trajectoires": 7, "dont_fantomes": 0, "fantomes_retires": 0, "fantomes_retires_faux": 0, "nageuses_vrai": 0.140625, "nageuses_mesure": 0.14864864864864866, "vitesse_vrai": 0.9362471935298218, "vitesse_mesure": 0.809648485302747, "D_xy_vrai": 0.004705110078602691, "D_xy_mesure": 0.004895987182395979, "D_z_vrai": 0.012196275434637475, "D_z_mesure": 0.013090308538496891}
+link_df: min length = 20 -> 73/295 trajectories kept
+{"methode": "adaptatif", "K_base": 25.0, "film": "replay_film_REF_2_2591", "rappel_detection": 0.9994884038199181, "precision_detection": 0.8566208710903245, "IDF1_link": 0.9676488069966884, "IDF1": 0.9676488069966884, "MOTA": 0.9638055842812823, "bien_suivies": 1.0, "perdues": 0.0, "une_seule_piste": 0.953125, "changements_id": 3, "interruptions": 1, "fausses_trajectoires": 6, "dont_fantomes": 0, "fantomes_retires": 0, "fantomes_retires_faux": 0, "nageuses_vrai": 0.140625, "nageuses_mesure": 0.1506849315068493, "vitesse_vrai": 0.9362471935298218, "vitesse_mesure": 0.809648485302747, "D_xy_vrai": 0.004705110078602691, "D_xy_mesure": 0.004912652212043302, "D_z_vrai": 0.012196275434637475, "D_z_mesure": 0.013188873349605796}
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_mad_adaptatif\resultats

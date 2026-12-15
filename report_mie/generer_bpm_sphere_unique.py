@@ -96,6 +96,8 @@ if __name__ == "__main__":
     parser.add_argument("--sortie", default=SORTIE)
     parser.add_argument("--prefixe", default="")
     parser.add_argument("--pas", type=float, default=None, help="pas de propagation step_z (m)")
+    parser.add_argument("--upscale", type=int, nargs=2, default=None, metavar=("XY", "Z"),
+                        help="sur-echantillonnage du masque en XY et en Z (jeux de donnees: 4 4)")
     parser.add_argument("--z-size", type=int, default=None,
                         help="nombre de tranches (profondeur du volume = z_size * pas)")
     a = parser.parse_args()
@@ -107,4 +109,6 @@ if __name__ == "__main__":
         PARAMETRES["step_z"] = a.pas
     if a.z_size is not None:
         PARAMETRES["z_size"] = a.z_size
+    if a.upscale is not None:
+        PARAMETRES["upscale_factor"], PARAMETRES["upscale_factor_z"] = a.upscale
     main(a.distances, a.sortie, a.prefixe)

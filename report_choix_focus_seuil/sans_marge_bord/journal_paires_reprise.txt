@@ -1,0 +1,153 @@
+===== TENEGRAD  K = 14.99  Sat Dec 12 09:18:31     2026
+1526 hologrammes, local MAD K = 14.99, TENEGRAD sum_size 9, passe-haut 15
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+   100 / 1526 hologrammes, 0.56 s par hologramme, reste 13 min
+   200 / 1526 hologrammes, 0.55 s par hologramme, reste 12 min
+   300 / 1526 hologrammes, 0.55 s par hologramme, reste 11 min
+   400 / 1526 hologrammes, 0.56 s par hologramme, reste 10 min
+   500 / 1526 hologrammes, 0.55 s par hologramme, reste 9 min
+   600 / 1526 hologrammes, 0.55 s par hologramme, reste 8 min
+   700 / 1526 hologrammes, 0.55 s par hologramme, reste 8 min
+   800 / 1526 hologrammes, 0.54 s par hologramme, reste 7 min
+   900 / 1526 hologrammes, 0.54 s par hologramme, reste 6 min
+   1000 / 1526 hologrammes, 0.54 s par hologramme, reste 5 min
+   1100 / 1526 hologrammes, 0.54 s par hologramme, reste 4 min
+   1200 / 1526 hologrammes, 0.54 s par hologramme, reste 3 min
+   1300 / 1526 hologrammes, 0.54 s par hologramme, reste 2 min
+   1400 / 1526 hologrammes, 0.54 s par hologramme, reste 1 min
+   1500 / 1526 hologrammes, 0.54 s par hologramme, reste 0 min
+   1526 / 1526 hologrammes, 0.54 s par hologramme, reste 0 min
+
+Temoins SINGLE (un objet seul, 10 hologrammes par classe)
+                   classe  n  detectes  fragmentes  fausses_hors_boite  ex_moy_um  ey_moy_um  ez_moy_um  ex_std_um  ey_std_um  ez_std_um  voxels  fwhm_x_um  fwhm_y_um  fwhm_z_um
+couchees_perpendiculaires 10        10           1                   0     -0.010     -0.004     -0.063      0.013      0.009      0.107  2056.5      1.588      1.678      4.042
+           couchees_axe_X 10        10           0                   0     -0.003     -0.008     -0.055      0.011      0.010      0.098  2095.5      1.688      1.581      4.104
+                   debout 10        10           0                   0     -0.006      0.005     -0.008      0.013      0.012      0.063  2115.0      1.589      1.586      3.504
+               aleatoires 10        10           0                   0     -0.003     -0.005     -0.005      0.013      0.013      0.055  2121.5      1.611      1.598      3.816
+
+d50 et d90 (um), centre a centre puis entre surfaces; '<=' : deja atteint a la plus petite distance generee
+   aleatoires                 alpha   0  d50     4.75 ( 3.56)   d90     5.70 ( 4.54)
+   aleatoires                 alpha  15  d50     5.75 ( 4.74)   d90     6.70 ( 5.66)
+   aleatoires                 alpha  30  d50     5.50 ( 4.30)   d90     5.90 ( 4.67)
+   aleatoires                 alpha  45  d50     6.25 ( 5.25)   d90     6.85 ( 5.68)
+   aleatoires                 alpha  60  d50     8.50 ( 7.34)   d90     9.70 ( 8.47)
+   aleatoires                 alpha  75  d50    10.50 ( 9.39)   d90    11.70 (10.56)
+   aleatoires                 alpha  90  d50    17.50 (16.35)   d90    19.50 (18.31)
+   couchees_axe_X             alpha   0  d50     3.12 ( 1.63)   d90     3.42 ( 1.93)
+   couchees_axe_X             alpha  15  d50     2.88 ( 1.41)   d90     3.35 ( 1.88)
+   couchees_axe_X             alpha  30  d50     3.25 ( 1.87)   d90     3.45 ( 2.07)
+   couchees_axe_X             alpha  45  d50     3.75 ( 2.49)   d90     3.95 ( 2.69)
+   couchees_axe_X             alpha  60  d50     5.50 ( 4.39)   d90     5.90 ( 4.78)
+   couchees_axe_X             alpha  75  d50     6.75 ( 5.80)   d90     7.70 ( 6.75)
+   couchees_axe_X             alpha  90  d50    18.75 (17.95)   d90  > 20.00 (19.20)
+   couchees_perpendiculaires  alpha   0  d50     6.50 ( 5.70)   d90     6.90 ( 6.10)
+   couchees_perpendiculaires  alpha  15  d50     6.50 ( 5.70)   d90     6.90 ( 6.10)
+   couchees_perpendiculaires  alpha  30  d50     6.75 ( 5.95)   d90     7.70 ( 6.90)
+   couchees_perpendiculaires  alpha  45  d50     8.50 ( 7.70)   d90     9.70 ( 8.90)
+   couchees_perpendiculaires  alpha  60  d50    12.75 (11.95)   d90    14.55 (13.75)
+   couchees_perpendiculaires  alpha  75  d50    11.00 (10.20)   d90    18.50 (17.70)
+   couchees_perpendiculaires  alpha  90  d50    17.50 (16.70)   d90    19.50 (18.70)
+   debout                     alpha   0  d50     5.75 ( 4.95)   d90     6.70 ( 5.90)
+   debout                     alpha  15  d50     5.50 ( 4.56)   d90     5.90 ( 4.96)
+   debout                     alpha  30  d50     6.25 ( 5.13)   d90     6.85 ( 5.73)
+   debout                     alpha  45  d50     7.25 ( 5.97)   d90     7.85 ( 6.57)
+   debout                     alpha  60  d50     8.50 ( 7.10)   d90     9.70 ( 8.30)
+   debout                     alpha  75  d50    11.00 ( 9.53)   d90    11.80 (10.33)
+   debout                     alpha  90  d50    17.50 (16.00)   d90    19.50 (18.00)
+
+Fausses detections hors de la boite: 0 sur 1526 hologrammes
+Repartition des categories, toutes paires:
+categorie                  0  1 (fusion)  2 resolue  2 mal placees  >2
+classe                                                                
+aleatoires                 0         203        120             14  42
+couchees_axe_X             0         160        170             13  11
+couchees_perpendiculaires  0         223         92             22  62
+debout                     0         181        111             13  49
+
+Paires fusionnees: voxels de la composante / voxels d'un objet seul (mediane), par classe et alpha
+angle_deg                  0.0   15.0  30.0  45.0  60.0  75.0  90.0
+classe                                                             
+aleatoires                 2.29  2.09  1.97  1.91  1.91  1.98  2.20
+couchees_axe_X             1.23  1.11  1.26  1.31  1.77  2.08  2.25
+couchees_perpendiculaires  2.65  2.54  2.42  2.25  2.11  2.05  2.30
+debout                     2.78  2.69  2.69  2.57  2.21  2.14  2.45
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_bacteria_pairs\resultats_K14.99_TENEGRAD_rep3
+===== SUM_OF_LAPLACIAN  K = 14.99  Sat Dec 12 09:32:53     2026
+1526 hologrammes, local MAD K = 14.99, SUM_OF_LAPLACIAN sum_size 9, passe-haut 15
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+   100 / 1526 hologrammes, 0.53 s par hologramme, reste 13 min
+   200 / 1526 hologrammes, 0.52 s par hologramme, reste 11 min
+   300 / 1526 hologrammes, 0.52 s par hologramme, reste 11 min
+   400 / 1526 hologrammes, 0.52 s par hologramme, reste 10 min
+   500 / 1526 hologrammes, 0.51 s par hologramme, reste 9 min
+   600 / 1526 hologrammes, 0.51 s par hologramme, reste 8 min
+   700 / 1526 hologrammes, 0.51 s par hologramme, reste 7 min
+   800 / 1526 hologrammes, 0.51 s par hologramme, reste 6 min
+   900 / 1526 hologrammes, 0.51 s par hologramme, reste 5 min
+   1000 / 1526 hologrammes, 0.51 s par hologramme, reste 5 min
+   1100 / 1526 hologrammes, 0.51 s par hologramme, reste 4 min
+   1200 / 1526 hologrammes, 0.51 s par hologramme, reste 3 min
+   1300 / 1526 hologrammes, 0.51 s par hologramme, reste 2 min
+   1400 / 1526 hologrammes, 0.51 s par hologramme, reste 1 min
+   1500 / 1526 hologrammes, 0.51 s par hologramme, reste 0 min
+   1526 / 1526 hologrammes, 0.51 s par hologramme, reste 0 min
+
+Temoins SINGLE (un objet seul, 10 hologrammes par classe)
+                   classe  n  detectes  fragmentes  fausses_hors_boite  ex_moy_um  ey_moy_um  ez_moy_um  ex_std_um  ey_std_um  ez_std_um  voxels  fwhm_x_um  fwhm_y_um  fwhm_z_um
+couchees_perpendiculaires 10        10           0                   0      0.004      0.028     -0.037      0.031      0.060      0.098   196.5      1.581      1.680      1.252
+           couchees_axe_X 10        10           0                   3     -0.024      0.007     -0.023      0.064      0.028      0.049   167.5      1.699      1.579      1.192
+                   debout 10        10           0                   2      0.010     -0.004     -0.073      0.013      0.015      0.045   439.5      1.573      1.573      1.366
+               aleatoires 10        10           0                   3     -0.006      0.017     -0.059      0.031      0.028      0.067   316.5      1.615      1.591      1.300
+
+d50 et d90 (um), centre a centre puis entre surfaces; '<=' : deja atteint a la plus petite distance generee
+   aleatoires                 alpha   0  d50     3.38 ( 2.22)   d90     3.85 ( 2.71)
+   aleatoires                 alpha  15  d50     2.75 ( 1.65)   d90     5.70 ( 4.68)
+   aleatoires                 alpha  30  d50     4.50 ( 3.42)   d90     5.70 ( 4.49)
+   aleatoires                 alpha  45  d50     6.25 ( 5.25)   d90     6.85 ( 5.68)
+   aleatoires                 alpha  60  d50     5.50 ( 4.36)   d90     6.70 ( 5.54)
+   aleatoires                 alpha  75  d50    10.50 ( 9.39)   d90    11.70 (10.56)
+   aleatoires                 alpha  90  d50    16.25 (15.13)   d90    19.25 (18.07)
+   couchees_axe_X             alpha   0  d50     2.38 ( 0.88)   d90     2.85 ( 1.35)
+   couchees_axe_X             alpha  15  d50     2.38 ( 0.91)   d90     2.85 ( 1.38)
+   couchees_axe_X             alpha  30  d50     2.62 ( 1.25)   d90     2.92 ( 1.55)
+   couchees_axe_X             alpha  45  d50     2.62 ( 1.39)   d90     2.92 ( 1.68)
+   couchees_axe_X             alpha  60  d50     2.88 ( 1.80)   d90     3.35 ( 2.26)
+   couchees_axe_X             alpha  75  d50     3.88 ( 2.96)   d90     4.70 ( 3.77)
+   couchees_axe_X             alpha  90  d50    17.50 (16.70)   d90    19.50 (18.70)
+   couchees_perpendiculaires  alpha   0  d50     6.50 ( 5.70)   d90     7.70 ( 6.90)
+   couchees_perpendiculaires  alpha  15  d50     5.75 ( 4.95)   d90     7.70 ( 6.90)
+   couchees_perpendiculaires  alpha  30  d50     7.25 ( 6.45)   d90     7.85 ( 7.05)
+   couchees_perpendiculaires  alpha  45  d50     7.50 ( 6.70)   d90     7.90 ( 7.10)
+   couchees_perpendiculaires  alpha  60  d50     7.75 ( 6.95)   d90     9.40 ( 8.60)
+   couchees_perpendiculaires  alpha  75  d50     3.75 ( 2.95)   d90    11.40 (10.60)
+   couchees_perpendiculaires  alpha  90  d50    17.50 (16.70)   d90    19.50 (18.70)
+   debout                     alpha   0  d50     5.50 ( 4.70)   d90     6.70 ( 5.90)
+   debout                     alpha  15  d50     5.75 ( 4.81)   d90     6.70 ( 5.75)
+   debout                     alpha  30  d50     5.50 ( 4.39)   d90     5.90 ( 4.78)
+   debout                     alpha  45  d50     6.25 ( 4.98)   d90     6.85 ( 5.57)
+   debout                     alpha  60  d50     4.75 ( 3.36)   d90     9.40 ( 8.00)
+   debout                     alpha  75  d50    11.50 (10.03)   d90    14.10 (12.63)
+   debout                     alpha  90  d50    17.50 (16.00)   d90    19.50 (18.00)
+
+Fausses detections hors de la boite: 364 sur 1526 hologrammes
+Repartition des categories, toutes paires:
+categorie                  0  1 (fusion)  2 resolue  2 mal placees   >2
+classe                                                                 
+aleatoires                 0         144        174              6   55
+couchees_axe_X             0         129        203              0   22
+couchees_perpendiculaires  0         127        149              7  116
+debout                     0         128        139              7   80
+
+Paires fusionnees: voxels de la composante / voxels d'un objet seul (mediane), par classe et alpha
+angle_deg                  0.0   15.0  30.0  45.0  60.0  75.0  90.0
+classe                                                             
+aleatoires                 2.48  2.21  1.90  1.92  2.18  2.68  2.91
+couchees_axe_X             2.36  2.28  2.81  2.68  3.28  4.09  4.03
+couchees_perpendiculaires  4.28  4.36  4.78  2.46  2.64  3.59  3.49
+debout                     2.65  2.87  2.59  2.24  2.03  3.07  3.53
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_bacteria_pairs\resultats_K14.99_SUM_OF_LAPLACIAN_rep3
+===== fini Sat Dec 12 09:46:21     2026

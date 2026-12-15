@@ -1,5 +1,5 @@
 {
-    "mean_hologram_image_path": "C:/TRAVAIL/RepositoriesGithub/HOLOTRACKER/Film REF/bacteria/mean/mean_arith.tif",
+    "mean_hologram_image_path": "C:/TRAVAIL/RepositoriesGithub/HOLOTRACKER/Film REF 2\\mean\\mean_arith.tif",
     "wavelength": "660e-9",
     "medium_optical_index": "1.33",
     "holo_size_x": "1024",
@@ -21,7 +21,7 @@
     "connectivity": "26",
     "min_voxel": "0",
     "max_voxel": "0",
-    "holograms_directory": "C:/TRAVAIL/RepositoriesGithub/HOLOTRACKER/Film REF/bacteria",
+    "holograms_directory": "C:/TRAVAIL/RepositoriesGithub/HOLOTRACKER/Film REF 2",
     "image_type": "BMP",
     "additional_display": "Centroid positions"
 }

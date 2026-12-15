@@ -32,7 +32,7 @@ Pour chaque (indice, diametre, distance zc):
     alors tire de plusieurs micrometres vers la camera, pour des raisons qui ne tiennent pas a
     la BPM.
 
-Sorties, dans carte_validite/:
+Sorties, dans carte_validite_up4x4/ (masque sur-echantillonne comme les jeux de donnees):
     simulations_bpm/          hologrammes BPM
     simulations_mie/          hologrammes de Mie (cache, recalcules s'ils manquent)
     carte_validite.csv        une ligne par configuration
@@ -67,7 +67,11 @@ import matplotlib.pyplot as plt
 INDICES = [1.354, 1.40, 1.45, 1.50, 1.58]
 DIAMETRES_UM = [0.8, 1.5, 1.9]
 DISTANCES_UM = [20, 40]
-SORTIE = os.path.join(ICI, "carte_validite")
+# masque sur-echantillonne 4 fois en XY et en Z, comme les jeux de donnees de l'article
+# (BACTERIA, SPHERE_PAIRS...). La premiere carte (carte_validite/, 2026-12-04) avait 2 en XY
+# et 8 en Z, la valeur par defaut du simulateur de spheres.
+UPSCALE_XY, UPSCALE_Z = 4, 4
+SORTIE = os.path.join(ICI, "carte_validite_up{}x{}".format(UPSCALE_XY, UPSCALE_Z))
 SIMULATIONS = os.path.join(SORTIE, "simulations_bpm")
 SIMULATIONS_MIE = os.path.join(SORTIE, "simulations_mie")
 DX = comp.DX
@@ -98,7 +102,8 @@ def genere_bpm_manquants():
                 subprocess.run([sys.executable, os.path.join(ICI, "generer_bpm_sphere_unique.py")]
                                + [str(z) for z in manquants]
                                + ["--rayon", repr(d_um * 0.5e-6), "--indice", repr(n),
-                                  "--sortie", SIMULATIONS, "--prefixe", p],
+                                  "--sortie", SIMULATIONS, "--prefixe", p,
+                                  "--upscale", str(UPSCALE_XY), str(UPSCALE_Z)],
                                check=True, stdout=subprocess.DEVNULL)
                 print("BPM", p, "fait", flush=True)
 

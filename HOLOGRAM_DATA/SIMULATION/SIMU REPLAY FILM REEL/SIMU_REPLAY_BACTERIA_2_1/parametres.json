@@ -1,0 +1,93 @@
+{
+  "nom": "replay_film_REF_2_0011",
+  "source": "C:/TRAVAIL/RepositoriesGithub/HOLOTRACKER\\report_bacteria_dynamics\\resultats_film_REF_2",
+  "premiere_image_source": 11,
+  "images": 100,
+  "graine": 20,
+  "trajectoires": 41,
+  "nageuses": 4,
+  "nageuses_orientees_par_la_vitesse": 4,
+  "trajectoires_z_ramene": 1,
+  "bacteries_par_image": {
+    "min": 33,
+    "mediane": 39.0,
+    "max": 41
+  },
+  "orientation": {
+    "V_ALIGN_um_par_image": 0.3,
+    "D_r_non_nageuses_rad2_par_image": 0.03
+  },
+  "filtrage": {
+    "trajectoires_detectees": 117,
+    "fantomes": 10,
+    "courtes": 66,
+    "retirees": 76,
+    "gardees": 41,
+    "apparitions_en_plein_champ_gardees": 8,
+    "disparitions_en_plein_champ_gardees": 0,
+    "criteres": {
+      "longueur_min_images_sur_tout_le_film": 100,
+      "fantome": {
+        "empile_xy_um": 2.0,
+        "empile_z_um": [
+          3.5,
+          11.0
+        ],
+        "empile_part": 0.5,
+        "empile_min_images": 5,
+        "rapport_voxels_max": 0.25
+      }
+    }
+  },
+  "sans_chevauchement": {
+    "ecart_min_surfaces_um": 0.2,
+    "demi_rampe_images": 5,
+    "lissages": 4,
+    "tours": 0,
+    "trajectoires_corrigees": 0,
+    "points_corriges": 0,
+    "points": 3805,
+    "correction_um": {
+      "mediane": 0.0,
+      "max": 0.0
+    },
+    "variation_correction_max_um_par_image": 0.0,
+    "variations_correction_sup_0_2_um": 0,
+    "pas_d_image": 3764
+  },
+  "z_min_um": 0.5,
+  "positions_non_nageuses": "brutes (Link), trous interpolés, sans lissage",
+  "lissage_nageuses": "régression locale du second degré sur ± 3 images (dynamique_bacteries.py)",
+  "optique": {
+    "nb_pix": 1024,
+    "pixel_m": 7e-06,
+    "grossissement": 40.0,
+    "longueur_onde_m": 6.6e-07,
+    "indice_milieu": 1.33
+  },
+  "bacteries_taille_um": {
+    "longueur": [
+      1.4,
+      1.6
+    ],
+    "epaisseur": [
+      0.7,
+      0.9
+    ]
+  },
+  "indice_bacterie": 1.354,
+  "simulation": {
+    "upscale_factor": 4,
+    "upscale_factor_z": 4,
+    "step_um": 0.5,
+    "chunk_planes": 24,
+    "border": 256,
+    "delta_n": 0.02400000000000002,
+    "length_um": 1.5,
+    "thickness_um": 0.8
+  },
+  "bruit_capteur": 0.015,
+  "gris_fond_bmp": 120.0,
+  "hologrammes": true,
+  "generateur": "Simu-Bacteria-Holograms/SIMU_FILM_REF/generate_film_ref_replay.py"
+}

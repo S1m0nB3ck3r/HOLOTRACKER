@@ -4,7 +4,7 @@
 Filename: benchmark_complet.py
 
 Description:
-Toutes les combinaisons seuil x detection, mesurees sur les hologrammes simules de 'SIMULATED HOLO/' (verite terrain
+Toutes les combinaisons seuil x detection, mesurees sur les hologrammes simules de 'HOLOGRAM_DATA/SIMULATION/BACTERIA/' (verite terrain
 connue) puis sur le film reel, avec les temps de chaque etape.
 
     seuils            global            moyenne + K x ecart-type du volume entier
@@ -195,7 +195,7 @@ class Chaine:
 
 def mesure_simulation(chaine):
     lignes = []
-    for dossier in banc.dossiers_simulation(os.path.join(RACINE, "SIMULATED HOLO")):
+    for dossier in banc.dossiers_simulation(os.path.join(RACINE, "HOLOGRAM_DATA", "SIMULATION", "BACTERIA")):
         for n in banc.numeros_hologrammes(dossier):
             h, vrai, phi = banc.lire_simulation(dossier, n)
             chaine.volume_de_focus(h)
@@ -220,7 +220,7 @@ def mesure_simulation(chaine):
 
 def mesure_film(chaine, meilleurs, nb_images):
     # Le film est range par sequence depuis le 2026-10-16: les bmp sont dans bacteria/.
-    film = os.path.join(RACINE, "Film REF", "bacteria")
+    film = os.path.join(RACINE, "HOLOGRAM_DATA", "REEL", "bacteria 1")
     images = sorted(i for i in os.listdir(film) if i.lower().endswith(".bmp"))[:nb_images]
     h_moyen = np.load(os.path.join(film, "mean", "mean_holo.npy"))
     collecte = {cle: [] for cle in meilleurs}

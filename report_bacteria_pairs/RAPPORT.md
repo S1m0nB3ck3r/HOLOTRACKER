@@ -254,3 +254,60 @@ voxels.
     `artefacts_taille.png` : les artefacts ;
   - `vues_franges.png`, `vues_laterales.png`, `vues_fantomes.png` : les vues ;
 - `resultats_K25/min_voxels_200/` : le classement et les figures avec le filtre de taille.
+
+## 2026-12-12 — jeu SPHERE_PAIRS (billes de 2 µm) supprimé
+
+Le jeu `HOLOGRAM_DATA/SIMULATION/SPHERE_PAIRS` (billes de 2 µm, généré le 2026-12-06) a été
+supprimé à la demande de l'auteur. La publication mesure la séparation des paires sur
+`SPHERE_PAIRS_D08` uniquement : billes de 0,8 µm (l'épaisseur d'une bactérie), indice 1,354,
+dont l'écart entre surfaces vaut simplement d − 0,8 µm. Les résultats de la classe « billes »
+cités plus haut restent dans les dossiers `resultats_K*` mais ne peuvent plus être recalculés.
+
+## 2026-12-15 — paires de bactéries quelconques (jeu léger, dans git)
+
+`BACTERIA_PAIRS` (5 Go) ne tient pas dans git. Il est remplacé dans le dépôt par
+`HOLOGRAM_DATA/SIMULATION/BACTERIA_PAIRS_ALEATOIRES` (~270 Mo). Ce jeu compte 30 paires par distance,
+avec 10 distances de 2 à 20 µm. L'axe de chaque paire et l'orientation de ses deux bâtonnets sont tirés
+au hasard, de façon isotrope (README du jeu). Le jeu répond à la question d'un vrai échantillon : à
+partir de quelle distance deux bactéries quelconques sont-elles séparées ? Mêmes réglages et même
+classement que ci-dessus : `etude_paires_aleatoires.py` réutilise `mesure()` et `classement()` de
+`etude_separation_paires.py`.
+
+Les bactéries ne se touchent jamais : l'écart entre surfaces vaut au moins 0,55 µm. Une première version
+commençait à 1 µm, où les deux bactéries étaient au contact (écart < 0,2 µm). Ce point a été retiré, et le
+jeu régénéré.
+
+| d (µm) | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 10 | 14 | 20 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| paires résolues / 30 | 0 | 1 | 2 | 3 | 13 | 22 | 25 | 27 | 26 | 30 |
+| axe < 30° du plan XY | 0 | 0,06 | 0 | 0,08 | 0,92 | 0,92 | 1 | 1 | 1 | 1 |
+| axe à plus de 60° | 0 | 0 | 0 | 0 | 0 | 0,33 | 0,20 | 0,50 | 0,43 | 1 |
+
+- **d50 = 6,2 µm** pour deux bactéries quelconques. Avec les tirages de la première version, il valait
+  6,0 µm : il est stable.
+- **Les paires proches du plan XY se séparent brutalement entre 5 et 6 µm**, comme les classes fixes en
+  latéral (d50 ≈ 6,5 µm à α = 0°).
+- **Le taux plafonne vers 85 à 90 % entre 8 et 14 µm** : c'est la part des paires quasi axiales, qui ne
+  se séparent qu'au-delà de 10 µm.
+- **d90 n'est pas mesurable avec ce jeu.** Le taux atteint 0,90 à 10 µm puis redescend à 0,87 à 14 µm
+  (26/30), si bien que d90 vaut 15,5 µm par interpolation. Avec les tirages de la première version, il
+  valait 10 µm. Le plateau est trop proche de 90 % pour que 30 paires tranchent.
+- **Sous 6 µm, peu de paires sont résolues** (au plus 3 sur 30). Elles fusionnent à 2 µm, et donnent
+  souvent plus de deux détections entre 3 et 8 µm (franges et fantômes, section 3).
+- **Aucune fausse détection hors de la boite** sur les 300 hologrammes.
+
+**Accord avec l'ancien jeu.** On prédit le taux attendu à partir de la grille de `BACTERIA_PAIRS` : on prend
+la classe `aleatoires`, angle par angle, et on pondère chaque angle α par cos α, la densité d'un axe
+isotrope. Le taux mesuré sur le nouveau jeu est dans l'intervalle de Wilson à 95 % pour 8 distances sur 9
+(14 µm n'existe pas dans l'ancienne grille). Seul écart : à 6 µm, 0,43 mesuré contre 0,26 prédit, au milieu
+de la transition, où le taux varie le plus vite. Les deux tirages successifs ont donné le même écart à
+6 µm. L'ancienne grille ne place l'axe que dans le plan XZ, par pas de 15° ; c'est une explication
+possible, non vérifiée.
+
+**Limite propre au tirage indépendant.** Chaque distance a ses propres 30 tirages. La part de paires
+inclinées varie donc d'une distance à l'autre : l'élévation médiane va de 22° à 41°. Avec 30 paires, un taux
+de 50 % est connu à ±18 points près (intervalle de Wilson à 95 %). Le d50 est robuste, pas le d90.
+
+Fichiers : `etude_paires_aleatoires.py`, `journal_aleatoires.txt`, `resultats_aleatoires_K25/`
+(`taux_par_distance.csv`, `taux_par_elevation.csv`, `d50_d90.csv`, `mesures.csv`,
+`taux_resolution_aleatoires.png`).

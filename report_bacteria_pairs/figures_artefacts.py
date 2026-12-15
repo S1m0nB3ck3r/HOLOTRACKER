@@ -224,7 +224,7 @@ def volume_rapport_au_seuil(chemin_holo):
     from focus import Focus_type
     from CCL3D import calc_threshold_local, mailles_fond_mad
 
-    h = np.load(chemin_holo).astype(np.float32)
+    h = etude.lire_hologramme(chemin_holo)
     h_net = h / h.mean()
     bufs = [cp.zeros((etude.NB_PIX, etude.NB_PIX), dtype=t) for t in
             (cp.complex64,) * 3 + (cp.float32,) + (cp.complex64,) * 2]
@@ -259,7 +259,7 @@ def vues(exemples, index, detections, art_tailles, nom, titre, sortie, demi_z=25
         objets = np.array(etude.positions_vraies(ligne))
         milieu = objets.mean(axis=0)
         d_rapport = volume_rapport_au_seuil(os.path.join(etude.JEUX[ligne.jeu],
-                                                         ligne.hologram_npy))
+                                                         ligne.hologram_bmp))
         ix, iy = int(milieu[0] / etude.DX), int(milieu[1] / etude.DX)
         x0, x1 = ix - demi_xy, ix + demi_xy
         y0, y1 = iy - demi_xy, iy + demi_xy
@@ -285,15 +285,16 @@ def vues(exemples, index, detections, art_tailles, nom, titre, sortie, demi_z=25
         ax.contour(np.linspace(*etendue_x, xz.shape[1]), np.linspace(*etendue_z, xz.shape[0]),
                    xz, levels=[1], colors="#00e5ff", linewidths=0.8)
         ax.plot((objets[:, 0] - milieu[0]) * 1e6, (objets[:, 2] - milieu[2]) * 1e6, "x",
-                color="white", markersize=8, markeredgewidth=1.8, label="bacterie vraie")
+                color="white", markersize=8, markeredgewidth=1.8, label="true bacterium")
         ax.axhline((z_plan - milieu[2]) * 1e6, color="white", linestyle=":", linewidth=0.8)
+        # frange: cercle, fantome: carre (formes distinctes, lisibles en noir et blanc)
         for _, r in a.iterrows():
-            ax.plot(r.dx_um, r.dz_um, "o", markerfacecolor="none", markersize=9,
-                    markeredgecolor="#ffea00" if r.voxels < TAILLE_FANTOME else "#00ff6a",
+            ax.plot(r.dx_um, r.dz_um, "o" if r.voxels < TAILLE_FANTOME else "s",
+                    markerfacecolor="none", markersize=9, markeredgecolor="white",
                     markeredgewidth=1.5)
         ax.set_title(legende, fontsize=9)
-        ax.set_xlabel("X - Xc (um)")
-        ax.set_ylabel("Z - Zc (um)" if k == 0 else "")
+        ax.set_xlabel("$x - x_c$ (µm)")
+        ax.set_ylabel("$z - z_c$ (µm)" if k == 0 else "")
         ax.grid(False)
 
         ax = axes[1, k]
@@ -301,17 +302,17 @@ def vues(exemples, index, detections, art_tailles, nom, titre, sortie, demi_z=25
                   extent=(*etendue_x, *etendue_x))
         ax.contour(np.linspace(*etendue_x, xy.shape[1]), np.linspace(*etendue_x, xy.shape[0]),
                    xy, levels=[1], colors="#00e5ff", linewidths=0.8)
-        ax.set_title("plan Z - Zc = {:+.1f} um".format((iz * etude.DZ - milieu[2]) * 1e6),
+        ax.set_title("plane $z - z_c$ = {:+.1f} µm".format((iz * etude.DZ - milieu[2]) * 1e6),
                      fontsize=9)
-        ax.set_xlabel("X - Xc (um)")
-        ax.set_ylabel("Y - Yc (um)" if k == 0 else "")
+        ax.set_xlabel("$x - x_c$ (µm)")
+        ax.set_ylabel("$y - y_c$ (µm)" if k == 0 else "")
         ax.grid(False)
         print("   {} rep {} : {} detections, {} artefacts".format(case, rep, len(g), len(a)),
               flush=True)
-    fig.colorbar(im, ax=axes.ravel().tolist(), shrink=0.6, label="focus / seuil local")
-    fig.suptitle(titre + "\ncroix: bacteries vraies ; contour cyan: seuil (detecte a "
-                 "l'interieur) ; cercles: artefacts (jaune: frange, vert: fantome) ; "
-                 "pointilles: plan de la coupe XY", fontsize=9)
+    fig.colorbar(im, ax=axes.ravel().tolist(), shrink=0.6, label="focus / local threshold")
+    fig.suptitle(titre + "\ncrosses: true bacteria; contour: threshold (detected inside); "
+                 "circles: fringe artifacts; squares: ghosts; dotted line: plane of the xy "
+                 "section", fontsize=9)
     fig.savefig(os.path.join(sortie, nom), dpi=150, bbox_inches="tight")
     plt.close(fig)
 
@@ -352,17 +353,18 @@ def main():
 
     if a.vues:
         # franges: deux bacteries debout empilees selon Z, de plus en plus ecartees
-        franges = [("debout/SINGLE", 0, "debout, bacterie seule", 0.0)] + [
-            ("debout/angle_90/d_{:05.2f}um".format(d), 8, "debout, alpha 90, d = {:g} um"
-             .format(d), 0.0) for d in (5.0, 10.0, 15.0, 20.0)]
+        franges = [("debout/SINGLE", 0, "standing, single bacterium", 0.0)] + [
+            ("debout/angle_90/d_{:05.2f}um".format(d), 8,
+             r"standing, $\alpha$ = 90°, d = {:g} µm".format(d), 0.0)
+            for d in (5.0, 10.0, 15.0, 20.0)]
         vues(franges, index, detections, tailles, "vues_franges.png",
-             "Franges entre deux bacteries empilees selon Z", RESULTATS)
+             "Fringes between two standing bacteria stacked along z", RESULTATS)
         # paire laterale: deux bacteries couchees cote a cote, de plus en plus ecartees
         laterales = [("couchees_perpendiculaires/angle_00/d_{:05.2f}um".format(d), 0,
-                      "couchees cote a cote, alpha 0,\nd = {:g} um".format(d), 0.0)
+                      "lying side by side, $\\alpha$ = 0°,\nd = {:g} µm".format(d), 0.0)
                      for d in (3.0, 5.0, 6.0, 7.0, 8.0)]
         vues(laterales, index, detections, tailles, "vues_laterales.png",
-             "Deux bacteries couchees cote a cote (selon X)", RESULTATS)
+             "Two bacteria lying side by side (pair along x)", RESULTATS)
         # fantomes: les plus gros fantomes de bacteries, un par classe
         f = art[(art.fantomes > 0) & (art.classe != "billes")]
         f = f.sort_values("voxels_fantome_max", ascending=False).drop_duplicates("classe")
@@ -371,10 +373,10 @@ def main():
             t = tailles[(tailles.case == r.case) & (tailles.rep == r.rep)
                         & (tailles.voxels >= TAILLE_FANTOME)]
             k = t.voxels.to_numpy().argmax()     # le plus gros fantome de l'hologramme
-            exemples.append((r.case, r.rep, "{}\nalpha {:.0f}, d = {:g} um".format(
-                r.classe, r.angle_deg, r.d_um), t.dz_um.iloc[k]))
+            exemples.append((r.case, r.rep, "{}\n$\\alpha$ = {:.0f}°, d = {:g} µm".format(
+                etude.sf.NOMS_CLASSES[r.classe], r.angle_deg, r.d_um), t.dz_um.iloc[k]))
         vues(exemples, index, detections, tailles, "vues_fantomes.png",
-             "Fantomes: composantes de la taille d'une bacterie, sans bacterie", RESULTATS,
+             "Ghosts: bacterium-sized components with no bacterium", RESULTATS,
              demi_z=50e-6)
     print("\nresultats dans {}".format(RESULTATS))
     return 0

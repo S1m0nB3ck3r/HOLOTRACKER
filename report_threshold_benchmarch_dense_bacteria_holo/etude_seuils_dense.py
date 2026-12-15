@@ -6,7 +6,7 @@ Filename: etude_seuils_dense.py
 Description:
 Comparaison des quatre types de seuillage d'HOLOTRACKER, chacun suivi de la detection par
 composantes connexes (CCL3D + barycentres), avec le critere de focus SUM_OF_GRADIENT, sur
-les hologrammes denses de 'SIMULATED HOLO/' (N = 10 a 500 bacteries, 10 hologrammes par
+les hologrammes denses de 'HOLOGRAM_DATA/SIMULATION/BACTERIA/' (N = 10 a 500 bacteries, 10 hologrammes par
 densite). Le K de chaque type de seuil est optimise **pour chaque densite**.
 
     global          moyenne + K x ecart-type du volume entier          (calc_threshold)
@@ -82,7 +82,7 @@ from CCL3D import (CCA_CUDA_float, CCL3D, calc_threshold, calc_threshold_local,
 import benchmark_detection as banc          # lecture, appariement, optique du banc
 
 # --- parametres -------------------------------------------------------------------------
-SIMU = os.path.join(RACINE, "SIMULATED HOLO")
+SIMU = os.path.join(RACINE, "HOLOGRAM_DATA", "SIMULATION", "BACTERIA")
 
 # optique et volume: ceux du banc d'essai (240 plans de 0,5 um depuis le capteur)
 NB_PIX = banc.NB_PIX_X

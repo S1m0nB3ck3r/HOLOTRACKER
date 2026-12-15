@@ -1,0 +1,16 @@
+Ordre d'execution (depuis la racine du depot, GPU libre):
+
+1. Fidelite au code de Michel, sur un hologramme de BACTERIA/N100 (une minute):
+   python report_mad_adaptatif/etude_mad_adaptatif.py --verifie-michel
+
+2. Essai rapide sur les paires (40 hologrammes par jeu, plus les temoins):
+   python report_mad_adaptatif/etude_mad_adaptatif.py --parties paires --echantillon 40
+
+3. Etude complete, K de base 25 (paires: ~6 100 hologrammes, environ 1 h; densite: 100 hologrammes):
+   python report_mad_adaptatif/etude_mad_adaptatif.py > report_mad_adaptatif/journal_execution.txt 2>&1
+
+4. Optionnel, l'idee "K bas pour detecter, decoupage pour defaire les fusions":
+   python report_mad_adaptatif/etude_mad_adaptatif.py --parties densite --K-base 15 20 25
+
+Analyse et graphes seuls, sans GPU, a partir des CSV:
+   python report_mad_adaptatif/etude_mad_adaptatif.py --sans-mesure

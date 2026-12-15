@@ -6,7 +6,7 @@ Filename: etude_detection_dense.py
 Description:
 Precision, rappel, F1 et erreur de position en X, Y, Z de la detection par seuil global +
 CCL3D, pour chacune des cinq fonctions de focus elementaires, sur les hologrammes denses de
-'SIMULATED HOLO/' (N = 10 a 500 bacteries par hologramme, 10 hologrammes par densite).
+'HOLOGRAM_DATA/SIMULATION/BACTERIA/' (N = 10 a 500 bacteries par hologramme, 10 hologrammes par densite).
 
 Pour chaque hologramme:
   1. lecture et nettoyage par benchmark_detection.lire_simulation (division par la moyenne,
@@ -75,7 +75,7 @@ from CCL3D import CCA_CUDA_float, CCL3D, type_threshold
 import benchmark_detection as banc          # lecture, appariement, optique du banc
 
 # --- parametres -------------------------------------------------------------------------
-SIMU = os.path.join(RACINE, "SIMULATED HOLO")
+SIMU = os.path.join(RACINE, "HOLOGRAM_DATA", "SIMULATION", "BACTERIA")
 
 # optique et volume: ceux du banc d'essai (240 plans de 0,5 um depuis le capteur)
 NB_PIX = banc.NB_PIX_X

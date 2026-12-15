@@ -1,0 +1,1375 @@
+===== --sum-size 9 --passe-haut 0  Sat Dec 12 09:46:22     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 0.0 um, pixel objet 0.1750 um, filtre (0, 0), zero padding 0 px, SUM_OF_VARIANCE sum_size 9, mailles 25 x 64 x 64, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0]
+   N = 10 hologramme 0 fait
+   N = 10 hologramme 1 fait
+   N = 10 hologramme 2 fait
+   N = 10 hologramme 3 fait
+   N = 10 hologramme 4 fait
+   N = 10 hologramme 5 fait
+   N = 10 hologramme 6 fait
+   N = 10 hologramme 7 fait
+   N = 10 hologramme 8 fait
+   N = 10 hologramme 9 fait
+   N = 20 hologramme 0 fait
+   N = 20 hologramme 1 fait
+   N = 20 hologramme 2 fait
+   N = 20 hologramme 3 fait
+   N = 20 hologramme 4 fait
+   N = 20 hologramme 5 fait
+   N = 20 hologramme 6 fait
+   N = 20 hologramme 7 fait
+   N = 20 hologramme 8 fait
+   N = 20 hologramme 9 fait
+   N = 30 hologramme 0 fait
+   N = 30 hologramme 1 fait
+   N = 30 hologramme 2 fait
+   N = 30 hologramme 3 fait
+   N = 30 hologramme 4 fait
+   N = 30 hologramme 5 fait
+   N = 30 hologramme 6 fait
+   N = 30 hologramme 7 fait
+   N = 30 hologramme 8 fait
+   N = 30 hologramme 9 fait
+   N = 40 hologramme 0 fait
+   N = 40 hologramme 1 fait
+   N = 40 hologramme 2 fait
+   N = 40 hologramme 3 fait
+   N = 40 hologramme 4 fait
+   N = 40 hologramme 5 fait
+   N = 40 hologramme 6 fait
+   N = 40 hologramme 7 fait
+   N = 40 hologramme 8 fait
+   N = 40 hologramme 9 fait
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+   N = 300 hologramme 0 fait
+   N = 300 hologramme 1 fait
+   N = 300 hologramme 2 fait
+   N = 300 hologramme 3 fait
+   N = 300 hologramme 4 fait
+   N = 300 hologramme 5 fait
+   N = 300 hologramme 6 fait
+   N = 300 hologramme 7 fait
+   N = 300 hologramme 8 fait
+   N = 300 hologramme 9 fait
+   N = 400 hologramme 0 fait
+   N = 400 hologramme 1 fait
+   N = 400 hologramme 2 fait
+   N = 400 hologramme 3 fait
+   N = 400 hologramme 4 fait
+   N = 400 hologramme 5 fait
+   N = 400 hologramme 6 fait
+   N = 400 hologramme 7 fait
+   N = 400 hologramme 8 fait
+   N = 400 hologramme 9 fait
+   N = 500 hologramme 0 fait
+   N = 500 hologramme 1 fait
+   N = 500 hologramme 2 fait
+   N = 500 hologramme 3 fait
+   N = 500 hologramme 4 fait
+   N = 500 hologramme 5 fait
+   N = 500 hologramme 6 fait
+   N = 500 hologramme 7 fait
+   N = 500 hologramme 8 fait
+   N = 500 hologramme 9 fait
+
+local MAD  (K unique 25: F1 moyen 0.663 ; K par densite: F1 moyen 0.684)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    10   32.29      0.542   0.970  0.692     0.964   1.000     0.675    -0.019/0.102      -0.023/0.141      -0.116/1.801  
+    20      25      0.542   1.000  0.701     1.000   1.000     0.701    -0.003/0.120      -0.002/0.102       0.062/1.685  
+    30   32.29      0.540   0.993  0.699     1.000   1.000     0.691     0.004/0.106       0.005/0.111      -0.081/1.719  
+    40   32.29      0.535   0.985  0.693     0.979   1.000     0.686     0.001/0.098      -0.004/0.104       0.044/1.742  
+    50   32.29      0.548   0.978  0.702     0.962   1.000     0.688     0.006/0.104       0.002/0.101       0.101/1.718  
+   100      25      0.533   0.969  0.688     0.949   1.000     0.688     0.004/0.125      -0.000/0.121       0.035/1.734  
+   200      25      0.531   0.927  0.676     0.887   1.000     0.676     0.002/0.138      -0.001/0.142       0.078/1.662  
+   300   19.36      0.530   0.932  0.676     0.900   0.980     0.650     0.001/0.159       0.003/0.146       0.034/1.660  
+   400   19.36      0.544   0.845  0.662     0.783   0.958     0.619     0.001/0.182       0.001/0.181       0.001/1.643  
+   500   14.99      0.520   0.889  0.656     0.836   0.981     0.558    -0.002/0.188      -0.000/0.200       0.066/1.649  
+
+Rappel selon la distance au bord, toutes densites, K optimal par densite
+   local MAD    1 um: 0.736 (678)  3 um: 0.710 (720)  5 um: 0.743 (717)  7 um: 0.784 (700)  9 um: 0.839 (678)  12 um: 0.851 (1567)  18 um: 0.876 (1505)  25 um: 0.943 (2705)  40 um: 0.977 (4071)  75 um: 0.975 (3159)
+
+Temps median par hologramme (ms)
+etape
+focus                                  233.0
+propagation                            147.0
+seuil + CCL + barycentres local MAD    249.0
+statistiques global MAD                  4.0
+statistiques global sigma              412.0
+statistiques local MAD                  19.0
+statistiques local sigma               257.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_choix_focus_seuil\sensibilite\resultats_ss9_hp0_m64x25_local-MAD
+===== --sum-size 5  Sat Dec 12 09:57:50     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 0.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 0 px, SUM_OF_VARIANCE sum_size 5, mailles 25 x 64 x 64, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0]
+   N = 10 hologramme 0 fait
+   N = 10 hologramme 1 fait
+   N = 10 hologramme 2 fait
+   N = 10 hologramme 3 fait
+   N = 10 hologramme 4 fait
+   N = 10 hologramme 5 fait
+   N = 10 hologramme 6 fait
+   N = 10 hologramme 7 fait
+   N = 10 hologramme 8 fait
+   N = 10 hologramme 9 fait
+   N = 20 hologramme 0 fait
+   N = 20 hologramme 1 fait
+   N = 20 hologramme 2 fait
+   N = 20 hologramme 3 fait
+   N = 20 hologramme 4 fait
+   N = 20 hologramme 5 fait
+   N = 20 hologramme 6 fait
+   N = 20 hologramme 7 fait
+   N = 20 hologramme 8 fait
+   N = 20 hologramme 9 fait
+   N = 30 hologramme 0 fait
+   N = 30 hologramme 1 fait
+   N = 30 hologramme 2 fait
+   N = 30 hologramme 3 fait
+   N = 30 hologramme 4 fait
+   N = 30 hologramme 5 fait
+   N = 30 hologramme 6 fait
+   N = 30 hologramme 7 fait
+   N = 30 hologramme 8 fait
+   N = 30 hologramme 9 fait
+   N = 40 hologramme 0 fait
+   N = 40 hologramme 1 fait
+   N = 40 hologramme 2 fait
+   N = 40 hologramme 3 fait
+   N = 40 hologramme 4 fait
+   N = 40 hologramme 5 fait
+   N = 40 hologramme 6 fait
+   N = 40 hologramme 7 fait
+   N = 40 hologramme 8 fait
+   N = 40 hologramme 9 fait
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+   N = 300 hologramme 0 fait
+   N = 300 hologramme 1 fait
+   N = 300 hologramme 2 fait
+   N = 300 hologramme 3 fait
+   N = 300 hologramme 4 fait
+   N = 300 hologramme 5 fait
+   N = 300 hologramme 6 fait
+   N = 300 hologramme 7 fait
+   N = 300 hologramme 8 fait
+   N = 300 hologramme 9 fait
+   N = 400 hologramme 0 fait
+   N = 400 hologramme 1 fait
+   N = 400 hologramme 2 fait
+   N = 400 hologramme 3 fait
+   N = 400 hologramme 4 fait
+   N = 400 hologramme 5 fait
+   N = 400 hologramme 6 fait
+   N = 400 hologramme 7 fait
+   N = 400 hologramme 8 fait
+   N = 400 hologramme 9 fait
+   N = 500 hologramme 0 fait
+   N = 500 hologramme 1 fait
+   N = 500 hologramme 2 fait
+   N = 500 hologramme 3 fait
+   N = 500 hologramme 4 fait
+   N = 500 hologramme 5 fait
+   N = 500 hologramme 6 fait
+   N = 500 hologramme 7 fait
+   N = 500 hologramme 8 fait
+   N = 500 hologramme 9 fait
+
+local MAD  (K unique 25: F1 moyen 0.959 ; K par densite: F1 moyen 0.963)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    10   32.29      0.977   0.980  0.976     0.982   1.000     0.967     0.004/0.050       0.010/0.051      -0.047/0.188  
+    20      25      0.959   0.990  0.974     0.990   1.000     0.974    -0.004/0.030      -0.001/0.035      -0.054/0.143  
+    30      25      0.958   0.983  0.970     0.987   1.000     0.970    -0.005/0.042       0.001/0.027      -0.061/0.129  
+    40   32.29      0.988   0.985  0.986     0.985   1.000     0.979     0.001/0.049      -0.004/0.052      -0.066/0.165  
+    50      25      0.971   0.990  0.980     0.981   1.000     0.980     0.001/0.040       0.003/0.037      -0.073/0.163  
+   100      25      0.966   0.967  0.966     0.945   0.993     0.966     0.001/0.049       0.002/0.045      -0.064/0.169  
+   200      25      0.963   0.953  0.958     0.930   0.981     0.958     0.001/0.058      -0.001/0.057      -0.062/0.204  
+   300      25      0.967   0.926  0.946     0.900   0.967     0.946     0.000/0.067      -0.001/0.067      -0.068/0.226  
+   400   19.36      0.934   0.947  0.940     0.931   0.969     0.933     0.002/0.082       0.002/0.084      -0.064/0.297  
+   500   19.36      0.940   0.926  0.933     0.894   0.981     0.921    -0.000/0.081       0.000/0.082      -0.064/0.290  
+
+Rappel selon la distance au bord, toutes densites, K optimal par densite
+   local MAD    1 um: 0.622 (678)  3 um: 0.738 (720)  5 um: 0.795 (717)  7 um: 0.873 (700)  9 um: 0.891 (678)  12 um: 0.946 (1567)  18 um: 0.967 (1505)  25 um: 0.989 (2705)  40 um: 0.995 (4071)  75 um: 0.997 (3159)
+
+Temps median par hologramme (ms)
+etape
+focus                                  129.0
+propagation                            148.0
+seuil + CCL + barycentres local MAD    250.0
+statistiques global MAD                  4.0
+statistiques global sigma              413.0
+statistiques local MAD                  19.0
+statistiques local sigma               257.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_choix_focus_seuil\sensibilite\resultats_ss5_hp15_m64x25_local-MAD
+===== --sum-size 7  Sat Dec 12 10:11:04     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 0.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 0 px, SUM_OF_VARIANCE sum_size 7, mailles 25 x 64 x 64, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0]
+   N = 10 hologramme 0 fait
+   N = 10 hologramme 1 fait
+   N = 10 hologramme 2 fait
+   N = 10 hologramme 3 fait
+   N = 10 hologramme 4 fait
+   N = 10 hologramme 5 fait
+   N = 10 hologramme 6 fait
+   N = 10 hologramme 7 fait
+   N = 10 hologramme 8 fait
+   N = 10 hologramme 9 fait
+   N = 20 hologramme 0 fait
+   N = 20 hologramme 1 fait
+   N = 20 hologramme 2 fait
+   N = 20 hologramme 3 fait
+   N = 20 hologramme 4 fait
+   N = 20 hologramme 5 fait
+   N = 20 hologramme 6 fait
+   N = 20 hologramme 7 fait
+   N = 20 hologramme 8 fait
+   N = 20 hologramme 9 fait
+   N = 30 hologramme 0 fait
+   N = 30 hologramme 1 fait
+   N = 30 hologramme 2 fait
+   N = 30 hologramme 3 fait
+   N = 30 hologramme 4 fait
+   N = 30 hologramme 5 fait
+   N = 30 hologramme 6 fait
+   N = 30 hologramme 7 fait
+   N = 30 hologramme 8 fait
+   N = 30 hologramme 9 fait
+   N = 40 hologramme 0 fait
+   N = 40 hologramme 1 fait
+   N = 40 hologramme 2 fait
+   N = 40 hologramme 3 fait
+   N = 40 hologramme 4 fait
+   N = 40 hologramme 5 fait
+   N = 40 hologramme 6 fait
+   N = 40 hologramme 7 fait
+   N = 40 hologramme 8 fait
+   N = 40 hologramme 9 fait
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+   N = 300 hologramme 0 fait
+   N = 300 hologramme 1 fait
+   N = 300 hologramme 2 fait
+   N = 300 hologramme 3 fait
+   N = 300 hologramme 4 fait
+   N = 300 hologramme 5 fait
+   N = 300 hologramme 6 fait
+   N = 300 hologramme 7 fait
+   N = 300 hologramme 8 fait
+   N = 300 hologramme 9 fait
+   N = 400 hologramme 0 fait
+   N = 400 hologramme 1 fait
+   N = 400 hologramme 2 fait
+   N = 400 hologramme 3 fait
+   N = 400 hologramme 4 fait
+   N = 400 hologramme 5 fait
+   N = 400 hologramme 6 fait
+   N = 400 hologramme 7 fait
+   N = 400 hologramme 8 fait
+   N = 400 hologramme 9 fait
+   N = 500 hologramme 0 fait
+   N = 500 hologramme 1 fait
+   N = 500 hologramme 2 fait
+   N = 500 hologramme 3 fait
+   N = 500 hologramme 4 fait
+   N = 500 hologramme 5 fait
+   N = 500 hologramme 6 fait
+   N = 500 hologramme 7 fait
+   N = 500 hologramme 8 fait
+   N = 500 hologramme 9 fait
+
+local MAD  (K unique 25: F1 moyen 0.973 ; K par densite: F1 moyen 0.979)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    10   32.29      0.991   0.990  0.990     0.982   1.000     0.973    -0.002/0.025       0.004/0.020      -0.073/0.127  
+    20    41.7      0.972   0.995  0.983     1.000   1.000     0.974    -0.001/0.033      -0.001/0.027      -0.064/0.122  
+    30    41.7      0.981   0.987  0.983     0.987   1.000     0.973    -0.002/0.036      -0.000/0.025      -0.065/0.123  
+    40   53.86      0.993   0.985  0.989     0.985   1.000     0.981     0.001/0.034      -0.002/0.025      -0.059/0.120  
+    50   32.29      0.996   0.992  0.994     0.985   1.000     0.993     0.002/0.032       0.001/0.027      -0.072/0.133  
+   100   32.29      0.981   0.981  0.981     0.967   1.000     0.980     0.002/0.061      -0.001/0.047      -0.073/0.219  
+   200      25      0.978   0.978  0.978     0.966   0.996     0.978     0.001/0.052      -0.001/0.057      -0.064/0.195  
+   300      25      0.980   0.961  0.971     0.950   0.975     0.971     0.001/0.063      -0.002/0.066      -0.069/0.243  
+   400   19.36      0.966   0.964  0.965     0.953   0.984     0.962    -0.000/0.072      -0.001/0.072      -0.073/0.290  
+   500   19.36      0.969   0.947  0.958     0.924   0.987     0.945    -0.000/0.078      -0.000/0.077      -0.073/0.304  
+
+Rappel selon la distance au bord, toutes densites, K optimal par densite
+   local MAD    1 um: 0.761 (678)  3 um: 0.844 (720)  5 um: 0.883 (717)  7 um: 0.937 (700)  9 um: 0.937 (678)  12 um: 0.969 (1567)  18 um: 0.977 (1505)  25 um: 0.991 (2705)  40 um: 0.993 (4071)  75 um: 0.994 (3159)
+
+Temps median par hologramme (ms)
+etape
+focus                                  174.0
+propagation                            147.0
+seuil + CCL + barycentres local MAD    250.0
+statistiques global MAD                  4.0
+statistiques global sigma              412.0
+statistiques local MAD                  19.0
+statistiques local sigma               257.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_choix_focus_seuil\sensibilite\resultats_ss7_hp15_m64x25_local-MAD
+===== --sum-size 11  Sat Dec 12 10:23:15     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 0.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 0 px, SUM_OF_VARIANCE sum_size 11, mailles 25 x 64 x 64, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0]
+   N = 10 hologramme 0 fait
+   N = 10 hologramme 1 fait
+   N = 10 hologramme 2 fait
+   N = 10 hologramme 3 fait
+   N = 10 hologramme 4 fait
+   N = 10 hologramme 5 fait
+   N = 10 hologramme 6 fait
+   N = 10 hologramme 7 fait
+   N = 10 hologramme 8 fait
+   N = 10 hologramme 9 fait
+   N = 20 hologramme 0 fait
+   N = 20 hologramme 1 fait
+   N = 20 hologramme 2 fait
+   N = 20 hologramme 3 fait
+   N = 20 hologramme 4 fait
+   N = 20 hologramme 5 fait
+   N = 20 hologramme 6 fait
+   N = 20 hologramme 7 fait
+   N = 20 hologramme 8 fait
+   N = 20 hologramme 9 fait
+   N = 30 hologramme 0 fait
+   N = 30 hologramme 1 fait
+   N = 30 hologramme 2 fait
+   N = 30 hologramme 3 fait
+   N = 30 hologramme 4 fait
+   N = 30 hologramme 5 fait
+   N = 30 hologramme 6 fait
+   N = 30 hologramme 7 fait
+   N = 30 hologramme 8 fait
+   N = 30 hologramme 9 fait
+   N = 40 hologramme 0 fait
+   N = 40 hologramme 1 fait
+   N = 40 hologramme 2 fait
+   N = 40 hologramme 3 fait
+   N = 40 hologramme 4 fait
+   N = 40 hologramme 5 fait
+   N = 40 hologramme 6 fait
+   N = 40 hologramme 7 fait
+   N = 40 hologramme 8 fait
+   N = 40 hologramme 9 fait
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+   N = 300 hologramme 0 fait
+   N = 300 hologramme 1 fait
+   N = 300 hologramme 2 fait
+   N = 300 hologramme 3 fait
+   N = 300 hologramme 4 fait
+   N = 300 hologramme 5 fait
+   N = 300 hologramme 6 fait
+   N = 300 hologramme 7 fait
+   N = 300 hologramme 8 fait
+   N = 300 hologramme 9 fait
+   N = 400 hologramme 0 fait
+   N = 400 hologramme 1 fait
+   N = 400 hologramme 2 fait
+   N = 400 hologramme 3 fait
+   N = 400 hologramme 4 fait
+   N = 400 hologramme 5 fait
+   N = 400 hologramme 6 fait
+   N = 400 hologramme 7 fait
+   N = 400 hologramme 8 fait
+   N = 400 hologramme 9 fait
+   N = 500 hologramme 0 fait
+   N = 500 hologramme 1 fait
+   N = 500 hologramme 2 fait
+   N = 500 hologramme 3 fait
+   N = 500 hologramme 4 fait
+   N = 500 hologramme 5 fait
+   N = 500 hologramme 6 fait
+   N = 500 hologramme 7 fait
+   N = 500 hologramme 8 fait
+   N = 500 hologramme 9 fait
+
+local MAD  (K unique 25: F1 moyen 0.976 ; K par densite: F1 moyen 0.984)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    10   32.29      0.991   1.000  0.995     1.000   1.000     0.981    -0.006/0.035       0.005/0.037      -0.074/0.111  
+    20   69.56      0.981   1.000  0.990     1.000   1.000     0.978    -0.001/0.037      -0.004/0.047      -0.070/0.115  
+    30   69.56      0.987   0.987  0.987     0.987   1.000     0.984    -0.002/0.037       0.000/0.026      -0.069/0.141  
+    40   69.56      0.995   0.988  0.991     0.985   1.000     0.989     0.002/0.025       0.000/0.030      -0.067/0.115  
+    50   32.29      0.996   0.994  0.995     0.988   1.000     0.991     0.001/0.040       0.001/0.043      -0.076/0.176  
+   100      25      0.979   0.987  0.983     0.978   1.000     0.983     0.000/0.056      -0.003/0.066      -0.084/0.220  
+   200      25      0.986   0.981  0.983     0.970   1.000     0.983     0.001/0.059      -0.001/0.065      -0.073/0.227  
+   300   19.36      0.983   0.975  0.979     0.970   0.987     0.975    -0.000/0.079      -0.000/0.085      -0.074/0.318  
+   400   19.36      0.988   0.958  0.973     0.945   0.978     0.962    -0.001/0.086      -0.001/0.087      -0.078/0.353  
+   500   14.99      0.971   0.952  0.961     0.935   0.987     0.934    -0.001/0.106      -0.000/0.095      -0.074/0.386  
+
+Rappel selon la distance au bord, toutes densites, K optimal par densite
+   local MAD    1 um: 0.854 (678)  3 um: 0.887 (720)  5 um: 0.908 (717)  7 um: 0.953 (700)  9 um: 0.944 (678)  12 um: 0.967 (1567)  18 um: 0.978 (1505)  25 um: 0.984 (2705)  40 um: 0.986 (4071)  75 um: 0.986 (3159)
+
+Temps median par hologramme (ms)
+etape
+focus                                  308.0
+propagation                            147.0
+seuil + CCL + barycentres local MAD    250.0
+statistiques global MAD                  4.0
+statistiques global sigma              414.0
+statistiques local MAD                  19.0
+statistiques local sigma               258.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_choix_focus_seuil\sensibilite\resultats_ss11_hp15_m64x25_local-MAD
+===== --sum-size 13  Sat Dec 12 10:34:43     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 0.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 0 px, SUM_OF_VARIANCE sum_size 13, mailles 25 x 64 x 64, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0]
+   N = 10 hologramme 0 fait
+   N = 10 hologramme 1 fait
+   N = 10 hologramme 2 fait
+   N = 10 hologramme 3 fait
+   N = 10 hologramme 4 fait
+   N = 10 hologramme 5 fait
+   N = 10 hologramme 6 fait
+   N = 10 hologramme 7 fait
+   N = 10 hologramme 8 fait
+   N = 10 hologramme 9 fait
+   N = 20 hologramme 0 fait
+   N = 20 hologramme 1 fait
+   N = 20 hologramme 2 fait
+   N = 20 hologramme 3 fait
+   N = 20 hologramme 4 fait
+   N = 20 hologramme 5 fait
+   N = 20 hologramme 6 fait
+   N = 20 hologramme 7 fait
+   N = 20 hologramme 8 fait
+   N = 20 hologramme 9 fait
+   N = 30 hologramme 0 fait
+   N = 30 hologramme 1 fait
+   N = 30 hologramme 2 fait
+   N = 30 hologramme 3 fait
+   N = 30 hologramme 4 fait
+   N = 30 hologramme 5 fait
+   N = 30 hologramme 6 fait
+   N = 30 hologramme 7 fait
+   N = 30 hologramme 8 fait
+   N = 30 hologramme 9 fait
+   N = 40 hologramme 0 fait
+   N = 40 hologramme 1 fait
+   N = 40 hologramme 2 fait
+   N = 40 hologramme 3 fait
+   N = 40 hologramme 4 fait
+   N = 40 hologramme 5 fait
+   N = 40 hologramme 6 fait
+   N = 40 hologramme 7 fait
+   N = 40 hologramme 8 fait
+   N = 40 hologramme 9 fait
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+   N = 300 hologramme 0 fait
+   N = 300 hologramme 1 fait
+   N = 300 hologramme 2 fait
+   N = 300 hologramme 3 fait
+   N = 300 hologramme 4 fait
+   N = 300 hologramme 5 fait
+   N = 300 hologramme 6 fait
+   N = 300 hologramme 7 fait
+   N = 300 hologramme 8 fait
+   N = 300 hologramme 9 fait
+   N = 400 hologramme 0 fait
+   N = 400 hologramme 1 fait
+   N = 400 hologramme 2 fait
+   N = 400 hologramme 3 fait
+   N = 400 hologramme 4 fait
+   N = 400 hologramme 5 fait
+   N = 400 hologramme 6 fait
+   N = 400 hologramme 7 fait
+   N = 400 hologramme 8 fait
+   N = 400 hologramme 9 fait
+   N = 500 hologramme 0 fait
+   N = 500 hologramme 1 fait
+   N = 500 hologramme 2 fait
+   N = 500 hologramme 3 fait
+   N = 500 hologramme 4 fait
+   N = 500 hologramme 5 fait
+   N = 500 hologramme 6 fait
+   N = 500 hologramme 7 fait
+   N = 500 hologramme 8 fait
+   N = 500 hologramme 9 fait
+
+local MAD  (K unique 19.36: F1 moyen 0.969 ; K par densite: F1 moyen 0.982)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    10   32.29      0.991   1.000  0.995     1.000   1.000     0.947    -0.006/0.037       0.006/0.036      -0.081/0.135  
+    20   69.56      0.986   1.000  0.993     1.000   1.000     0.972    -0.001/0.040      -0.004/0.046      -0.071/0.119  
+    30   32.29      0.975   0.997  0.985     1.000   1.000     0.958    -0.005/0.062       0.004/0.046      -0.089/0.170  
+    40   53.86      0.988   0.995  0.991     0.995   1.000     0.978     0.001/0.025      -0.002/0.037      -0.070/0.129  
+    50   32.29      0.994   0.992  0.993     0.985   1.000     0.989    -0.002/0.061       0.003/0.069      -0.070/0.234  
+   100      25      0.977   0.984  0.981     0.974   1.000     0.977    -0.000/0.061      -0.004/0.069      -0.087/0.231  
+   200      25      0.988   0.977  0.983     0.964   1.000     0.981     0.001/0.066      -0.002/0.070      -0.070/0.220  
+   300   19.36      0.986   0.968  0.977     0.960   0.980     0.977    -0.002/0.084      -0.003/0.095      -0.071/0.339  
+   400   14.99      0.975   0.960  0.968     0.950   0.982     0.965    -0.000/0.113       0.001/0.115      -0.077/0.455  
+   500   14.99      0.980   0.937  0.958     0.918   0.978     0.946    -0.001/0.113      -0.001/0.108      -0.073/0.395  
+
+Rappel selon la distance au bord, toutes densites, K optimal par densite
+   local MAD    1 um: 0.864 (678)  3 um: 0.865 (720)  5 um: 0.908 (717)  7 um: 0.949 (700)  9 um: 0.937 (678)  12 um: 0.960 (1567)  18 um: 0.971 (1505)  25 um: 0.977 (2705)  40 um: 0.981 (4071)  75 um: 0.982 (3159)
+
+Temps median par hologramme (ms)
+etape
+focus                                  385.0
+propagation                            147.0
+seuil + CCL + barycentres local MAD    249.0
+statistiques global MAD                  4.0
+statistiques global sigma              412.0
+statistiques local MAD                  19.0
+statistiques local sigma               258.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_choix_focus_seuil\sensibilite\resultats_ss13_hp15_m64x25_local-MAD
+===== --sum-size 9 --maille 32 25  Sat Dec 12 10:45:56     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 0.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 0 px, SUM_OF_VARIANCE sum_size 9, mailles 25 x 32 x 32, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0]
+   N = 10 hologramme 0 fait
+   N = 10 hologramme 1 fait
+   N = 10 hologramme 2 fait
+   N = 10 hologramme 3 fait
+   N = 10 hologramme 4 fait
+   N = 10 hologramme 5 fait
+   N = 10 hologramme 6 fait
+   N = 10 hologramme 7 fait
+   N = 10 hologramme 8 fait
+   N = 10 hologramme 9 fait
+   N = 20 hologramme 0 fait
+   N = 20 hologramme 1 fait
+   N = 20 hologramme 2 fait
+   N = 20 hologramme 3 fait
+   N = 20 hologramme 4 fait
+   N = 20 hologramme 5 fait
+   N = 20 hologramme 6 fait
+   N = 20 hologramme 7 fait
+   N = 20 hologramme 8 fait
+   N = 20 hologramme 9 fait
+   N = 30 hologramme 0 fait
+   N = 30 hologramme 1 fait
+   N = 30 hologramme 2 fait
+   N = 30 hologramme 3 fait
+   N = 30 hologramme 4 fait
+   N = 30 hologramme 5 fait
+   N = 30 hologramme 6 fait
+   N = 30 hologramme 7 fait
+   N = 30 hologramme 8 fait
+   N = 30 hologramme 9 fait
+   N = 40 hologramme 0 fait
+   N = 40 hologramme 1 fait
+   N = 40 hologramme 2 fait
+   N = 40 hologramme 3 fait
+   N = 40 hologramme 4 fait
+   N = 40 hologramme 5 fait
+   N = 40 hologramme 6 fait
+   N = 40 hologramme 7 fait
+   N = 40 hologramme 8 fait
+   N = 40 hologramme 9 fait
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+   N = 300 hologramme 0 fait
+   N = 300 hologramme 1 fait
+   N = 300 hologramme 2 fait
+   N = 300 hologramme 3 fait
+   N = 300 hologramme 4 fait
+   N = 300 hologramme 5 fait
+   N = 300 hologramme 6 fait
+   N = 300 hologramme 7 fait
+   N = 300 hologramme 8 fait
+   N = 300 hologramme 9 fait
+   N = 400 hologramme 0 fait
+   N = 400 hologramme 1 fait
+   N = 400 hologramme 2 fait
+   N = 400 hologramme 3 fait
+   N = 400 hologramme 4 fait
+   N = 400 hologramme 5 fait
+   N = 400 hologramme 6 fait
+   N = 400 hologramme 7 fait
+   N = 400 hologramme 8 fait
+   N = 400 hologramme 9 fait
+   N = 500 hologramme 0 fait
+   N = 500 hologramme 1 fait
+   N = 500 hologramme 2 fait
+   N = 500 hologramme 3 fait
+   N = 500 hologramme 4 fait
+   N = 500 hologramme 5 fait
+   N = 500 hologramme 6 fait
+   N = 500 hologramme 7 fait
+   N = 500 hologramme 8 fait
+   N = 500 hologramme 9 fait
+
+local MAD  (K unique 19.36: F1 moyen 0.979 ; K par densite: F1 moyen 0.983)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    10   19.36      0.982   1.000  0.990     1.000   1.000     0.990    -0.007/0.033      -0.000/0.015      -0.073/0.105  
+    20    41.7      0.968   1.000  0.983     1.000   1.000     0.981    -0.001/0.057      -0.003/0.036      -0.077/0.121  
+    30   32.29      0.981   0.993  0.987     0.994   1.000     0.976    -0.004/0.040       0.003/0.037      -0.070/0.132  
+    40      25      0.983   0.997  0.990     0.995   1.000     0.987    -0.001/0.026      -0.004/0.038      -0.072/0.126  
+    50   32.29      0.996   0.992  0.994     0.985   1.000     0.991     0.001/0.033       0.000/0.031      -0.072/0.144  
+   100      25      0.986   0.984  0.985     0.972   1.000     0.983     0.000/0.050      -0.003/0.039      -0.077/0.159  
+   200      25      0.989   0.976  0.982     0.963   0.996     0.981    -0.000/0.054      -0.003/0.053      -0.065/0.197  
+   300   19.36      0.984   0.972  0.978     0.967   0.982     0.978    -0.001/0.067      -0.003/0.071      -0.078/0.253  
+   400   14.99      0.970   0.976  0.972     0.968   0.989     0.970    -0.001/0.079      -0.002/0.073      -0.081/0.312  
+   500   14.99      0.975   0.959  0.967     0.946   0.987     0.958    -0.001/0.082      -0.000/0.077      -0.079/0.322  
+
+Rappel selon la distance au bord, toutes densites, K optimal par densite
+   local MAD    1 um: 0.824 (678)  3 um: 0.885 (720)  5 um: 0.934 (717)  7 um: 0.961 (700)  9 um: 0.951 (678)  12 um: 0.976 (1567)  18 um: 0.985 (1505)  25 um: 0.988 (2705)  40 um: 0.994 (4071)  75 um: 0.991 (3159)
+
+Temps median par hologramme (ms)
+etape
+focus                                  233.0
+propagation                            147.0
+seuil + CCL + barycentres local MAD    248.0
+statistiques global MAD                  4.0
+statistiques global sigma              413.0
+statistiques local MAD                  18.0
+statistiques local sigma               245.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_choix_focus_seuil\sensibilite\resultats_ss9_hp15_m32x25_local-MAD
+===== --sum-size 9 --maille 128 25  Sat Dec 12 10:57:11     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 0.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 0 px, SUM_OF_VARIANCE sum_size 9, mailles 25 x 128 x 128, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0]
+   N = 10 hologramme 0 fait
+   N = 10 hologramme 1 fait
+   N = 10 hologramme 2 fait
+   N = 10 hologramme 3 fait
+   N = 10 hologramme 4 fait
+   N = 10 hologramme 5 fait
+   N = 10 hologramme 6 fait
+   N = 10 hologramme 7 fait
+   N = 10 hologramme 8 fait
+   N = 10 hologramme 9 fait
+   N = 20 hologramme 0 fait
+   N = 20 hologramme 1 fait
+   N = 20 hologramme 2 fait
+   N = 20 hologramme 3 fait
+   N = 20 hologramme 4 fait
+   N = 20 hologramme 5 fait
+   N = 20 hologramme 6 fait
+   N = 20 hologramme 7 fait
+   N = 20 hologramme 8 fait
+   N = 20 hologramme 9 fait
+   N = 30 hologramme 0 fait
+   N = 30 hologramme 1 fait
+   N = 30 hologramme 2 fait
+   N = 30 hologramme 3 fait
+   N = 30 hologramme 4 fait
+   N = 30 hologramme 5 fait
+   N = 30 hologramme 6 fait
+   N = 30 hologramme 7 fait
+   N = 30 hologramme 8 fait
+   N = 30 hologramme 9 fait
+   N = 40 hologramme 0 fait
+   N = 40 hologramme 1 fait
+   N = 40 hologramme 2 fait
+   N = 40 hologramme 3 fait
+   N = 40 hologramme 4 fait
+   N = 40 hologramme 5 fait
+   N = 40 hologramme 6 fait
+   N = 40 hologramme 7 fait
+   N = 40 hologramme 8 fait
+   N = 40 hologramme 9 fait
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+   N = 300 hologramme 0 fait
+   N = 300 hologramme 1 fait
+   N = 300 hologramme 2 fait
+   N = 300 hologramme 3 fait
+   N = 300 hologramme 4 fait
+   N = 300 hologramme 5 fait
+   N = 300 hologramme 6 fait
+   N = 300 hologramme 7 fait
+   N = 300 hologramme 8 fait
+   N = 300 hologramme 9 fait
+   N = 400 hologramme 0 fait
+   N = 400 hologramme 1 fait
+   N = 400 hologramme 2 fait
+   N = 400 hologramme 3 fait
+   N = 400 hologramme 4 fait
+   N = 400 hologramme 5 fait
+   N = 400 hologramme 6 fait
+   N = 400 hologramme 7 fait
+   N = 400 hologramme 8 fait
+   N = 400 hologramme 9 fait
+   N = 500 hologramme 0 fait
+   N = 500 hologramme 1 fait
+   N = 500 hologramme 2 fait
+   N = 500 hologramme 3 fait
+   N = 500 hologramme 4 fait
+   N = 500 hologramme 5 fait
+   N = 500 hologramme 6 fait
+   N = 500 hologramme 7 fait
+   N = 500 hologramme 8 fait
+   N = 500 hologramme 9 fait
+
+local MAD  (K unique 32.29: F1 moyen 0.967 ; K par densite: F1 moyen 0.982)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    10    41.7      0.991   0.990  0.990     0.982   1.000     0.986    -0.004/0.022       0.002/0.011      -0.072/0.094  
+    20   53.86      0.977   1.000  0.988     1.000   1.000     0.974    -0.002/0.032      -0.002/0.029      -0.082/0.121  
+    30   53.86      0.984   0.990  0.987     0.987   1.000     0.959    -0.002/0.042       0.002/0.025      -0.076/0.138  
+    40   69.56      0.995   0.990  0.992     0.985   1.000     0.983     0.001/0.028      -0.001/0.026      -0.067/0.116  
+    50   69.56      0.998   0.986  0.992     0.973   1.000     0.985     0.001/0.027       0.001/0.025      -0.074/0.136  
+   100    41.7      0.986   0.981  0.983     0.967   1.000     0.979     0.002/0.049      -0.002/0.043      -0.072/0.187  
+   200      25      0.978   0.981  0.980     0.972   0.996     0.978     0.001/0.053      -0.001/0.061      -0.071/0.223  
+   300      25      0.980   0.968  0.974     0.959   0.982     0.967     0.001/0.072      -0.001/0.076      -0.071/0.291  
+   400   19.36      0.973   0.969  0.971     0.962   0.982     0.947     0.000/0.086       0.000/0.080      -0.078/0.375  
+   500   19.36      0.981   0.945  0.963     0.923   0.981     0.917     0.000/0.083      -0.001/0.077      -0.074/0.334  
+
+Rappel selon la distance au bord, toutes densites, K optimal par densite
+   local MAD    1 um: 0.796 (678)  3 um: 0.861 (720)  5 um: 0.914 (717)  7 um: 0.949 (700)  9 um: 0.945 (678)  12 um: 0.967 (1567)  18 um: 0.977 (1505)  25 um: 0.986 (2705)  40 um: 0.991 (4071)  75 um: 0.990 (3159)
+
+Temps median par hologramme (ms)
+etape
+focus                                  231.0
+propagation                            147.0
+seuil + CCL + barycentres local MAD    247.0
+statistiques global MAD                  3.0
+statistiques global sigma              413.0
+statistiques local MAD                  18.0
+statistiques local sigma               346.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_choix_focus_seuil\sensibilite\resultats_ss9_hp15_m128x25_local-MAD
+===== --sum-size 9 --zero-padding 512  Sat Dec 12 11:08:34     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 0.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 512 px, SUM_OF_VARIANCE sum_size 9, mailles 25 x 64 x 64, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0]
+   N = 10 hologramme 0 fait
+   N = 10 hologramme 1 fait
+   N = 10 hologramme 2 fait
+   N = 10 hologramme 3 fait
+   N = 10 hologramme 4 fait
+   N = 10 hologramme 5 fait
+   N = 10 hologramme 6 fait
+   N = 10 hologramme 7 fait
+   N = 10 hologramme 8 fait
+   N = 10 hologramme 9 fait
+   N = 20 hologramme 0 fait
+   N = 20 hologramme 1 fait
+   N = 20 hologramme 2 fait
+   N = 20 hologramme 3 fait
+   N = 20 hologramme 4 fait
+   N = 20 hologramme 5 fait
+   N = 20 hologramme 6 fait
+   N = 20 hologramme 7 fait
+   N = 20 hologramme 8 fait
+   N = 20 hologramme 9 fait
+   N = 30 hologramme 0 fait
+   N = 30 hologramme 1 fait
+   N = 30 hologramme 2 fait
+   N = 30 hologramme 3 fait
+   N = 30 hologramme 4 fait
+   N = 30 hologramme 5 fait
+   N = 30 hologramme 6 fait
+   N = 30 hologramme 7 fait
+   N = 30 hologramme 8 fait
+   N = 30 hologramme 9 fait
+   N = 40 hologramme 0 fait
+   N = 40 hologramme 1 fait
+   N = 40 hologramme 2 fait
+   N = 40 hologramme 3 fait
+   N = 40 hologramme 4 fait
+   N = 40 hologramme 5 fait
+   N = 40 hologramme 6 fait
+   N = 40 hologramme 7 fait
+   N = 40 hologramme 8 fait
+   N = 40 hologramme 9 fait
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+   N = 300 hologramme 0 fait
+   N = 300 hologramme 1 fait
+   N = 300 hologramme 2 fait
+   N = 300 hologramme 3 fait
+   N = 300 hologramme 4 fait
+   N = 300 hologramme 5 fait
+   N = 300 hologramme 6 fait
+   N = 300 hologramme 7 fait
+   N = 300 hologramme 8 fait
+   N = 300 hologramme 9 fait
+   N = 400 hologramme 0 fait
+   N = 400 hologramme 1 fait
+   N = 400 hologramme 2 fait
+   N = 400 hologramme 3 fait
+   N = 400 hologramme 4 fait
+   N = 400 hologramme 5 fait
+   N = 400 hologramme 6 fait
+   N = 400 hologramme 7 fait
+   N = 400 hologramme 8 fait
+   N = 400 hologramme 9 fait
+   N = 500 hologramme 0 fait
+   N = 500 hologramme 1 fait
+   N = 500 hologramme 2 fait
+   N = 500 hologramme 3 fait
+   N = 500 hologramme 4 fait
+   N = 500 hologramme 5 fait
+   N = 500 hologramme 6 fait
+   N = 500 hologramme 7 fait
+   N = 500 hologramme 8 fait
+   N = 500 hologramme 9 fait
+
+local MAD  (K unique 25: F1 moyen 0.991 ; K par densite: F1 moyen 0.995)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    10      25      1.000   1.000  1.000     1.000   1.000     1.000    -0.008/0.037      -0.000/0.025      -0.085/0.146  
+    20    41.7      1.000   1.000  1.000     1.000   1.000     0.995    -0.003/0.041      -0.002/0.040      -0.085/0.136  
+    30   32.29      0.997   1.000  0.998     1.000   1.000     0.990    -0.006/0.062       0.004/0.044      -0.080/0.144  
+    40    41.7      1.000   1.000  1.000     1.000   1.000     0.994     0.001/0.018      -0.003/0.039      -0.068/0.117  
+    50    41.7      1.000   0.996  0.998     0.992   1.000     0.992     0.001/0.038       0.002/0.042      -0.072/0.155  
+   100   32.29      1.000   0.989  0.994     0.982   1.000     0.991     0.000/0.051      -0.002/0.044      -0.071/0.201  
+   200      25      0.996   0.992  0.994     0.988   1.000     0.994    -0.001/0.048      -0.001/0.059      -0.069/0.203  
+   300      25      0.998   0.984  0.991     0.981   0.990     0.991    -0.002/0.066      -0.000/0.070      -0.067/0.273  
+   400      25      0.997   0.976  0.987     0.967   0.987     0.987     0.000/0.064      -0.000/0.067      -0.071/0.274  
+   500   19.36      0.995   0.973  0.984     0.962   0.989     0.974     0.001/0.081      -0.001/0.070      -0.071/0.315  
+
+Rappel selon la distance au bord, toutes densites, K optimal par densite
+   local MAD    1 um: 0.910 (678)  3 um: 0.940 (720)  5 um: 0.972 (717)  7 um: 0.977 (700)  9 um: 0.975 (678)  12 um: 0.980 (1567)  18 um: 0.984 (1505)  25 um: 0.989 (2705)  40 um: 0.991 (4071)  75 um: 0.991 (3159)
+
+Temps median par hologramme (ms)
+etape
+focus                                  231.0
+propagation                            411.0
+seuil + CCL + barycentres local MAD    247.0
+statistiques global MAD                  3.0
+statistiques global sigma              412.0
+statistiques local MAD                  19.0
+statistiques local sigma               256.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_choix_focus_seuil\sensibilite\resultats_ss9_hp15_m64x25_zp512_local-MAD
+===== suivi des films simules  Sat Dec 12 11:20:13     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+==================== replay_film_REF_2_0011
+hologramme   1 :   33 objets, 1.33 s (propagation 0.57 + focus 0.31 + mailles 0.17 + seuil interpole et CCL 0.24 + barycentres 0.04)
+hologramme   2 :   34 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   3 :   34 objets, 0.68 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   4 :   34 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   5 :   34 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   6 :   34 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   7 :   34 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   8 :   34 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   9 :   34 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  10 :   34 objets, 0.68 s (propagation 0.13 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  11 :   34 objets, 0.68 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  12 :   34 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  13 :   34 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  14 :   35 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  15 :   35 objets, 0.69 s (propagation 0.14 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  16 :   35 objets, 0.68 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  17 :   35 objets, 0.68 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  18 :   35 objets, 0.68 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  19 :   35 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  20 :   36 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  21 :   37 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  22 :   37 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  23 :   36 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  24 :   36 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  25 :   36 objets, 0.68 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  26 :   36 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  27 :   36 objets, 0.68 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  28 :   36 objets, 0.68 s (propagation 0.13 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  29 :   36 objets, 0.68 s (propagation 0.13 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  30 :   36 objets, 0.68 s (propagation 0.13 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  31 :   36 objets, 0.68 s (propagation 0.13 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  32 :   36 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  33 :   36 objets, 0.68 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  34 :   37 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  35 :   39 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  36 :   37 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  37 :   38 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  38 :   38 objets, 0.68 s (propagation 0.14 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  39 :   38 objets, 0.68 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  40 :   38 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  41 :   38 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  42 :   38 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  43 :   38 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  44 :   41 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  45 :   38 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  46 :   38 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  47 :   44 objets, 0.68 s (propagation 0.13 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  48 :   39 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  49 :   39 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  50 :   39 objets, 0.68 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  51 :   39 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  52 :   39 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  53 :   39 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  54 :   39 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  55 :   39 objets, 0.69 s (propagation 0.14 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  56 :   39 objets, 0.70 s (propagation 0.15 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  57 :   39 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  58 :   40 objets, 0.68 s (propagation 0.12 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  59 :   39 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  60 :   41 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  61 :   39 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  62 :   39 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  63 :   39 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  64 :   39 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  65 :   39 objets, 0.68 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  66 :   39 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  67 :   38 objets, 0.68 s (propagation 0.13 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  68 :   38 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  69 :   38 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  70 :   38 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  71 :   39 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  72 :   37 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  73 :   44 objets, 0.70 s (propagation 0.14 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  74 :   44 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  75 :   45 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  76 :   46 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  77 :   44 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  78 :   47 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  79 :   47 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  80 :   44 objets, 0.68 s (propagation 0.11 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  81 :   45 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  82 :   45 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  83 :   42 objets, 0.69 s (propagation 0.14 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  84 :   49 objets, 0.69 s (propagation 0.14 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  85 :   48 objets, 0.69 s (propagation 0.13 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  86 :   48 objets, 0.68 s (propagation 0.11 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  87 :   50 objets, 0.68 s (propagation 0.14 + focus 0.15 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  88 :   45 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  89 :   46 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  90 :   46 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  91 :   47 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  92 :   44 objets, 0.69 s (propagation 0.14 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  93 :   43 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  94 :   51 objets, 0.68 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  95 :   51 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  96 :   52 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  97 :   47 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  98 :   53 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  99 :   49 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme 100 :   47 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+
+100 hologrammes traites, resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_suivi_films_simules\resultats\replay_film_REF_2_0011\localisations.csv
+link_df: min length = 20 -> 43/87 trajectories kept
+{"film": "replay_film_REF_2_0011", "rappel_detection": 0.9968462549277267, "precision_detection": 0.9534942182001006, "IDF1_link": 0.9832916721484015, "IDF1": 0.9832916721484015, "MOTA": 0.9950065703022339, "bien_suivies": 1.0, "perdues": 0.0, "une_seule_piste": 0.9512195121951219, "changements_id": 2, "interruptions": 5, "fausses_trajectoires": 0, "dont_fantomes": 0, "fantomes_retires": 0, "fantomes_retires_faux": 0, "nageuses_vrai": 0.0975609756097561, "nageuses_mesure": 0.13953488372093023, "vitesse_vrai": 0.8528030269270115, "vitesse_mesure": 0.850371461872014, "D_xy_vrai": 0.00578023277326307, "D_xy_mesure": 0.005825597046724015, "D_z_vrai": 0.009233281432398238, "D_z_mesure": 0.009534389324456742}
+==================== replay_film_REF_2_1621
+hologramme   1 :   54 objets, 1.06 s (propagation 0.43 + focus 0.21 + mailles 0.10 + seuil interpole et CCL 0.27 + barycentres 0.03)
+hologramme   2 :   56 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   3 :   56 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   4 :   55 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   5 :   55 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   6 :   53 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   7 :   53 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   8 :   53 objets, 0.70 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.26 + barycentres 0.03)
+hologramme   9 :   53 objets, 0.68 s (propagation 0.11 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  10 :   53 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  11 :   58 objets, 0.70 s (propagation 0.12 + focus 0.17 + mailles 0.13 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  12 :   55 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  13 :   56 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  14 :   58 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  15 :   61 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  16 :   55 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  17 :   53 objets, 0.68 s (propagation 0.11 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  18 :   54 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  19 :   54 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  20 :   54 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  21 :   55 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  22 :   53 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  23 :   54 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  24 :   54 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  25 :   54 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  26 :   56 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  27 :   58 objets, 0.69 s (propagation 0.12 + focus 0.20 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  28 :   56 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  29 :   57 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  30 :   58 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  31 :   58 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  32 :   56 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  33 :   57 objets, 0.69 s (propagation 0.13 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  34 :   56 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  35 :   57 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  36 :   57 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  37 :   56 objets, 0.69 s (propagation 0.13 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  38 :   61 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  39 :   54 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  40 :   55 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  41 :   54 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  42 :   54 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  43 :   56 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  44 :   55 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  45 :   56 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  46 :   54 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  47 :   54 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  48 :   56 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  49 :   56 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  50 :   57 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  51 :   56 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  52 :   55 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  53 :   57 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  54 :   57 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  55 :   56 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  56 :   55 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  57 :   59 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  58 :   58 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  59 :   55 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  60 :   55 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  61 :   56 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  62 :   57 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  63 :   58 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  64 :   56 objets, 0.69 s (propagation 0.11 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  65 :   56 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  66 :   58 objets, 0.69 s (propagation 0.15 + focus 0.15 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  67 :   56 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  68 :   56 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  69 :   57 objets, 0.69 s (propagation 0.13 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  70 :   57 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  71 :   58 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  72 :   59 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  73 :   58 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  74 :   58 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  75 :   59 objets, 0.71 s (propagation 0.14 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  76 :   58 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  77 :   59 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  78 :   58 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  79 :   58 objets, 0.69 s (propagation 0.15 + focus 0.15 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  80 :   60 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  81 :   58 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  82 :   58 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  83 :   59 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  84 :   59 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  85 :   58 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  86 :   58 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  87 :   60 objets, 0.69 s (propagation 0.14 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  88 :   57 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  89 :   58 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  90 :   57 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  91 :   58 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  92 :   57 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  93 :   57 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  94 :   56 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  95 :   56 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  96 :   59 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  97 :   58 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  98 :   59 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  99 :   63 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme 100 :   61 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+
+100 hologrammes traites, resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_suivi_films_simules\resultats\replay_film_REF_2_1621\localisations.csv
+link_df: min length = 20 -> 67/141 trajectories kept
+{"film": "replay_film_REF_2_1621", "rappel_detection": 0.9954586739327884, "precision_detection": 0.9692253272019808, "IDF1_link": 0.9863939366267921, "IDF1": 0.9863939366267921, "MOTA": 0.9808533916849015, "bien_suivies": 1.0, "perdues": 0.0, "une_seule_piste": 0.9696969696969697, "changements_id": 2, "interruptions": 9, "fausses_trajectoires": 1, "dont_fantomes": 0, "fantomes_retires": 0, "fantomes_retires_faux": 0, "nageuses_vrai": 0.21212121212121213, "nageuses_mesure": 0.208955223880597, "vitesse_vrai": 0.9452045534377729, "vitesse_mesure": 0.9671642258396738, "D_xy_vrai": 0.004395025672503253, "D_xy_mesure": 0.004330004211318129, "D_z_vrai": 0.010374417946269556, "D_z_mesure": 0.010873705180365052}
+==================== replay_film_REF_2_2591
+hologramme   1 :   70 objets, 0.92 s (propagation 0.30 + focus 0.23 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.04)
+hologramme   2 :   64 objets, 0.69 s (propagation 0.11 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme   3 :   57 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   4 :   59 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   5 :   58 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   6 :   54 objets, 0.69 s (propagation 0.11 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   7 :   54 objets, 0.69 s (propagation 0.13 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme   8 :   64 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   9 :   56 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  10 :   55 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  11 :   56 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  12 :   55 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  13 :   60 objets, 0.69 s (propagation 0.14 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  14 :   60 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  15 :   58 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  16 :   61 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  17 :   60 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  18 :   62 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  19 :   61 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  20 :   62 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  21 :   69 objets, 0.68 s (propagation 0.11 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  22 :   62 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  23 :   66 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  24 :   72 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  25 :   80 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  26 :   89 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  27 :   84 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  28 :   82 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  29 :   72 objets, 0.69 s (propagation 0.13 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  30 :   78 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  31 :   69 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  32 :   77 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  33 :   80 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  34 :   67 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  35 :   71 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  36 :   69 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  37 :   73 objets, 0.69 s (propagation 0.14 + focus 0.15 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  38 :   68 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  39 :   72 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  40 :   72 objets, 0.69 s (propagation 0.11 + focus 0.19 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  41 :   78 objets, 0.69 s (propagation 0.14 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  42 :   61 objets, 0.69 s (propagation 0.13 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  43 :   72 objets, 0.69 s (propagation 0.13 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  44 :   67 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  45 :   61 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  46 :   66 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  47 :   64 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  48 :   62 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  49 :   65 objets, 0.69 s (propagation 0.13 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  50 :   67 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  51 :   66 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  52 :   65 objets, 0.69 s (propagation 0.13 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  53 :   86 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  54 :   74 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  55 :   63 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  56 :   72 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  57 :   70 objets, 0.69 s (propagation 0.13 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  58 :   66 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  59 :   65 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  60 :   64 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  61 :   66 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  62 :   65 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  63 :   76 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  64 :   75 objets, 0.69 s (propagation 0.14 + focus 0.15 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  65 :   71 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  66 :   64 objets, 0.71 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.27 + barycentres 0.03)
+hologramme  67 :   69 objets, 0.69 s (propagation 0.13 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  68 :   68 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  69 :   72 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  70 :   70 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  71 :   70 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  72 :   75 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  73 :   71 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  74 :   74 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  75 :   88 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  76 :   79 objets, 0.69 s (propagation 0.13 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  77 :   68 objets, 0.68 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  78 :   69 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  79 :   64 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  80 :   69 objets, 0.69 s (propagation 0.13 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  81 :   71 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  82 :   63 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  83 :   68 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  84 :   66 objets, 0.69 s (propagation 0.11 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  85 :   66 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  86 :   70 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  87 :   85 objets, 0.69 s (propagation 0.13 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  88 :   71 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  89 :   76 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  90 :   73 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  91 :   70 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  92 :   65 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  93 :   65 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  94 :   68 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  95 :   69 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  96 :   66 objets, 0.69 s (propagation 0.12 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  97 :   73 objets, 0.69 s (propagation 0.12 + focus 0.18 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  98 :   62 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  99 :   63 objets, 0.69 s (propagation 0.11 + focus 0.18 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme 100 :   68 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+
+100 hologrammes traites, resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_suivi_films_simules\resultats\replay_film_REF_2_2591\localisations.csv
+link_df: min length = 20 -> 74/289 trajectories kept
+{"film": "replay_film_REF_2_2591", "rappel_detection": 0.9977830832196453, "precision_detection": 0.8587993541758403, "IDF1_link": 0.9662081847512312, "IDF1": 0.9662081847512312, "MOTA": 0.9607032057911065, "bien_suivies": 1.0, "perdues": 0.0, "une_seule_piste": 0.9375, "changements_id": 4, "interruptions": 2, "fausses_trajectoires": 7, "dont_fantomes": 0, "fantomes_retires": 0, "fantomes_retires_faux": 0, "nageuses_vrai": 0.140625, "nageuses_mesure": 0.14864864864864866, "vitesse_vrai": 0.9362471935298218, "vitesse_mesure": 0.8096485372136767, "D_xy_vrai": 0.004705110078602691, "D_xy_mesure": 0.004895971998649929, "D_z_vrai": 0.012196275434637475, "D_z_mesure": 0.013090887882342478}
+===== fini Sat Dec 12 11:24:18     2026

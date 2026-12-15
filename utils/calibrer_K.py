@@ -5,7 +5,7 @@ Filename: calibrer_K.py
 
 Description:
 Cherche le meilleur K de chacune des trois methodes de detection, sur les hologrammes
-simules de 'SIMULATED HOLO/' dont la verite terrain est connue.
+simules de 'HOLOGRAM_DATA/SIMULATION/BACTERIA/' dont la verite terrain est connue.
 
 HOLOTRACKER applique **un seul K a tout un film**, quelle que soit la densite. Le K retenu
 ici est donc celui qui maximise le F1 **moyen sur toutes les densites**, et non le meilleur
@@ -18,7 +18,7 @@ abordable.
 
 Usage:
     python utils/calibrer_K.py
-    python utils/calibrer_K.py "SIMULATED HOLO"
+    python utils/calibrer_K.py "HOLOGRAM_DATA/SIMULATION/BACTERIA"
 
 Les resultats sont ecrits dans <repertoire>/calibration_K.csv, une ligne par
 (densite, methode, K).
@@ -197,5 +197,5 @@ def main(racine_holo):
 
 
 if __name__ == "__main__":
-    chemin = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RACINE, "SIMULATED HOLO")
+    chemin = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RACINE, "HOLOGRAM_DATA", "SIMULATION", "BACTERIA")
     sys.exit(main(chemin))

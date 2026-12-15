@@ -1,0 +1,24 @@
+Choix du critere de focus et du type de seuil, sur hologrammes simules
+=====================================================================
+
+Variables (Git Bash):  export PYTHONIOENCODING=utf-8
+(les scripts fixent eux-memes CUPY_ACCELERATORS="")
+
+1. Densite (HOLOGRAM_DATA/SIMULATION/BACTERIA, N10..N500, 10 densites, 10 hologrammes par N),
+   un balayage de K par critere de focus, sum_size 9, passe-haut 15, mailles 64x25.
+   SUM_OF_VARIANCE avec les 4 seuils (lancer_suite.sh), puis --seuils "local MAD" --K 25
+   pour les erreurs. report_benchmark/resultats_ss9_hp15_m64x25 date des simulations
+   precedentes et ne se compare pas.
+
+   for f in SUM_OF_GRADIENT SUM_OF_INTENSITY TENEGRAD SUM_OF_LAPLACIAN; do
+     python report_benchmark/benchmark.py --sortie report_choix_focus_seuil --sum-size 9 \
+         --focus $f --seuils "global sigma" "global MAD" "local MAD"
+   done
+
+2. Paires (BACTERIA_PAIRS, 3 premieres repetitions de chaque cas + temoins),
+   local MAD, chaque critere a son K unique optimal de l'etape 1:
+
+   python report_bacteria_pairs/etude_separation_paires.py --jeux BACTERIA_PAIRS \
+       --repetitions 3 --focus <FOCUS> --K <K>
+
+3. Synthese (sans GPU):  python report_choix_focus_seuil/synthese.py

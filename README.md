@@ -186,6 +186,69 @@ reproduces the input CSV with one change: the `OBJECT NUMBER` column is **replac
 `TRAJECTORY NUMBER`, the identifier of the linked trajectory. Detections that were not
 kept (too short a trajectory, see Min Length) get `-1`.
 
+### Command line (Locate then Link, without GUI)
+
+`holotracker_cli.py` (repository root, interface by Michel Gross) localizes and links all
+holograms in a directory. It runs the existing local MAD + CCL localization script
+(`code_locate/script_localisation_pipeline_local_MAD_CCL.py`, the GUI's combination) and
+`code_link/processor.py`; it does not change the reconstruction, focus, segmentation,
+centroid or TrackPy algorithms, and it does not modify the script either.
+
+```bash
+python holotracker_cli.py --dataset "HOLOGRAM_DATA/REEL/bacteria 1" --nz 200 --search-range 5 --memory 3 --output-dir results
+```
+
+`locate.csv` and `tracks.csv` are written to `results/`. Both use the original HoloTracker
+CSV format (positions in metres, frames numbered from 1 for Locate). The tracking output
+preserves every input detection and replaces OBJECT NUMBER by TRAJECTORY NUMBER; -1 denotes
+a detection not retained by the minimum-length filter. Existing output files of the
+selected stage are replaced after successful completion.
+
+Other modes:
+
+```bash
+python holotracker_cli.py --mode locate --dataset "HOLOGRAM_DATA/REEL/bacteria 1" --output-dir results
+python holotracker_cli.py --mode link --input results/locate.csv --search-range 5 --memory 3 --min-length 0 --output-dir results
+python holotracker_cli.py --help
+```
+
+| General and linking option | Default | Description |
+| --- | --- | --- |
+| `--mode` | `all` | `all`, `locate`, or `link` |
+| `--output-dir` | `results` | Output directory |
+| `--input` | `<output-dir>/locate.csv` | Input localization CSV, link mode only |
+| `--search-range` | 5 | Isotropic search radius in µm, or three X Y Z radii in µm (e.g. `2 2 5`) |
+| `--memory` | 3 | Number of missing frames allowed by TrackPy |
+| `--min-length` | 0 | Minimum number of detections in a trajectory; 0 disables filtering |
+
+Omitted localization options keep the values written in the localization script:
+
+| Localization option | Default | Description |
+| --- | --- | --- |
+| `--dataset` | `HOLOGRAM_DATA/REEL/bacteria 1` | Input directory |
+| `--image-type` | bmp | File extension |
+| `--nx`, `--ny` | 1024, 1024 | Reconstruction width, height in pixels |
+| `--nz` | 240 | Number of planes |
+| `--dz`, `--z-start` | 0.5, 0 | Axial step and first plane in µm |
+| `--wavelength` | 660 | Vacuum wavelength in nm |
+| `--n-medium` | 1.33 | Medium refractive index |
+| `--magnification` | 40 | Magnification |
+| `--pixel-size` | 7 | Camera pixel pitch in µm |
+| `--dx` | 0.175 with default optics | Effective object-plane pixel pitch in µm; alternative to `--pixel-size` |
+| `--high-pass`, `--low-pass` | 15, 0 | Inner and outer Fourier radii in pixels (0 disables each cutoff) |
+| `--na` | not specified | Alternative to `--low-pass`: outer Fourier radius from NA, square grids only |
+| `--focus` | SUM_OF_VARIANCE | SUM_OF_VARIANCE, TENEGRAD, SUM_OF_GRADIENT, SUM_OF_LAPLACIAN, SUM_OF_INTENSITY, MEAN_ARITH_ALL, MEAN_GEO_ALL |
+| `--window` | 9 | Focus window width in pixels |
+| `--mad` | 25 | Multiplier K of the local MAD threshold (calibrated for SUM_OF_VARIANCE) |
+| `--maille-xy`, `--maille-z` | 64, 25 | MAD cell width (pixels), depth (planes) |
+| `--pas-xy`, `--pas-z` | 4, 5 | MAD sampling strides; must divide cell dimensions |
+| `--connectivity` | 26 | 6, 18, or 26 neighbors |
+| `--min-voxel`, `--max-voxel` | 0, 0 | Component size limits, 0 disables |
+| `--recompute-mean` | off | Recompute the temporal mean instead of reusing the cached one; use after changing input images |
+
+Localization requires a working CUDA/CuPy environment; `--mode link` only requires the
+CPU-side linking dependencies.
+
 ## Typical Workflow
 
 ```
@@ -196,7 +259,7 @@ kept (too short a trajectory, see Min Length) get `-1`.
 ### Step-by-Step Example
 
 **Step 1: Prepare your data**
-- Hologram images in a directory (e.g., `Film REF/`)
+- Hologram images in a directory (e.g., `HOLOGRAM_DATA/REEL/bacteria 1/`)
 - Images named sequentially (e.g., `image001.bmp`, `image002.bmp`, ...)
 
 **Step 2: Run HoloTracker Locate**

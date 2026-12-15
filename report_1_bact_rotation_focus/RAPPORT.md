@@ -1,5 +1,9 @@
 # Une bactérie qui tourne : localisation selon la fonction de focus
 
+> **Étude obsolète, à refaire** : les hologrammes `SIMU_1_BACT_ROTATION` sont à regénérer avec le
+> pixel caméra de 7 µm (`generate_simu_1_bact_rotation.py` est à jour), puis cette étude à relancer
+> avec les réglages de l'article (`sum_size` 9, seuil local MAD). Ne pas citer ses chiffres.
+
 27 novembre 2026. Script : `etude_focus_rotation.py`. Les résultats chiffrés sont dans les CSV
 de ce répertoire et le résumé dans `resume_resultats.txt`.
 
@@ -10,7 +14,7 @@ optique) à 90° (couchée) par pas de 5°, soit 19 hologrammes :
 
 - un bâtonnet de 1,5 × 0,8 µm, incliné dans le plan XZ (θ = 0) ;
 - centré au pixel (512, 512), à 50 µm du capteur ;
-- pixel caméra 5,5 µm, grossissement ×40, soit 0,1375 µm au plan objet ;
+- grossissement ×40 ;
 - bruit capteur 0,015.
 
 **Chaîne de traitement :**

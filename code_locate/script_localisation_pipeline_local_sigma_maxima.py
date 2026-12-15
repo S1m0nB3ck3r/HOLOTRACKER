@@ -102,7 +102,7 @@ script_dir = os.path.dirname(os.path.abspath(__file__))
 project_root = os.path.dirname(script_dir)
 # Le film de reference contient deux sequences: 'bacteria' (202 hologrammes) et
 # 'polystyrene_spheres' (101). Changer de sequence, c'est changer cette ligne.
-path = os.path.join(project_root, 'Film REF', 'bacteria')
+path = os.path.join(project_root, 'HOLOGRAM_DATA', 'REEL', 'bacteria 1')
 result_filename = os.path.join(path, 'result_local_sigma_maxima.csv')
 type_image = 'bmp'
 

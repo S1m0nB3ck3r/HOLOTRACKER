@@ -5,7 +5,7 @@ Filename: etude_contraste_dense.py
 
 Description:
 Contraste de chaque fonction de focus a la position des bacteries, sur les hologrammes
-denses de 'SIMULATED HOLO/' (N = 10 a 500 bacteries par hologramme, 10 hologrammes par
+denses de 'HOLOGRAM_DATA/SIMULATION/BACTERIA/' (N = 10 a 500 bacteries par hologramme, 10 hologrammes par
 densite), par rapport au fond diffus du volume.
 
 Pour chaque hologramme:
@@ -68,7 +68,7 @@ from focus import Focus_type
 import benchmark_detection as banc          # lecture des simulations, optique du banc
 
 # --- parametres -------------------------------------------------------------------------
-SIMU = os.path.join(RACINE, "SIMULATED HOLO")
+SIMU = os.path.join(RACINE, "HOLOGRAM_DATA", "SIMULATION", "BACTERIA")
 
 # optique et volume: ceux du banc d'essai (240 plans de 0,5 um depuis le capteur)
 NB_PIX = banc.NB_PIX_X

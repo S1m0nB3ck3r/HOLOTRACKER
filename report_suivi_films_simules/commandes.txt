@@ -1,0 +1,22 @@
+Validation du suivi (Locate -> Link) sur les films simules de HOLOGRAM_DATA/SIMULATION/REPLAY FILM REF/
+Lancer depuis la racine du depot. Dans un terminal Windows, avant:
+    set CUPY_ACCELERATORS=
+    set PYTHONIOENCODING=utf-8
+
+1. Tests des scores, sans GPU (verite abimee aux effets connus):
+    python report_suivi_films_simules/validation_suivi.py --test
+
+2. Un film pour essayer (GPU, ~2 min):
+    python report_suivi_films_simules/validation_suivi.py --localiser --films replay_film_REF
+
+3. Tous les films (GPU, ~1,5 min par film):
+    python report_suivi_films_simules/validation_suivi.py --localiser > report_suivi_films_simules/journal_execution.txt 2>&1
+
+4. Variante: fond = hologramme moyen des 100 images, comme Locate le fait par defaut
+   (ecrase les localisations du fond plat: copier resultats/ avant):
+    python report_suivi_films_simules/validation_suivi.py --localiser --fond moyen
+
+5. Reanalyse sans relancer Locate (CPU):
+    python report_suivi_films_simules/validation_suivi.py
+
+Resultats: report_suivi_films_simules/resultats/<film>/scores.json et resultats/resume.csv

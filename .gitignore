@@ -221,6 +221,17 @@ RESULT*
 Publication/
 Biblio/
 
-# Jeux simules (regenerables par Simu-Bacteria-Holograms)
-SIMULATED HOLO/
+# Notes de travail (hors git)
+PLAN_FUSION.md
+TODO.md
+
+# Tests (hors git)
+tests/
+
+# Donnees d'hologrammes: allegees le 2026-12-15 pour entrer dans git (bmp seuls, bacteria2
+# reduit aux trois fenetres du replay; voir archive/2026-12-15_130555/DESCRIPTION.md).
+# SPHERE_PAIRS_D08 est reduit a une repetition, sans temoins (133 hologrammes). BACTERIA_PAIRS (5,0 Go)
+# reste exclu : BACTERIA_PAIRS_ALEATOIRES (330 paires tirees au hasard, ~300 Mo) le remplace dans git.
+# Les images des tests sont dans tests/data/
+HOLOGRAM_DATA/SIMULATION/BACTERIA_PAIRS/
 

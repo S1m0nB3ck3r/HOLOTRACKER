@@ -5,7 +5,7 @@ Filename: benchmark_detection.py
 
 Description:
 Rappel et precision des methodes de detection, sur les hologrammes simules de
-'SIMULATED HOLO/', dont la verite terrain est connue.
+'HOLOGRAM_DATA/SIMULATION/BACTERIA/', dont la verite terrain est connue.
 
     seuil global + CCL3D   -> script_localisation_pipeline_global_CCL.py
     seuil local + maxima   -> script_localisation_pipeline_local_sigma_maxima.py
@@ -19,7 +19,9 @@ par densite, N10/ ou N10/<date>/ (horodate, sortie brute du GUI ; le plus recent
 qui contient:
 
     parameters_simu_bact.json          les parametres de la simulation
-    simulated_hologram/holo_<n>.npy    l'hologramme n (flottant, fond a illumination_mean)
+    simulated_hologram/holo_<n>.bmp    l'hologramme n, 8 bits (le simulateur etire chaque
+                                       image sur 0-255; les .npy flottants ont ete supprimes
+                                       le 2026-12-15 pour que les donnees tiennent dans git)
     object_positions/bact_<n>.csv      ses objets: x_position_m, y_position_m, z_position_m...
 
 Conventions de lecture, verifiees a chaque execution par le biais de position affiche:
@@ -31,14 +33,17 @@ Conventions de lecture, verifiees a chaque execution par le biais de position af
   - z_position_m est compte depuis le premier plan du volume simule, alors que nos
     scripts reconstruisent depuis la camera: il faut ajouter distance_volume_camera ;
   - l'illumination simulee est uniforme et il n'y a pas d'hologramme de reference:
-    l'hologramme se nettoie en le divisant par sa propre moyenne.
+    l'hologramme se nettoie en le divisant par sa propre moyenne. L'etirement 0-255 du .bmp
+    (un gain et un decalage par image) ne change pas la detection: le passe-haut retire le
+    decalage, et le seuil comme les barycentres ignorent le gain. Mesure sur les 200
+    hologrammes de BACTERIA et SPHERE_PSP, .bmp contre .npy: voir archive/2026-12-15_130555/DESCRIPTION.md.
 
 Un objet est considere retrouve si une detection est a moins de 3 um en XY et 5 um en Z,
 comme dans les mesures du projet Simu-Bacteria-Holograms.
 
 Usage:
     python utils/benchmark_detection.py
-    python utils/benchmark_detection.py "SIMULATED HOLO"
+    python utils/benchmark_detection.py "HOLOGRAM_DATA/SIMULATION/BACTERIA"
 
 Author: Simon BECKER
 mail: simon.becker@univ-lorraine.fr
@@ -52,6 +57,7 @@ import os
 import sys
 
 import numpy as np
+from PIL import Image
 
 RACINE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(RACINE, "code_locate"))
@@ -124,18 +130,24 @@ def dossiers_simulation(racine_holo):
 
 
 def numeros_hologrammes(dossier):
-    """Numeros n des hologrammes simulated_hologram/holo_<n>.npy d'un dossier, dans l'ordre."""
-    chemins = glob.glob(os.path.join(dossier, "simulated_hologram", "holo_*.npy"))
-    return sorted(int(os.path.basename(c)[len("holo_"):-len(".npy")]) for c in chemins)
+    """Numeros n des hologrammes simulated_hologram/holo_<n>.bmp d'un dossier, dans l'ordre."""
+    chemins = glob.glob(os.path.join(dossier, "simulated_hologram", "holo_*.bmp"))
+    return sorted(int(os.path.basename(c)[len("holo_"):-len(".bmp")]) for c in chemins)
 
 
 def lire_simulation(dossier, n):
     """Hologramme n nettoye, positions vraies (metres, repere HOLOTRACKER) et angle phi.
 
+    Lit indifferemment une simulation de bacteries (parameters_simu_bact.json, bact_<n>.csv)
+    ou de spheres (parameters_simu_sphere.json, sphere_<n>.csv). Une sphere n'a pas
+    d'orientation: son angle phi vaut NaN.
+
     Refuse une simulation dont l'optique differe de celle des parametres ci-dessus: les
     positions reconstruites n'y seraient pas comparables aux positions vraies.
     """
-    p = json.load(open(os.path.join(dossier, "parameters_simu_bact.json")))
+    spheres = os.path.exists(os.path.join(dossier, "parameters_simu_sphere.json"))
+    objet = "sphere" if spheres else "bact"
+    p = json.load(open(os.path.join(dossier, "parameters_simu_{}.json".format(objet))))
     for cle, attendu in (("pix_size", PIX_SIZE), ("grossissement", MAGNIFICATION),
                          ("wavelength", WAVELENGTH), ("index_milieu", INDEX_MEDIUM),
                          ("holo_size_xy", NB_PIX_X)):
@@ -143,44 +155,57 @@ def lire_simulation(dossier, n):
             raise ValueError("{} : {} = {} dans la simulation, {} ici".format(
                 dossier, cle, p[cle], attendu))
 
-    h = np.load(os.path.join(dossier, "simulated_hologram", "holo_{}.npy".format(n)))
-    h = h.astype(np.float32)
+    h = Image.open(os.path.join(dossier, "simulated_hologram", "holo_{}.bmp".format(n)))
+    h = np.asarray(h, dtype=np.float32)
     h_net = h / h.mean()                       # illumination uniforme, pas de holo_ref
 
-    v = pd.read_csv(os.path.join(dossier, "object_positions", "bact_{}.csv".format(n)))
+    v = pd.read_csv(os.path.join(dossier, "object_positions", "{}_{}.csv".format(objet, n)))
     positions = np.stack([v["x_position_m"].to_numpy(),            # X : colonnes
                           v["y_position_m"].to_numpy(),            # Y : lignes
                           v["z_position_m"].to_numpy() + float(p["distance_volume_camera"])],
                          axis=1)
-    return h_net, positions, v["phi_angle"].to_numpy()
+    phi = np.full(len(v), np.nan) if spheres else v["phi_angle"].to_numpy()
+    return h_net, positions, phi
 
 
-def apparie(detections, vrai):
+def apparie_indices(detections, vrai):
     """Appariement glouton au plus proche, sous les tolerances.
 
-    Rend (trouve, nb_detections_appariees, ecarts) ou trouve[i] dit si l'objet vrai i a ete
-    retrouve. Un objet vrai et une detection ne peuvent servir qu'une fois.
+    Rend deux tableaux d'entiers de meme longueur (i_vrai, j_detection): l'objet vrai
+    i_vrai[k] est apparie a la detection j_detection[k]. Un objet vrai et une detection ne
+    peuvent servir qu'une fois.
     """
-    trouve = np.zeros(len(vrai), dtype=bool)
-    if len(detections) == 0:
-        return trouve, 0, np.zeros((0, 3))
+    i_vrai, j_det = [], []
+    if len(detections) == 0 or len(vrai) == 0:
+        return np.array(i_vrai, dtype=int), np.array(j_det, dtype=int)
 
     dxy = np.hypot(vrai[:, None, 0] - detections[None, :, 0],
                    vrai[:, None, 1] - detections[None, :, 1])
     dz = np.abs(vrai[:, None, 2] - detections[None, :, 2])
     cout = np.where((dxy <= TOL_XY) & (dz <= TOL_Z), dxy + dz, np.inf)
 
-    pris = np.zeros(len(detections), dtype=bool)
-    ecarts = []
     for _ in range(min(len(vrai), len(detections))):
         i, j = np.unravel_index(np.argmin(cout), cout.shape)
         if not np.isfinite(cout[i, j]):
             break
-        trouve[i], pris[j] = True, True
-        ecarts.append(detections[j] - vrai[i])
+        i_vrai.append(i)
+        j_det.append(j)
         cout[i, :] = np.inf
         cout[:, j] = np.inf
-    return trouve, int(pris.sum()), np.array(ecarts) if ecarts else np.zeros((0, 3))
+    return np.array(i_vrai, dtype=int), np.array(j_det, dtype=int)
+
+
+def apparie(detections, vrai):
+    """Comme apparie_indices, sous une autre forme.
+
+    Rend (trouve, nb_detections_appariees, ecarts) ou trouve[i] dit si l'objet vrai i a ete
+    retrouve et ecarts[k] = detection - verite pour chaque paire.
+    """
+    i_vrai, j_det = apparie_indices(detections, vrai)
+    trouve = np.zeros(len(vrai), dtype=bool)
+    trouve[i_vrai] = True
+    ecarts = detections[j_det] - vrai[i_vrai] if len(i_vrai) else np.zeros((0, 3))
+    return trouve, len(i_vrai), ecarts
 
 
 def scores(detections, vrai, phi):
@@ -300,5 +325,5 @@ def main(racine_holo):
 
 
 if __name__ == "__main__":
-    chemin = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RACINE, "SIMULATED HOLO")
+    chemin = sys.argv[1] if len(sys.argv) > 1 else os.path.join(RACINE, "HOLOGRAM_DATA", "SIMULATION", "BACTERIA")
     sys.exit(main(chemin))

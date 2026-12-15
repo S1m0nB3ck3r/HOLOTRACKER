@@ -7,7 +7,7 @@ Description:
 Localisation d'une bacterie seule, inclinee de phi = 0 deg (dans l'axe optique) a 90 deg
 (couchee), avec les cinq fonctions de focus elementaires d'HOLOTRACKER, par seuil global + CCL.
 
-Donnees: SIMU_1_BACT_ROTATION/phi_XX/, un hologramme par angle (bâtonnet 1,5 x 0,8 um,
+Donnees: HOLOGRAM_DATA/SIMULATION/SIMU_1_BACT_ROTATION/phi_XX/, un hologramme par angle (bâtonnet 1,5 x 0,8 um,
 incline dans le plan XZ, centre au pixel (512, 512) et a 50 um du capteur).
 
 Pour chaque hologramme:
@@ -63,7 +63,7 @@ os.environ["CUPY_ACCELERATORS"] = ""
 
 import cupy as cp
 import pandas as pd
-import tifffile
+from PIL import Image
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -76,7 +76,7 @@ from CCL3D import CCA_CUDA_float, CCL3D, type_threshold
 import benchmark_detection as banc          # appariement et tolerances (3 um XY, 5 um Z)
 
 # --- parametres -------------------------------------------------------------------------
-SIMU = os.path.join(RACINE, "SIMU_1_BACT_ROTATION")
+SIMU = os.path.join(RACINE, "HOLOGRAM_DATA", "SIMULATION", "SIMU_1_BACT_ROTATION")
 
 DISTANCE_INI = 30e-6            # premier plan reconstruit, depuis le capteur
 DZ = 0.2e-6                     # pas entre plans
@@ -103,9 +103,11 @@ def lire_angle(dossier):
     cfg = json.load(open(os.path.join(dossier, "config_simu.json"), encoding="utf-8"))
     # Pas de division par holo_ref: l'hologramme est propage tel quel. Le passe-haut retire
     # le fond continu, et ni le seuil global (moyenne + K x ecart-type) ni le rapport
-    # max / fond ne dependent de l'echelle de l'hologramme.
-    h_brut = tifffile.imread(os.path.join(dossier, "simulated_hologram", "holo_0.tiff"))
-    h_brut = h_brut.astype(np.float32)
+    # max / fond ne dependent de l'echelle de l'hologramme. C'est aussi pourquoi le .bmp
+    # 8 bits, que le simulateur etire sur 0-255, remplace le .tiff flottant (supprime le
+    # 2026-12-15 pour que les donnees tiennent dans git).
+    h_brut = Image.open(os.path.join(dossier, "simulated_hologram", "holo_0.bmp"))
+    h_brut = np.asarray(h_brut, dtype=np.float32)
 
     v = pd.read_csv(os.path.join(dossier, "object_positions", "bact_0.csv")).iloc[0]
     # X = colonnes, Y = lignes, comme HOLOTRACKER ; Z compte depuis le capteur
