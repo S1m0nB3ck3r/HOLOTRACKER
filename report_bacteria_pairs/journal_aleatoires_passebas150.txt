@@ -1,0 +1,43 @@
+300 hologrammes, local MAD K = 25, variance s = 9, high-pass 15, low-pass 150
+   100 / 300 hologrammes, 0.57 s par hologramme, reste 2 min
+   200 / 300 hologrammes, 0.61 s par hologramme, reste 1 min
+   300 / 300 hologrammes, 0.68 s par hologramme, reste 0 min
+
+Taux de paires resolues par distance (intervalle de Wilson a 95 %)
+ d_um  n  resolues  taux  ic_bas  ic_haut
+  2.0 30         0  0.00   -0.00     0.11
+  3.0 30         0  0.00   -0.00     0.11
+  4.0 30         1  0.03    0.01     0.17
+  5.0 30         8  0.27    0.14     0.44
+  6.0 30         8  0.27    0.14     0.44
+  7.0 30         6  0.20    0.10     0.37
+  8.0 30        14  0.47    0.30     0.64
+ 10.0 30        23  0.77    0.59     0.88
+ 14.0 30        21  0.70    0.52     0.83
+ 20.0 30        29  0.97    0.83     0.99
+
+Taux par classe d'elevation de l'axe de la paire
+elevation  axis < 30° from the xy plane  30° to 60°  > 60° (near axial)
+d_um                                                                   
+2.0                                0.00        0.00                0.00
+3.0                                0.00        0.00                0.00
+4.0                                0.06        0.00                0.00
+5.0                                0.17        0.46                0.00
+6.0                                0.00        0.67                0.00
+7.0                                0.33        0.13                0.00
+8.0                                0.67        0.20                0.40
+10.0                               0.93        0.58                0.75
+14.0                               1.00        0.70                0.14
+20.0                               0.94        1.00                1.00
+
+d50 = 8.22 um, d90 = 18.50 um ('>' : jamais atteint a 20 um)
+Repartition des categories, toutes paires:
+categorie
+0                  0
+1 (fusion)       100
+2 resolue        110
+2 mal placees     11
+>2                79
+Fausses detections hors de la boite: 27 sur 300 hologrammes
+
+resultats dans c:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_bacteria_pairs\resultats_aleatoires_K25_pb150

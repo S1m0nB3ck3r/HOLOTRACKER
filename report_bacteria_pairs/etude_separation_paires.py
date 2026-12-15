@@ -314,8 +314,10 @@ def largeurs_reponse(d_focus, objet):
 
 
 # --- mesure (GPU) -------------------------------------------------------------------------
-def mesure(index, K, nom_focus):
+def mesure(index, K, nom_focus, passe_bas=PASSE_BAS):
     """Toutes les detections de chaque hologramme, et les largeurs de reponse des temoins.
+
+    passe_bas: rayon du filtre passe-bas en pixels du spectre (0 = aucun, comme l'article).
 
     Le classement se fait ensuite sans GPU (classement()), a partir de ces detections: on
     peut ainsi rejouer l'analyse avec un filtre de taille des composantes (--min-voxels).
@@ -345,7 +347,7 @@ def mesure(index, K, nom_focus):
         # 2. volume de module, puis volume de focus en place
         propag.volume_propag_angular_spectrum_to_module(
             cp.asarray(h_net), *bufs, d_volume, WAVELENGTH / INDEX_MEDIUM, MAGNIFICATION,
-            PIX_SIZE, NB_PIX, NB_PIX, DISTANCE_INI, DZ, NB_PLANE, PASSE_HAUT, PASSE_BAS)
+            PIX_SIZE, NB_PIX, NB_PIX, DISTANCE_INI, DZ, NB_PLANE, PASSE_HAUT, passe_bas)
         focus.focus(d_volume, d_volume, SUM_SIZE, Focus_type[nom_focus])
 
         # 3. seuil local MAD, CCL3D, barycentres

@@ -311,3 +311,38 @@ de 50 % est connu à ±18 points près (intervalle de Wilson à 95 %). Le d50 es
 Fichiers : `etude_paires_aleatoires.py`, `journal_aleatoires.txt`, `resultats_aleatoires_K25/`
 (`taux_par_distance.csv`, `taux_par_elevation.csv`, `d50_d90.csv`, `mesures.csv`,
 `taux_resolution_aleatoires.png`).
+
+### Variantes sur ce jeu : filtre passe-bas, critère TENEGRAD
+
+Les 300 mêmes hologrammes sont repris avec trois réglages. Un seul réglage change à chaque fois, le reste
+est celui de l'article. Le passe-bas met à zéro les fréquences au-delà de 150 ou 250 pixels du centre du
+spectre, qui en fait 512 de rayon. Cela équivaut à une ouverture numérique de coupure de 0,55 ou de
+0,92 (r × λ / (1024 × 0,175 µm)). TENEGRAD est pris à son K unique du banc de densité (14,99,
+`report_choix_focus_seuil`). Comme les hologrammes sont les mêmes, la comparaison se fait paire par
+paire : « gagnées / perdues » compte les paires résolues avec la variante et pas avec la référence, et
+l'inverse.
+
+| réglage | d50 (µm) | d90 (µm) | résolues | fusion | > 2 | gagnées / perdues | hors boite |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| **référence** (SoV, K = 25, passe-haut 15) | 6,2 | 15,5 | 149 | 64 | 72 | | 0 |
+| passe-bas 150 (ON 0,55) | 8,2 | 18,5 | 110 | 100 | 79 | 23 / 62 | 27 |
+| passe-bas 250 (ON 0,92) | 6,9 | 18,0 | 127 | 80 | 81 | 7 / 29 | 3 |
+| **TENEGRAD**, K = 14,99 | **5,5** | **6,9** | **175** | 66 | 49 | **31 / 5** | 0 |
+
+- **Le passe-bas dégrade la séparation.** Il élargit la réponse de chaque bactérie, ce qui fait plus de
+  fusions, et il ajoute des fausses détections hors de la paire : 27 à 150 pixels. L'effet est d'autant
+  plus fort que la coupure est basse.
+- **TENEGRAD sépare mieux les paires.** Il gagne 31 paires et n'en perd que 5, ce qui est peu probable
+  par hasard (test des signes, p ≈ 10⁻⁵). Il donne surtout moins de paires à plus de deux détections
+  (49 contre 72). C'est le seul réglage dont le d90 est mesurable : à partir de 7 µm, le taux reste
+  entre 0,90 et 1. Les paires quasi axiales restent les plus dures : 0,5 à 0,7 résolues entre 7 et
+  14 µm.
+- **C'est cohérent avec le banc des critères de focus** (`report_choix_focus_seuil/RAPPORT.md`,
+  section 4) : sur l'ancien jeu, TENEGRAD séparait déjà mieux les paires que SoV (d50 des paires
+  aléatoires 6,1 contre 7,25 µm). En revanche, il perdait en forte densité (F1 0,887 contre 0,946 à
+  N = 500) : son K dérive avec la densité. Le choix de SoV pour le GUI tient donc toujours. TENEGRAD est
+  à considérer pour un échantillon peu dense où les bactéries se rapprochent.
+
+Fichiers : `resultats_aleatoires_K25_pb150/`, `resultats_aleatoires_K25_pb250/`,
+`resultats_aleatoires_K14.99_TENEGRAD/`, et les journaux `journal_aleatoires_passebas150.txt`,
+`journal_aleatoires_passebas250.txt`, `journal_aleatoires_focusTENEGRADK14.99.txt`.

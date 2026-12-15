@@ -1,0 +1,43 @@
+300 hologrammes, local MAD K = 14.99, Tenengrad s = 9, high-pass 15
+   100 / 300 hologrammes, 0.54 s par hologramme, reste 2 min
+   200 / 300 hologrammes, 0.54 s par hologramme, reste 1 min
+   300 / 300 hologrammes, 0.54 s par hologramme, reste 0 min
+
+Taux de paires resolues par distance (intervalle de Wilson a 95 %)
+ d_um  n  resolues  taux  ic_bas  ic_haut
+  2.0 30         0  0.00   -0.00     0.11
+  3.0 30         1  0.03    0.01     0.17
+  4.0 30         3  0.10    0.03     0.26
+  5.0 30        11  0.37    0.22     0.54
+  6.0 30        19  0.63    0.46     0.78
+  7.0 30        28  0.93    0.79     0.98
+  8.0 30        27  0.90    0.74     0.97
+ 10.0 30        28  0.93    0.79     0.98
+ 14.0 30        28  0.93    0.79     0.98
+ 20.0 30        30  1.00    0.89     1.00
+
+Taux par classe d'elevation de l'axe de la paire
+elevation  axis < 30° from the xy plane  30° to 60°  > 60° (near axial)
+d_um                                                                   
+2.0                                0.00        0.00                0.00
+3.0                                0.06        0.00                0.00
+4.0                                0.00        0.22                0.25
+5.0                                0.50        0.38                0.00
+6.0                                1.00        0.58                0.00
+7.0                                1.00        0.93                0.67
+8.0                                1.00        0.90                0.60
+10.0                               1.00        1.00                0.50
+14.0                               1.00        1.00                0.71
+20.0                               1.00        1.00                1.00
+
+d50 = 5.50 um, d90 = 6.89 um ('>' : jamais atteint a 20 um)
+Repartition des categories, toutes paires:
+categorie
+0                  0
+1 (fusion)        66
+2 resolue        175
+2 mal placees     10
+>2                49
+Fausses detections hors de la boite: 0 sur 300 hologrammes
+
+resultats dans c:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_bacteria_pairs\resultats_aleatoires_K14.99_TENEGRAD

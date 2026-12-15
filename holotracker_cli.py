@@ -8,6 +8,7 @@ HoloTracker en ligne de commande: localisation (Locate) puis suivi (Link), sans 
 
     python holotracker_cli.py --dataset "HOLOGRAM_DATA/REEL/bacteria 1" --output-dir results
     python holotracker_cli.py --mode locate --dataset <dossier> --nz 200 --dz 0.5
+    python holotracker_cli.py --threshold adaptive --dataset <dossier>   (MAD adaptatif)
     python holotracker_cli.py --mode link --input results/locate.csv --search-range 5 --memory 3
     python holotracker_cli.py --help
 
@@ -21,8 +22,13 @@ Un fichier n'est remplace qu'une fois son calcul termine.
 
 Ce fichier ne calcule rien.
 
-- La localisation EST script_localisation_pipeline_local_MAD_CCL.py, la combinaison que
-  retient le GUI, et le script n'est pas modifie. Le CLI:
+- La localisation EST l'un des deux scripts de code_locate/, choisi par --threshold, et le
+  script n'est pas modifie:
+    fixed     script_localisation_pipeline_local_MAD_CCL.py, la combinaison que retient le GUI
+              (defaut);
+    adaptive  script_localisation_pipeline_local_MAD_ADAPTATIF_CCL.py, le meme pipeline suivi
+              du decoupage adaptatif des composantes (methode de Michel Gross).
+  Les deux ont les memes parametres et les memes lignes reperees. Le CLI:
     1. execute le debut du script (imports et parametres, aucun calcul) pour en lire les
        valeurs par defaut;
     2. y applique les options de la ligne de commande et verifie le resultat;
@@ -65,9 +71,14 @@ import sys
 
 RACINE = os.path.dirname(os.path.abspath(__file__))
 DOSSIER_CODE_LOCATE = os.path.join(RACINE, 'code_locate')
-SCRIPT_LOCATE = os.path.join(DOSSIER_CODE_LOCATE, 'script_localisation_pipeline_local_MAD_CCL.py')
+# --threshold choisit le script de localisation. Le nom de l'option et ses deux valeurs sont
+# ceux du code de Michel Gross (holotracker_py, --threshold adaptive|fixed).
+SCRIPTS_LOCATE = {
+    'fixed': os.path.join(DOSSIER_CODE_LOCATE, 'script_localisation_pipeline_local_MAD_CCL.py'),
+    'adaptive': os.path.join(DOSSIER_CODE_LOCATE, 'script_localisation_pipeline_local_MAD_ADAPTATIF_CCL.py'),
+}
 
-# Les deux lignes du script que le CLI repere. Si l'une d'elles change dans le script, le CLI
+# Les deux lignes du script que le CLI repere, identiques dans les deux scripts. Si l'une d'elles change dans le script, le CLI
 # s'arrete avec un message plutot que de calculer avec de mauvais parametres.
 LIGNE_ALLOCATIONS = '# --------------------------------------------------------------- allocations GPU\n'
 LIGNE_CACHE = "chemin_cache = os.path.join(path, 'mean', 'mean_holo.npy')\n"
@@ -110,6 +121,11 @@ def make_parser():
     loc = p.add_argument_group('Localization (omitted options keep the original script defaults)')
     loc.add_argument('--dataset', help='Hologram directory (default: HOLOGRAM_DATA/REEL/bacteria 1 in repository)')
     loc.add_argument('--image-type', help='Image extension (default: bmp)')
+    loc.add_argument('--threshold', choices=tuple(SCRIPTS_LOCATE),
+                     help='fixed: local MAD threshold, as the GUI (script_localisation_pipeline_local_MAD_CCL.py); '
+                          'adaptive: the same, then components holding several objects are split by '
+                          'raising their own threshold (script_localisation_pipeline_local_MAD_ADAPTATIF_CCL.py) '
+                          '(default: fixed)')
     loc.add_argument('--focus', type=str.upper, choices=FOCUS, help='Focus criterion (default: SUM_OF_VARIANCE)')
     for opt, kind, description in (
         ('nx', int, 'Image width in pixels (default: 1024)'),
@@ -142,7 +158,7 @@ def make_parser():
     return p
 
 
-LOCATE_OPTIONS = ('dataset', 'image-type', 'focus', 'nx', 'ny', 'nz', 'dz',
+LOCATE_OPTIONS = ('dataset', 'image-type', 'threshold', 'focus', 'nx', 'ny', 'nz', 'dz',
                   'z-start', 'wavelength', 'n-medium', 'magnification', 'pixel-size',
                   'dx', 'high-pass', 'low-pass', 'na', 'window', 'mad', 'maille-xy',
                   'maille-z', 'pas-xy', 'pas-z', 'connectivity', 'min-voxel', 'max-voxel')
@@ -158,21 +174,21 @@ def localization_options_given(args):
 
 # ============================================================ 1. Locate
 
-def lire_script():
-    with open(SCRIPT_LOCATE, encoding='utf-8') as f:
+def lire_script(chemin_script):
+    with open(chemin_script, encoding='utf-8') as f:
         texte = f.read()
     for ligne in (LIGNE_ALLOCATIONS, LIGNE_CACHE):
         if texte.count(ligne) != 1:
-            raise RuntimeError('ligne introuvable dans {}: {!r}'.format(SCRIPT_LOCATE, ligne))
+            raise RuntimeError('ligne introuvable dans {}: {!r}'.format(chemin_script, ligne))
     return texte
 
 
-def parametres_du_script(texte):
+def parametres_du_script(texte, chemin_script):
     """Execute le debut du script, jusqu'aux allocations GPU: imports et parametres, aucun
     calcul. Rend ses variables, donc ses valeurs par defaut."""
     debut = texte.split(LIGNE_ALLOCATIONS)[0]
-    variables = {'__name__': '__main__', '__file__': SCRIPT_LOCATE}
-    exec(compile(debut, SCRIPT_LOCATE, 'exec'), variables)
+    variables = {'__name__': '__main__', '__file__': chemin_script}
+    exec(compile(debut, chemin_script, 'exec'), variables)
     return variables
 
 
@@ -282,9 +298,10 @@ def chemin_hologramme_moyen(r):
 
 
 def run_locate(parser, args, output):
-    texte = lire_script()
+    chemin_script = SCRIPTS_LOCATE[args.threshold or 'fixed']
+    texte = lire_script(chemin_script)
     sys.path.insert(0, DOSSIER_CODE_LOCATE)
-    script = parametres_du_script(texte)
+    script = parametres_du_script(texte, chemin_script)
     r = appliquer_options(parser, args, script)
 
     # Seules les valeurs modifiees sont reaffectees: le bloc affiche dit exactement ce qui
@@ -299,7 +316,7 @@ def run_locate(parser, args, output):
     en_cours = output + '.en_cours'
     lignes.append('result_filename = {!r}'.format(en_cours))
     bloc = '\n'.join(lignes) + '\n\n'
-    print('Locate: ' + SCRIPT_LOCATE + '\n' + bloc, flush=True)
+    print('Locate: ' + chemin_script + '\n' + bloc, flush=True)
 
     chemin_cache = chemin_hologramme_moyen(r)
     if args.recompute_mean and os.path.exists(chemin_cache):
@@ -307,7 +324,7 @@ def run_locate(parser, args, output):
 
     texte = texte.replace(LIGNE_ALLOCATIONS, bloc + LIGNE_ALLOCATIONS)
     texte = texte.replace(LIGNE_CACHE, 'chemin_cache = {!r}\n'.format(chemin_cache))
-    exec(compile(texte, SCRIPT_LOCATE, 'exec'), {'__name__': '__main__', '__file__': SCRIPT_LOCATE})
+    exec(compile(texte, chemin_script, 'exec'), {'__name__': '__main__', '__file__': chemin_script})
 
     if not os.path.isfile(en_cours):
         raise RuntimeError('Localization produced no CSV')

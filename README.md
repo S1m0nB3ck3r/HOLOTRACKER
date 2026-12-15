@@ -189,10 +189,17 @@ kept (too short a trajectory, see Min Length) get `-1`.
 ### Command line (Locate then Link, without GUI)
 
 `holotracker_cli.py` (repository root, interface by Michel Gross) localizes and links all
-holograms in a directory. It runs the existing local MAD + CCL localization script
-(`code_locate/script_localisation_pipeline_local_MAD_CCL.py`, the GUI's combination) and
-`code_link/processor.py`; it does not change the reconstruction, focus, segmentation,
-centroid or TrackPy algorithms, and it does not modify the script either.
+holograms in a directory. It runs one of two existing localization scripts, chosen with
+`--threshold`, then `code_link/processor.py`; it does not change the reconstruction, focus,
+segmentation, centroid or TrackPy algorithms, and it does not modify the scripts either:
+
+- `fixed` (default): `code_locate/script_localisation_pipeline_local_MAD_CCL.py`, local MAD
+  threshold and connected components, the GUI's combination;
+- `adaptive`: `code_locate/script_localisation_pipeline_local_MAD_ADAPTATIF_CCL.py`, the same,
+  then each component is re-thresholded at increasing K and split when it holds 2 to 4 distinct,
+  persistent cores (Michel Gross's adaptive MAD). It separates more close pairs (+25 % in
+  simulation) at a higher computing time (about +0.45 s per hologram on `bacteria 1`, x3.5 at
+  500 bacteria per hologram); see `report_mad_adaptatif/RAPPORT.md`.
 
 ```bash
 python holotracker_cli.py --dataset "HOLOGRAM_DATA/REEL/bacteria 1" --nz 200 --search-range 5 --memory 3 --output-dir results
@@ -208,6 +215,7 @@ Other modes:
 
 ```bash
 python holotracker_cli.py --mode locate --dataset "HOLOGRAM_DATA/REEL/bacteria 1" --output-dir results
+python holotracker_cli.py --threshold adaptive --dataset "HOLOGRAM_DATA/REEL/bacteria 1" --output-dir results_adaptive
 python holotracker_cli.py --mode link --input results/locate.csv --search-range 5 --memory 3 --min-length 0 --output-dir results
 python holotracker_cli.py --help
 ```
@@ -227,6 +235,7 @@ Omitted localization options keep the values written in the localization script:
 | --- | --- | --- |
 | `--dataset` | `HOLOGRAM_DATA/REEL/bacteria 1` | Input directory |
 | `--image-type` | bmp | File extension |
+| `--threshold` | `fixed` | `fixed` (local MAD, as the GUI) or `adaptive` (local MAD, then adaptive splitting of components) |
 | `--nx`, `--ny` | 1024, 1024 | Reconstruction width, height in pixels |
 | `--nz` | 240 | Number of planes |
 | `--dz`, `--z-start` | 0.5, 0 | Axial step and first plane in µm |

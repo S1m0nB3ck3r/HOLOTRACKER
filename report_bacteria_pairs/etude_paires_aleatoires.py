@@ -20,6 +20,9 @@ reglages que l'article: local MAD K = 25, SUM_OF_VARIANCE, sum_size 9, passe-hau
 en connexite 26). Une paire est resolue si la boite de +-15 um autour d'elle contient
 exactement deux detections, chacune du cote de sa bacterie et a moins de 3 um (XY) / 5 um (Z).
 
+Variantes (--focus, --passe-bas): un autre critere de focus, ou un filtre passe-bas en plus
+du passe-haut. Sorties dans resultats_aleatoires_K<K>[_<focus>][_pb<rayon>]/.
+
 Sorties, dans report_bacteria_pairs/resultats_aleatoires_K<K>/:
     index_traite.csv, detections.csv     la mesure (GPU)
     mesures.csv                          une ligne par hologramme: categorie, erreurs
@@ -31,6 +34,9 @@ Sorties, dans report_bacteria_pairs/resultats_aleatoires_K<K>/:
 Usage:
     python report_bacteria_pairs/etude_paires_aleatoires.py
     python report_bacteria_pairs/etude_paires_aleatoires.py --sans-mesure   (sans GPU)
+    python report_bacteria_pairs/etude_paires_aleatoires.py --passe-bas 150
+    python report_bacteria_pairs/etude_paires_aleatoires.py --focus TENEGRAD --K 14.99
+        (K unique de TENEGRAD au banc de densite, report_choix_focus_seuil)
 
 Author: Simon BECKER
 mail: simon.becker@univ-lorraine.fr
@@ -131,14 +137,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[1])
     parser.add_argument("--K", type=float, default=etude.K_DEFAUT,
                         help="facteur du seuil local MAD (defaut 25, celui de l'article)")
+    parser.add_argument("--focus", default=etude.FOCUS_DEFAUT, choices=etude.FOCUS_COMPARES,
+                        help="critere de focus (defaut SUM_OF_VARIANCE, celui du GUI)")
+    parser.add_argument("--passe-bas", type=int, default=etude.PASSE_BAS,
+                        help="rayon du filtre passe-bas en pixels du spectre (defaut 0: aucun)")
     parser.add_argument("--sans-mesure", action="store_true",
                         help="refait l'analyse et le graphe depuis les CSV, sans GPU")
     a = parser.parse_args()
 
-    sortie = os.path.join(etude.ICI, "resultats_aleatoires_K{:g}".format(a.K))
+    sortie = os.path.join(etude.ICI, "resultats_aleatoires_K{:g}".format(a.K)
+                          + ("_" + a.focus if a.focus != etude.FOCUS_DEFAUT else "")
+                          + ("_pb{}".format(a.passe_bas) if a.passe_bas else ""))
     os.makedirs(sortie, exist_ok=True)
     titre = "local MAD K = {:g}, {} s = {}, high-pass {}".format(
-        a.K, sf.NOMS_FOCUS[etude.FOCUS_DEFAUT], etude.SUM_SIZE, etude.PASSE_HAUT)
+        a.K, sf.NOMS_FOCUS[a.focus], etude.SUM_SIZE, etude.PASSE_HAUT)
+    if a.passe_bas:
+        titre += ", low-pass {}".format(a.passe_bas)
 
     # 1. mesure (GPU) ou relecture
     fichier_index = os.path.join(sortie, "index_traite.csv")
@@ -149,7 +163,7 @@ def main():
     else:
         index = etude.lire_index(JEU)
         print("{} hologrammes, {}".format(len(index), titre), flush=True)
-        detections, _ = etude.mesure(index, a.K, etude.FOCUS_DEFAUT)
+        detections, _ = etude.mesure(index, a.K, a.focus, a.passe_bas)
         index.to_csv(fichier_index, index=False)
         detections.to_csv(fichier_detections, index=False)
 
