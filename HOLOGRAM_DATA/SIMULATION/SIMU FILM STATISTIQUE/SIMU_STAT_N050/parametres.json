@@ -1,0 +1,94 @@
+{
+  "nom": "SIMU_STAT_N050",
+  "images": 100,
+  "graine": 20261266,
+  "bacteries_par_image_visee": 50,
+  "bacteries_par_image": {
+    "min": 49,
+    "mediane": 52.0,
+    "max": 55
+  },
+  "bacteries_dans_la_boite": 62,
+  "boite_um": {
+    "xy": [
+      -10.0,
+      189.2
+    ],
+    "z": [
+      3.0,
+      107.0
+    ]
+  },
+  "distance_volume_camera_um": 30.0,
+  "parois_distance_au_capteur_um": [
+    33.0,
+    137.0
+  ],
+  "concentration_par_mL": 15570192.92091837,
+  "trajectoires": 59,
+  "nageuses": 14,
+  "part_nageuses_points": 0.15455594002306805,
+  "points_ecartes": 0,
+  "modele": {
+    "source": "C:/TRAVAIL/RepositoriesGithub/HOLOTRACKER\\report_bacteria_dynamics\\statistiques\\film_REF_2",
+    "part_nageuses": 0.12844930131632265,
+    "D_r_nage_rad2_par_image": 0.0015,
+    "temps_correlation_vitesse_images": 3,
+    "cv_vitesse": 0.22,
+    "frequence_virages_par_image": 0.014477424472796985,
+    "duree_virage_images": 3,
+    "episodes_par_image": 0.00872611886031599,
+    "p_enchainement": 0.3972602739726027,
+    "enchainement_max_images": 20,
+    "intervalles_enchainement_tires_parmi": 87,
+    "v0_min_um_par_image": 0.4,
+    "v0_tirees_parmi": 81,
+    "angles_virage_tires_parmi": 219,
+    "D_non_nageuses_um2_par_image": {
+      "tirees_parmi": 272,
+      "mediane": 0.0068526871762907005
+    },
+    "parois": {
+      "z_um": [
+        3.0,
+        107.0
+      ],
+      "zone_alignement_um": 5.0,
+      "alignement_par_image": 0.03
+    },
+    "D_r_non_nageuses_rad2_par_image": 0.03,
+    "ecart_min_um": 0.2
+  },
+  "optique": {
+    "nb_pix": 1024,
+    "pixel_m": 7e-06,
+    "grossissement": 40.0,
+    "longueur_onde_m": 6.6e-07,
+    "indice_milieu": 1.33
+  },
+  "bacteries_taille_um": {
+    "longueur": [
+      1.4,
+      1.6
+    ],
+    "epaisseur": [
+      0.7,
+      0.9
+    ]
+  },
+  "indice_bacterie": 1.354,
+  "simulation": {
+    "upscale_factor": 4,
+    "upscale_factor_z": 4,
+    "step_um": 0.5,
+    "chunk_planes": 24,
+    "border": 256,
+    "delta_n": 0.02400000000000002,
+    "length_um": 1.5,
+    "thickness_um": 0.8
+  },
+  "bruit_capteur": 0.015,
+  "gris_fond_bmp": 120.0,
+  "hologrammes": true,
+  "generateur": "Simu-Bacteria-Holograms/SIMU_FILM_REF/generate_film_statistique.py"
+}

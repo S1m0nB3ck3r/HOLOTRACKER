@@ -1,0 +1,240 @@
+===== bacteries, passe-bas 0, SUM_OF_VARIANCE  Wed Dec 16 18:22:54     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 30.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 0 px, SUM_OF_VARIANCE sum_size 9, mailles 25 x 64 x 64, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0], marge au bord 10.0 um
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+
+Scores sur la zone a plus de 10 um des quatre bords
+
+local MAD  (K unique 32.29: F1 moyen 0.998 ; K par densite: F1 moyen 0.999)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    50   32.29      1.000   1.000  1.000     1.000   1.000     1.000    -0.000/0.017       0.000/0.017      -0.058/0.100  
+   100    41.7      0.999   1.000  0.999     1.000   1.000     0.997     0.000/0.021       0.001/0.023      -0.067/0.112  
+   200      25      0.998   0.997  0.997     0.995   1.000     0.997    -0.001/0.044       0.001/0.036      -0.044/0.186  
+
+Rappel selon la distance au bord, tous les objets, K optimal par densite
+   local MAD    1 um: 0.888 (188)  3 um: 0.859 (135)  5 um: 0.958 (142)  7 um: 0.914 (140)  9 um: 1.000 (107)  12 um: 1.000 (295)  18 um: 1.000 (262)  25 um: 1.000 (586)  40 um: 0.995 (1020)  75 um: 1.000 (589)
+
+Temps median par hologramme (ms)
+etape
+focus                                  233.0
+propagation                            147.0
+seuil + CCL + barycentres local MAD    248.0
+statistiques global MAD                  3.0
+statistiques global sigma              412.0
+statistiques local MAD                  19.0
+statistiques local sigma               257.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\resultats_ss9_hp15_m64x25_z30_h10_local-MAD_SIMU FILM STATISTIQUE
+===== bacteries, passe-bas 0, TENEGRAD  Wed Dec 16 18:26:21     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 30.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 0 px, TENEGRAD sum_size 9, mailles 25 x 64 x 64, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0], marge au bord 10.0 um
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+
+Scores sur la zone a plus de 10 um des quatre bords
+
+local MAD  (K unique 14.99: F1 moyen 0.999 ; K par densite: F1 moyen 0.999)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    50   14.99      1.000   1.000  1.000     1.000   1.000     1.000    -0.001/0.023      -0.001/0.022      -0.048/0.127  
+   100   19.36      1.000   1.000  1.000     1.000   1.000     0.999     0.001/0.024       0.001/0.026      -0.064/0.119  
+   200   14.99      1.000   0.995  0.997     0.992   1.000     0.997    -0.002/0.045       0.002/0.041      -0.048/0.173  
+
+Rappel selon la distance au bord, tous les objets, K optimal par densite
+   local MAD    1 um: 0.782 (188)  3 um: 0.785 (135)  5 um: 0.908 (142)  7 um: 0.921 (140)  9 um: 1.000 (107)  12 um: 0.990 (295)  18 um: 1.000 (262)  25 um: 1.000 (586)  40 um: 0.995 (1020)  75 um: 1.000 (589)
+
+Temps median par hologramme (ms)
+etape
+focus                                  174.0
+propagation                            148.0
+seuil + CCL + barycentres local MAD    250.0
+statistiques global MAD                  4.0
+statistiques global sigma              415.0
+statistiques local MAD                  19.0
+statistiques local sigma               259.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\resultats_ss9_hp15_m64x25_TENEGRAD_z30_h10_local-MAD_SIMU FILM STATISTIQUE
+===== bacteries, passe-bas 0, SUM_OF_GRADIENT  Wed Dec 16 18:29:38     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 30.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 0 px, SUM_OF_GRADIENT sum_size 9, mailles 25 x 64 x 64, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0], marge au bord 10.0 um
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+
+Scores sur la zone a plus de 10 um des quatre bords
+
+local MAD  (K unique 32.29: F1 moyen 0.998 ; K par densite: F1 moyen 0.999)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    50   32.29      1.000   1.000  1.000     1.000   1.000     1.000    -0.000/0.019      -0.000/0.018      -0.056/0.098  
+   100    41.7      1.000   1.000  1.000     1.000   1.000     0.998     0.001/0.021       0.002/0.024      -0.066/0.108  
+   200      25      0.998   0.997  0.998     0.997   1.000     0.997    -0.000/0.055       0.001/0.049      -0.043/0.218  
+
+Rappel selon la distance au bord, tous les objets, K optimal par densite
+   local MAD    1 um: 0.867 (188)  3 um: 0.837 (135)  5 um: 0.951 (142)  7 um: 0.921 (140)  9 um: 1.000 (107)  12 um: 1.000 (295)  18 um: 1.000 (262)  25 um: 1.000 (586)  40 um: 0.996 (1020)  75 um: 1.000 (589)
+
+Temps median par hologramme (ms)
+etape
+focus                                  203.0
+propagation                            147.0
+seuil + CCL + barycentres local MAD    251.0
+statistiques global MAD                  4.0
+statistiques global sigma              414.0
+statistiques local MAD                  19.0
+statistiques local sigma               259.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\resultats_ss9_hp15_m64x25_SUM_OF_GRADIENT_z30_h10_local-MAD_SIMU FILM STATISTIQUE
+===== bacteries, passe-bas 0, SUM_OF_LAPLACIAN  Wed Dec 16 18:33:02     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 30.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 0 px, SUM_OF_LAPLACIAN sum_size 9, mailles 25 x 64 x 64, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0], marge au bord 10.0 um
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait
+   N = 50 hologramme 8 fait
+   N = 50 hologramme 9 fait
+   N = 100 hologramme 0 fait
+   N = 100 hologramme 1 fait
+   N = 100 hologramme 2 fait
+   N = 100 hologramme 3 fait
+   N = 100 hologramme 4 fait
+   N = 100 hologramme 5 fait
+   N = 100 hologramme 6 fait
+   N = 100 hologramme 7 fait
+   N = 100 hologramme 8 fait
+   N = 100 hologramme 9 fait
+   N = 200 hologramme 0 fait
+   N = 200 hologramme 1 fait
+   N = 200 hologramme 2 fait
+   N = 200 hologramme 3 fait
+   N = 200 hologramme 4 fait
+   N = 200 hologramme 5 fait
+   N = 200 hologramme 6 fait
+   N = 200 hologramme 7 fait
+   N = 200 hologramme 8 fait
+   N = 200 hologramme 9 fait
+
+Scores sur la zone a plus de 10 um des quatre bords
+
+local MAD  (K unique 11.6: F1 moyen 0.952 ; K par densite: F1 moyen 0.952)
+     N   K opt  precision  rappel     F1  couchees  debout F1 K uniq  X biais/sigma um  Y biais/sigma um  Z biais/sigma um
+    50    11.6      0.986   0.974  0.979     0.963   1.000     0.979     0.006/0.054      -0.001/0.077      -0.053/0.158  
+   100    11.6      0.956   0.941  0.948     0.918   1.000     0.948     0.002/0.074       0.005/0.078      -0.057/0.148  
+   200    11.6      0.948   0.914  0.930     0.894   0.957     0.930    -0.004/0.098       0.002/0.096      -0.039/0.198  
+
+Rappel selon la distance au bord, tous les objets, K optimal par densite
+   local MAD    1 um: 0.245 (188)  3 um: 0.081 (135)  5 um: 0.366 (142)  7 um: 0.400 (140)  9 um: 0.458 (107)  12 um: 0.664 (295)  18 um: 0.782 (262)  25 um: 0.961 (586)  40 um: 0.986 (1020)  75 um: 1.000 (589)
+
+Temps median par hologramme (ms)
+etape
+focus                                  156.0
+propagation                            148.0
+seuil + CCL + barycentres local MAD    251.0
+statistiques global MAD                  4.0
+statistiques global sigma              413.0
+statistiques local MAD                  19.0
+statistiques local sigma               260.0
+
+resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\resultats_ss9_hp15_m64x25_SUM_OF_LAPLACIAN_z30_h10_local-MAD_SIMU FILM STATISTIQUE
+===== bacteries, passe-bas 0, SUM_OF_INTENSITY  Wed Dec 16 18:36:33     2026
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+volume 240 plans de 0.5 um depuis 30.0 um, pixel objet 0.1750 um, filtre (15, 0), zero padding 0 px, SUM_OF_INTENSITY sum_size 9, mailles 25 x 64 x 64, seuils ['local MAD'], K [2.5, 3.23, 4.17, 5.39, 6.96, 8.98, 11.6, 14.99, 19.36, 25.0, 32.29, 41.7, 53.86, 69.56, 89.85, 116.04, 149.87, 193.57, 250.0], marge au bord 10.0 um
+   N = 50 hologramme 0 fait
+   N = 50 hologramme 1 fait
+   N = 50 hologramme 2 fait
+   N = 50 hologramme 3 fait
+   N = 50 hologramme 4 fait
+   N = 50 hologramme 5 fait
+   N = 50 hologramme 6 fait
+   N = 50 hologramme 7 fait

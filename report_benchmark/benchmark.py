@@ -66,6 +66,11 @@ chaque jeu de parametres ecrit dans son propre sous-repertoire:
                        propagation (voir volume_module_zero_padding), puis chaque plan est
                        recadre sur le champ du capteur. HOLOTRACKER n'en fait pas: ce test dit
                        si cela changerait la detection pres des bords.
+    --passe-bas R      ajoute un filtre passe-bas de rayon R pixels de Fourier (defaut 0: aucun;
+                       NA = R x lambda / (1024 x 0,175 um), NA 0,9 <-> R = 244)
+    --hologrammes H    ne mesure que les H premiers hologrammes de chaque densite
+    --z-debut Z        premier plan reconstruit a Z um du capteur (defaut 0), par exemple 30
+                       pour les films SIMU FILM STATISTIQUE (bacteries de 33 a 137 um)
     --marge-bord M     largeur en um de la bande exclue le long des bords (defaut 10)
     --seuils ...       ne balayer que certains types de seuil
     --focus NOM        un autre critere de focus que SUM_OF_VARIANCE (celui du GUI), pour
@@ -74,7 +79,9 @@ chaque jeu de parametres ecrit dans son propre sous-repertoire:
                        detection appariee (erreurs.csv) et on trace son histogramme
     --simu DOSSIER     un autre jeu que BACTERIA, par exemple les billes de polystyrene
                        SPHERE_PSP: le nom du jeu s'ajoute au sous-repertoire. Une sphere n'a
-                       pas d'orientation, le graphe couchees / debout est alors omis.
+                       pas d'orientation, le graphe couchees / debout est alors omis. Les
+                       films simules (holo_000.bmp ..., verite_terrain.csv, dossiers
+                       SIMU_STAT_N050 ...) se lisent aussi: N est celui du nom du dossier.
 
 Sorties, dans ce sous-repertoire:
     objets.csv                      une ligne par objet vrai: phi, plus proche voisin, bord
@@ -311,12 +318,12 @@ def description_objets(vrai, phi, densite, n):
 
 
 def mesure(type_focus, sum_size, passe_haut, maille_xy, maille_z, zero_padding, seuils, grille,
-            simu, marge):
+            simu, marge, passe_bas=0, nb_hologrammes=None):
     bufs = [cp.zeros((NB_PIX, NB_PIX), dtype=t) for t in
             (cp.complex64,) * 3 + (cp.float32,) + (cp.complex64,) * 2]
     d_volume = cp.zeros((NB_PLANE, NB_PIX, NB_PIX), dtype=cp.float32)
     d_binaire = cp.zeros((NB_PLANE, NB_PIX, NB_PIX), dtype=cp.bool_)
-    filtre = (passe_haut, 0)                # 0 = pas de passe-bas
+    filtre = (passe_haut, passe_bas)        # passe-bas 0 = pas de passe-bas
 
     print("volume {} plans de {:.1f} um depuis {:.1f} um, pixel objet {:.4f} um, filtre {},"
           " zero padding {} px, {} sum_size {}, mailles {} x {} x {}, seuils {}, K {},"
@@ -326,9 +333,12 @@ def mesure(type_focus, sum_size, passe_haut, maille_xy, maille_z, zero_padding, 
               list(grille), marge * 1e6), flush=True)
     objets, lignes, temps, erreurs = [], [], [], []
     for dossier in banc.dossiers_simulation(simu):
-        for n in banc.numeros_hologrammes(dossier):
+        for n in banc.numeros_hologrammes(dossier)[:nb_hologrammes]:   # None: tous
             h_net, vrai, phi = banc.lire_simulation(dossier, n)
-            densite = len(vrai)
+            # densite: le N du dossier. Dans un film, le nombre d'objets vrais varie d'une
+            # image a l'autre (bacteries qui entrent et sortent du champ): n_vrai
+            densite = banc.numero_densite(dossier)
+            n_vrai = len(vrai)
             objets.append(description_objets(vrai, phi, densite, n))
             interieur = distance_bord(vrai) >= marge       # objets vrais comptes
             couchee = (phi > PHI_COUCHEE) & interieur
@@ -359,7 +369,7 @@ def mesure(type_focus, sum_size, passe_haut, maille_xy, maille_z, zero_padding, 
                                  rappel=0.0, precision=np.nan,
                                  f1=0.0, couchees=int(couchee.sum()), couchees_trouvees=0,
                                  debout=int(debout.sum()), debout_trouvees=0,
-                                 trouves="0" * densite)
+                                 trouves="0" * n_vrai)
                     t0 = top()
                     seuil = seuil_pour(type_seuil, K, d_volume, stats, maille_xy, maille_z)
                     if not isinstance(seuil, cp.ndarray) and seuil >= maximum:
@@ -370,12 +380,12 @@ def mesure(type_focus, sum_size, passe_haut, maille_xy, maille_z, zero_padding, 
                     temps.append(dict(etape="seuil + CCL + barycentres " + type_seuil,
                                       ms=1000 * (top() - t0)))
                     ligne["detections"] = len(det)
-                    if len(det) > DETECTIONS_MAX_PAR_OBJET * densite:
+                    if len(det) > DETECTIONS_MAX_PAR_OBJET * n_vrai:
                         ligne.update(rappel=np.nan, couchees_trouvees=np.nan,
                                      debout_trouvees=np.nan, trouves="")  # non apparie
                     elif len(det):
                         i_vrai, j_det = banc.apparie_indices(det, vrai)
-                        trouve = np.zeros(densite, dtype=bool)
+                        trouve = np.zeros(n_vrai, dtype=bool)
                         trouve[i_vrai] = True
                         appariee = np.zeros(len(det), dtype=bool)
                         appariee[j_det] = True
@@ -648,6 +658,7 @@ def histogrammes_erreurs(erreurs, sortie, titre_reglages):
 
 
 def main():
+    global DISTANCE_INI         # --z-debut la change
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[1])
     parser.add_argument("--sum-size", type=int, default=11,
                         help="fenetre du critere de focus, en pixels (defaut 11)")
@@ -659,6 +670,14 @@ def main():
                         help="pixels de zeros ajoutes de chaque cote (defaut 0, comme le GUI)")
     parser.add_argument("--focus", default=FOCUS_DEFAUT, choices=FOCUS_COMPARES,
                         help="critere de focus (defaut SUM_OF_VARIANCE, celui du GUI)")
+    parser.add_argument("--passe-bas", type=int, default=0,
+                        help="rayon du filtre passe-bas, en pixels de Fourier (defaut 0: aucun)")
+    parser.add_argument("--hologrammes", type=int, default=None,
+                        help="ne mesurer que les premiers hologrammes de chaque densite")
+    parser.add_argument("--z-debut", type=float, default=DISTANCE_INI * 1e6,
+                        help="distance du premier plan reconstruit, en um (defaut 0); "
+                             "le volume compte toujours {} plans de {:g} um".format(
+                                 NB_PLANE, DZ * 1e6))
     parser.add_argument("--marge-bord", type=float, default=MARGE_BORD,
                         help="bande exclue des scores le long des bords, en um (defaut 10)")
     parser.add_argument("--seuils", nargs="+", default=list(SEUILS), choices=SEUILS,
@@ -673,6 +692,8 @@ def main():
                         help="refait analyse et graphes depuis les CSV, sans GPU")
     a = parser.parse_args()
     maille_xy, maille_z = a.maille
+    # debut du volume: une constante du module, lue par la propagation et les barycentres
+    DISTANCE_INI = a.z_debut * 1e-6
     type_focus = Focus_type[a.focus]
 
     seuils = [s for s in SEUILS if s in a.seuils]
@@ -684,6 +705,13 @@ def main():
         maille_z)
     if a.focus != FOCUS_DEFAUT:                 # les dossiers SUM_OF_VARIANCE gardent leur nom
         reglages += "_" + a.focus
+    if a.passe_bas:
+        reglages += "_pb{}".format(a.passe_bas)
+        titre_reglages += ", low-pass {}".format(a.passe_bas)
+    if a.z_debut:
+        reglages += "_z{:g}".format(a.z_debut)
+    if a.hologrammes is not None:
+        reglages += "_h{}".format(a.hologrammes)
     if a.zero_padding:
         reglages += "_zp{}".format(a.zero_padding)
         titre_reglages += ", zero padding {} px".format(a.zero_padding)
@@ -715,7 +743,8 @@ def main():
         objets, balayage, temps, erreurs = mesure(type_focus, a.sum_size, a.passe_haut,
                                                   maille_xy, maille_z, a.zero_padding,
                                                   seuils, grille, a.simu,
-                                                  a.marge_bord * 1e-6)
+                                                  a.marge_bord * 1e-6, a.passe_bas,
+                                                  a.hologrammes)
         objets.to_csv(chemins["objets"], index=False)
         balayage.to_csv(chemins["balayage_K"], index=False)
         temps.to_csv(chemins["temps"], index=False)

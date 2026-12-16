@@ -107,18 +107,29 @@ TOL_XY, TOL_Z = 3e-6, 5e-6
 ANGLE_COUCHEE = 60.0            # phi au-dela duquel la bacterie est dite couchee
 
 
+def est_film(dossier):
+    """Vrai si le dossier est un film simule (holo_000.bmp ... et verite_terrain.csv, format de
+    Simu-Bacteria-Holograms/SIMU_FILM_REF, par exemple SIMU FILM STATISTIQUE/SIMU_STAT_N050)."""
+    return os.path.exists(os.path.join(dossier, "verite_terrain.csv"))
+
+
 def est_simulation(dossier):
-    """Vrai si le dossier contient directement une simulation (simulated_hologram/)."""
-    return os.path.isdir(os.path.join(dossier, "simulated_hologram"))
+    """Vrai si le dossier contient directement une simulation (simulated_hologram/) ou un film."""
+    return os.path.isdir(os.path.join(dossier, "simulated_hologram")) or est_film(dossier)
+
+
+def numero_densite(dossier):
+    """N d'un dossier de densite: N10 -> 10, SIMU_STAT_N050 -> 50."""
+    return int(os.path.basename(os.path.normpath(dossier)).rsplit("N", 1)[1])
 
 
 def dossiers_simulation(racine_holo):
-    """Un dossier de simulation par densite, par N croissant: N10/ lui-meme s'il contient la
-    simulation (N10/simulated_hologram/...), sinon son sous-dossier horodate le plus recent qui
-    en contient une (N10/<date>/simulated_hologram/...)."""
+    """Un dossier de simulation par densite, par N croissant: N10/ (ou SIMU_STAT_N050/) lui-meme
+    s'il contient la simulation (N10/simulated_hologram/...), sinon son sous-dossier horodate le
+    plus recent qui en contient une (N10/<date>/simulated_hologram/...)."""
     dossiers = []
-    for dossier_densite in sorted(glob.glob(os.path.join(racine_holo, "N*")),
-                                  key=lambda d: int(os.path.basename(d)[1:])):
+    candidats = [d for d in glob.glob(os.path.join(racine_holo, "*N[0-9]*")) if os.path.isdir(d)]
+    for dossier_densite in sorted(candidats, key=numero_densite):
         if est_simulation(dossier_densite):
             dossiers.append(dossier_densite)
             continue
@@ -130,8 +141,12 @@ def dossiers_simulation(racine_holo):
 
 
 def numeros_hologrammes(dossier):
-    """Numeros n des hologrammes simulated_hologram/holo_<n>.bmp d'un dossier, dans l'ordre."""
-    chemins = glob.glob(os.path.join(dossier, "simulated_hologram", "holo_*.bmp"))
+    """Numeros n des hologrammes simulated_hologram/holo_<n>.bmp d'un dossier (holo_<nnn>.bmp
+    pour un film), dans l'ordre."""
+    if est_film(dossier):
+        chemins = glob.glob(os.path.join(dossier, "holo_*.bmp"))
+    else:
+        chemins = glob.glob(os.path.join(dossier, "simulated_hologram", "holo_*.bmp"))
     return sorted(int(os.path.basename(c)[len("holo_"):-len(".bmp")]) for c in chemins)
 
 
@@ -145,6 +160,8 @@ def lire_simulation(dossier, n):
     Refuse une simulation dont l'optique differe de celle des parametres ci-dessus: les
     positions reconstruites n'y seraient pas comparables aux positions vraies.
     """
+    if est_film(dossier):
+        return lire_film(dossier, n)
     spheres = os.path.exists(os.path.join(dossier, "parameters_simu_sphere.json"))
     objet = "sphere" if spheres else "bact"
     p = json.load(open(os.path.join(dossier, "parameters_simu_{}.json".format(objet))))
@@ -166,6 +183,28 @@ def lire_simulation(dossier, n):
                          axis=1)
     phi = np.full(len(v), np.nan) if spheres else v["phi_angle"].to_numpy()
     return h_net, positions, phi
+
+
+def lire_film(dossier, n):
+    """Comme lire_simulation, pour une image d'un film simule: holo_<nnn>.bmp et ses lignes
+    de verite_terrain.csv (HOLOGRAM NUMBER = n + 1, positions en metres, Z = distance au
+    capteur, distance volume-camera comprise; PHI = angle a l'axe optique)."""
+    p = json.load(open(os.path.join(dossier, "parametres.json"), encoding="utf-8"))["optique"]
+    for cle, attendu in (("pixel_m", PIX_SIZE), ("grossissement", MAGNIFICATION),
+                         ("longueur_onde_m", WAVELENGTH), ("indice_milieu", INDEX_MEDIUM),
+                         ("nb_pix", NB_PIX_X)):
+        if not np.isclose(float(p[cle]), attendu, rtol=1e-6):
+            raise ValueError("{} : {} = {} dans la simulation, {} ici".format(
+                dossier, cle, p[cle], attendu))
+
+    h = Image.open(os.path.join(dossier, "holo_{:03d}.bmp".format(n)))
+    h = np.asarray(h, dtype=np.float32)
+    h_net = h / h.mean()                       # illumination uniforme, pas de holo_ref
+
+    v = pd.read_csv(os.path.join(dossier, "verite_terrain.csv"))
+    v = v[v["HOLOGRAM NUMBER"] == n + 1]
+    positions = v[["X POSITION (m)", "Y POSITION (m)", "Z POSITION (m)"]].to_numpy(float)
+    return h_net, positions, v["PHI (deg)"].to_numpy(float)
 
 
 def apparie_indices(detections, vrai):
