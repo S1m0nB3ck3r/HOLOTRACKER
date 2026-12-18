@@ -1,0 +1,46 @@
+{
+  "fenetre_images": 21,
+  "methode": "mediane temporelle glissante des images brutes",
+  "sources": {
+    "bacteria_1": {
+      "dossier": "HOLOGRAM_DATA/REEL/bacteria 1",
+      "images": 100,
+      "premiere": "manipe3.859alpr9.000000.bmp",
+      "gris_moyen": 120.03054809570312,
+      "sigma_brut": 0.13582339339256286,
+      "sigma_fond": 0.010207733505964278,
+      "sigma_variation": 0.0033829170279204845,
+      "sigma_reste": 0.01439421079158783
+    },
+    "bacteria2_1": {
+      "dossier": "HOLOGRAM_DATA/REEL/bacteria2/1",
+      "images": 100,
+      "premiere": "manipe1.859adkpe.000010.bmp",
+      "gris_moyen": 120.48970794677734,
+      "sigma_brut": 0.13537058629989623,
+      "sigma_fond": 0.008915191948413849,
+      "sigma_variation": 0.0030324161052703857,
+      "sigma_reste": 0.01300521354675293
+    },
+    "bacteria2_2": {
+      "dossier": "HOLOGRAM_DATA/REEL/bacteria2/2",
+      "images": 100,
+      "premiere": "manipe1.859adkpe.001620.bmp",
+      "gris_moyen": 120.41036987304688,
+      "sigma_brut": 0.13532816877365111,
+      "sigma_fond": 0.008089861768484115,
+      "sigma_variation": 0.00293988105840981,
+      "sigma_reste": 0.01289218851327896
+    },
+    "bacteria2_3": {
+      "dossier": "HOLOGRAM_DATA/REEL/bacteria2/3",
+      "images": 100,
+      "premiere": "manipe1.859adkpe.002590.bmp",
+      "gris_moyen": 120.42366027832031,
+      "sigma_brut": 0.13538967418670653,
+      "sigma_fond": 0.008017729881405831,
+      "sigma_variation": 0.002952112350612879,
+      "sigma_reste": 0.01289218851327896
+    }
+  }
+}

@@ -235,3 +235,9 @@ tests/
 # Les images des tests sont dans tests/data/
 HOLOGRAM_DATA/SIMULATION/BACTERIA_PAIRS/
 
+
+# Films reels manip1, manip3 et manip10 (3000 images chacun, plus les films nettoyes par code_mean):
+# trop lourds pour git
+HOLOGRAM_DATA/REEL/manip1/
+HOLOGRAM_DATA/REEL/manip3/
+HOLOGRAM_DATA/REEL/manip10/

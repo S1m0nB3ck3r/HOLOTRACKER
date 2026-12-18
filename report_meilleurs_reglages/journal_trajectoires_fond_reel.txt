@@ -1,0 +1,16 @@
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+C:\Program Files\Python310\python.exe C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\holotracker_cli.py --dataset C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\HOLOGRAM_DATA\SIMULATION\SIMU FILM STATISTIQUE FOND REEL\SIMU_STAT_N050 --output-dir C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires_fond_reel\N050 --z-start 30.0 --window 9 --high-pass 15 --focus SUM_OF_GRADIENT --mad 32.29 --low-pass 0 --search-range 5 --memory 3 --min-length 0
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+Locate: C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\code_locate\script_localisation_pipeline_local_MAD_CCL.py
+# --------------------------------------------------------------- holotracker_cli.py
+path = 'C:\\TRAVAIL\\RepositoriesGithub\\HOLOTRACKER\\HOLOGRAM_DATA\\SIMULATION\\SIMU FILM STATISTIQUE FOND REEL\\SIMU_STAT_N050'
+distance_ini = 2.9999999999999997e-05
+type_focus = Focus_type.SUM_OF_GRADIENT
+nb_StdVar_threshold = 32.29
+result_filename = 'C:\\TRAVAIL\\RepositoriesGithub\\HOLOTRACKER\\report_meilleurs_reglages\\trajectoires_fond_reel\\N050\\locate.csv.en_cours'
+
+

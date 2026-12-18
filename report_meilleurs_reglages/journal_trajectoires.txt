@@ -1,0 +1,728 @@
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+C:\Program Files\Python310\python.exe C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\holotracker_cli.py --dataset C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\HOLOGRAM_DATA\SIMULATION\SIMU FILM STATISTIQUE\SIMU_STAT_N050 --output-dir C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N050 --z-start 30.0 --window 9 --high-pass 15 --focus SUM_OF_GRADIENT --mad 32.29 --low-pass 0 --search-range 5 --memory 3 --min-length 0
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+Locate: C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\code_locate\script_localisation_pipeline_local_MAD_CCL.py
+# --------------------------------------------------------------- holotracker_cli.py
+path = 'C:\\TRAVAIL\\RepositoriesGithub\\HOLOTRACKER\\HOLOGRAM_DATA\\SIMULATION\\SIMU FILM STATISTIQUE\\SIMU_STAT_N050'
+distance_ini = 2.9999999999999997e-05
+type_focus = Focus_type.SUM_OF_GRADIENT
+nb_StdVar_threshold = 32.29
+result_filename = 'C:\\TRAVAIL\\RepositoriesGithub\\HOLOTRACKER\\report_meilleurs_reglages\\trajectoires\\N050\\locate.csv.en_cours'
+
+
+hologramme   1 :   46 objets, 1.23 s (propagation 0.45 + focus 0.34 + mailles 0.14 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme   2 :   49 objets, 0.66 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   3 :   47 objets, 0.66 s (propagation 0.12 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   4 :   49 objets, 0.66 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   5 :   47 objets, 0.67 s (propagation 0.11 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   6 :   50 objets, 0.74 s (propagation 0.17 + focus 0.17 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.07)
+hologramme   7 :   52 objets, 0.66 s (propagation 0.12 + focus 0.16 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   8 :   52 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   9 :   51 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  10 :   48 objets, 0.67 s (propagation 0.12 + focus 0.17 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  11 :   50 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  12 :   51 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  13 :   52 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  14 :   49 objets, 0.68 s (propagation 0.13 + focus 0.24 + mailles 0.03 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  15 :   52 objets, 0.66 s (propagation 0.12 + focus 0.16 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  16 :   50 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  17 :   49 objets, 0.67 s (propagation 0.11 + focus 0.18 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  18 :   54 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  19 :   50 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  20 :   48 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  21 :   49 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  22 :   51 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  23 :   57 objets, 0.67 s (propagation 0.12 + focus 0.17 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  24 :   52 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  25 :   51 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  26 :   53 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  27 :   50 objets, 0.67 s (propagation 0.13 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  28 :   51 objets, 0.66 s (propagation 0.13 + focus 0.16 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  29 :   48 objets, 0.66 s (propagation 0.11 + focus 0.18 + mailles 0.08 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  30 :   53 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  31 :   51 objets, 0.70 s (propagation 0.18 + focus 0.16 + mailles 0.07 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  32 :   54 objets, 0.66 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  33 :   53 objets, 0.66 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  34 :   52 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  35 :   52 objets, 0.66 s (propagation 0.13 + focus 0.17 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  36 :   55 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  37 :   53 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  38 :   52 objets, 0.66 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  39 :   50 objets, 0.67 s (propagation 0.12 + focus 0.23 + mailles 0.04 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  40 :   53 objets, 0.67 s (propagation 0.12 + focus 0.18 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  41 :   54 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  42 :   52 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  43 :   51 objets, 0.67 s (propagation 0.12 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  44 :   52 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  45 :   52 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  46 :   52 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  47 :   54 objets, 0.67 s (propagation 0.12 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  48 :   50 objets, 0.68 s (propagation 0.12 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  49 :   51 objets, 0.66 s (propagation 0.11 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  50 :   52 objets, 0.66 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  51 :   50 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  52 :   52 objets, 0.66 s (propagation 0.14 + focus 0.18 + mailles 0.06 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  53 :   55 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  54 :   54 objets, 0.66 s (propagation 0.13 + focus 0.16 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  55 :   54 objets, 0.66 s (propagation 0.12 + focus 0.17 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  56 :   57 objets, 0.73 s (propagation 0.18 + focus 0.18 + mailles 0.05 + seuil interpole et CCL 0.24 + barycentres 0.07)
+hologramme  57 :   55 objets, 0.66 s (propagation 0.11 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  58 :   55 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  59 :   52 objets, 0.66 s (propagation 0.13 + focus 0.17 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  60 :   54 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  61 :   54 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  62 :   51 objets, 0.66 s (propagation 0.13 + focus 0.17 + mailles 0.08 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  63 :   51 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  64 :   55 objets, 0.70 s (propagation 0.16 + focus 0.23 + mailles 0.03 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  65 :   54 objets, 0.67 s (propagation 0.12 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  66 :   51 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  67 :   52 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  68 :   57 objets, 0.67 s (propagation 0.11 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  69 :   54 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  70 :   54 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  71 :   55 objets, 0.67 s (propagation 0.12 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  72 :   55 objets, 0.67 s (propagation 0.11 + focus 0.20 + mailles 0.08 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  73 :   52 objets, 0.66 s (propagation 0.12 + focus 0.17 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  74 :   56 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  75 :   55 objets, 0.67 s (propagation 0.13 + focus 0.17 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  76 :   54 objets, 0.66 s (propagation 0.11 + focus 0.19 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  77 :   57 objets, 0.66 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  78 :   57 objets, 0.66 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  79 :   55 objets, 0.67 s (propagation 0.12 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  80 :   52 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  81 :   54 objets, 0.66 s (propagation 0.13 + focus 0.17 + mailles 0.08 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  82 :   54 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  83 :   52 objets, 0.66 s (propagation 0.13 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  84 :   54 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  85 :   54 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  86 :   56 objets, 0.66 s (propagation 0.12 + focus 0.17 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  87 :   53 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  88 :   53 objets, 0.67 s (propagation 0.13 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.04)
+hologramme  89 :   51 objets, 0.71 s (propagation 0.19 + focus 0.18 + mailles 0.05 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  90 :   56 objets, 0.70 s (propagation 0.12 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  91 :   54 objets, 0.67 s (propagation 0.12 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  92 :   57 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  93 :   57 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  94 :   57 objets, 0.67 s (propagation 0.11 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  95 :   58 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  96 :   50 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  97 :   56 objets, 0.71 s (propagation 0.16 + focus 0.23 + mailles 0.03 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  98 :   59 objets, 0.67 s (propagation 0.12 + focus 0.17 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  99 :   56 objets, 0.67 s (propagation 0.13 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme 100 :   57 objets, 0.66 s (propagation 0.12 + focus 0.18 + mailles 0.08 + seuil interpole et CCL 0.25 + barycentres 0.03)
+
+100 hologrammes traites, resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N050\locate.csv.en_cours
+Localization saved: C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N050\locate.csv
+trackpy.linking.linking.link_iter:  Frame 2: 49 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 3: 47 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 4: 49 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 5: 47 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 6: 50 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 7: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 8: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 9: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 10: 48 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 11: 50 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 12: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 13: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 14: 49 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 15: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 16: 50 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 17: 49 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 18: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 19: 50 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 20: 48 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 21: 49 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 22: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 23: 57 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 24: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 25: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 26: 53 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 27: 50 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 28: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 29: 48 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 30: 53 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 31: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 32: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 33: 53 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 34: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 35: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 36: 55 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 37: 53 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 38: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 39: 50 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 40: 53 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 41: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 42: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 43: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 44: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 45: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 46: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 47: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 48: 50 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 49: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 50: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 51: 50 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 52: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 53: 55 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 54: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 55: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 56: 57 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 57: 55 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 58: 55 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 59: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 60: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 61: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 62: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 63: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 64: 55 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 65: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 66: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 67: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 68: 57 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 69: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 70: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 71: 55 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 72: 55 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 73: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 74: 56 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 75: 55 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 76: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 77: 57 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 78: 57 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 79: 55 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 80: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 81: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 82: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 83: 52 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 84: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 85: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 86: 56 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 87: 53 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 88: 53 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 89: 51 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 90: 56 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 91: 54 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 92: 57 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 93: 57 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 94: 57 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 95: 58 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 96: 50 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 97: 56 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 98: 59 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 99: 56 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 100: 57 trajectories present.
+Link: 5273/5273 detections assigned, 199 trajectories
+Trajectories saved: C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N050\tracks.csv
+== LINK_SIMU_STAT_N050 ==
+trajectoires 57 dont 11 nageuses (19%); points de nage 15%
+bacteries par image 50 ; concentration 1.5e+07 /mL
+Z nageuses p5/p50/p95 5.43 46.8 105 ; non-nageuses 7.22 43.4 71.8
+vitesse par trajectoire p10/p50/p90 0.781 0.961 1.24 um/image ; CV le long 0.212 ; correlation 3 images
+D_r 0.0066 rad2/image (persistance 76 images) ; angle par image p50/p90 2.87 7.19 deg
+virages: 9 ; 1 tous les 84 images de nage ; angle p25/p50/p75 113 127 159 ; demi-tours 33% ; vitesse min/avant 0.213
+rectitude 10/25/50 images: 0.993 0.979 0.874
+elevation du deplacement par distance a la paroi: 0-5 um 17; 5-10 um 42; 10-20 um 44; 20-35 um 55; 35-60 um 56
+non-nageuses: D_xy 0.00654 D_z 0.0068 um2/image ; sigma_xy 0.0726 sigma_z 0.121 um ; kurtosis pas z 17.5
+C:\Program Files\Python310\python.exe C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\holotracker_cli.py --dataset C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\HOLOGRAM_DATA\SIMULATION\SIMU FILM STATISTIQUE\SIMU_STAT_N100 --output-dir C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N100 --z-start 30.0 --window 9 --high-pass 15 --focus SUM_OF_GRADIENT --mad 41.7 --low-pass 0 --search-range 5 --memory 3 --min-length 0
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+Locate: C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\code_locate\script_localisation_pipeline_local_MAD_CCL.py
+# --------------------------------------------------------------- holotracker_cli.py
+path = 'C:\\TRAVAIL\\RepositoriesGithub\\HOLOTRACKER\\HOLOGRAM_DATA\\SIMULATION\\SIMU FILM STATISTIQUE\\SIMU_STAT_N100'
+distance_ini = 2.9999999999999997e-05
+type_focus = Focus_type.SUM_OF_GRADIENT
+nb_StdVar_threshold = 41.7
+result_filename = 'C:\\TRAVAIL\\RepositoriesGithub\\HOLOTRACKER\\report_meilleurs_reglages\\trajectoires\\N100\\locate.csv.en_cours'
+
+
+hologramme   1 :   91 objets, 1.10 s (propagation 0.39 + focus 0.33 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.04)
+hologramme   2 :   91 objets, 0.66 s (propagation 0.11 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   3 :   90 objets, 0.67 s (propagation 0.12 + focus 0.18 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   4 :   88 objets, 0.66 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   5 :   91 objets, 0.67 s (propagation 0.12 + focus 0.19 + mailles 0.07 + seuil interpole et CCL 0.24 + barycentres 0.04)
+hologramme   6 :   91 objets, 0.74 s (propagation 0.21 + focus 0.22 + mailles 0.03 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   7 :   88 objets, 0.68 s (propagation 0.16 + focus 0.16 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   8 :   89 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   9 :   89 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  10 :   89 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  11 :   84 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  12 :   89 objets, 0.66 s (propagation 0.12 + focus 0.20 + mailles 0.06 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  13 :   85 objets, 0.66 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  14 :   84 objets, 0.66 s (propagation 0.12 + focus 0.20 + mailles 0.05 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  15 :   88 objets, 0.66 s (propagation 0.12 + focus 0.17 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  16 :   91 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  17 :   86 objets, 0.66 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  18 :   85 objets, 0.67 s (propagation 0.13 + focus 0.18 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  19 :   87 objets, 0.66 s (propagation 0.12 + focus 0.18 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  20 :   89 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  21 :   90 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  22 :   87 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  23 :   87 objets, 0.66 s (propagation 0.14 + focus 0.17 + mailles 0.07 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  24 :   90 objets, 0.66 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  25 :   88 objets, 0.66 s (propagation 0.13 + focus 0.16 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  26 :   90 objets, 0.68 s (propagation 0.12 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  27 :   90 objets, 0.66 s (propagation 0.14 + focus 0.15 + mailles 0.08 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  28 :   90 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  29 :   91 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  30 :   90 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  31 :   90 objets, 0.68 s (propagation 0.14 + focus 0.22 + mailles 0.04 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  32 :   84 objets, 0.66 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  33 :   82 objets, 0.67 s (propagation 0.12 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  34 :   85 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  35 :   87 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  36 :   83 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  37 :   83 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  38 :   83 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  39 :   83 objets, 0.66 s (propagation 0.12 + focus 0.20 + mailles 0.06 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  40 :   83 objets, 0.67 s (propagation 0.12 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  41 :   87 objets, 0.67 s (propagation 0.11 + focus 0.18 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  42 :   84 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  43 :   83 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  44 :   85 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  45 :   85 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  46 :   81 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  47 :   84 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  48 :   87 objets, 0.67 s (propagation 0.13 + focus 0.16 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  49 :   88 objets, 0.67 s (propagation 0.14 + focus 0.16 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  50 :   86 objets, 0.66 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  51 :   83 objets, 0.67 s (propagation 0.11 + focus 0.18 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  52 :   88 objets, 0.66 s (propagation 0.13 + focus 0.16 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  53 :   85 objets, 0.66 s (propagation 0.13 + focus 0.15 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  54 :   82 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  55 :   85 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  56 :   82 objets, 0.68 s (propagation 0.13 + focus 0.22 + mailles 0.04 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  57 :   82 objets, 0.67 s (propagation 0.14 + focus 0.18 + mailles 0.07 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  58 :   80 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  59 :   83 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  60 :   85 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  61 :   85 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  62 :   83 objets, 0.66 s (propagation 0.13 + focus 0.15 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  63 :   87 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  64 :   84 objets, 0.67 s (propagation 0.14 + focus 0.21 + mailles 0.04 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  65 :   84 objets, 0.67 s (propagation 0.13 + focus 0.16 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  66 :   85 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  67 :   82 objets, 0.67 s (propagation 0.11 + focus 0.18 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  68 :   82 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  69 :   85 objets, 0.67 s (propagation 0.13 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  70 :   83 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  71 :   84 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  72 :   88 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  73 :   84 objets, 0.67 s (propagation 0.13 + focus 0.16 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  74 :   83 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  75 :   85 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  76 :   83 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  77 :   86 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  78 :   85 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  79 :   87 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  80 :   86 objets, 0.68 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  81 :   85 objets, 0.66 s (propagation 0.13 + focus 0.18 + mailles 0.07 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  82 :   87 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  83 :   86 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  84 :   87 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.12 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  85 :   87 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  86 :   89 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  87 :   85 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  88 :   84 objets, 0.67 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  89 :   88 objets, 0.73 s (propagation 0.18 + focus 0.23 + mailles 0.04 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  90 :   87 objets, 0.67 s (propagation 0.15 + focus 0.17 + mailles 0.07 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  91 :   88 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  92 :   86 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  93 :   88 objets, 0.67 s (propagation 0.11 + focus 0.17 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  94 :   92 objets, 0.67 s (propagation 0.13 + focus 0.17 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  95 :   90 objets, 0.67 s (propagation 0.12 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  96 :   89 objets, 0.66 s (propagation 0.11 + focus 0.16 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  97 :   87 objets, 0.67 s (propagation 0.12 + focus 0.19 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  98 :   91 objets, 0.66 s (propagation 0.12 + focus 0.16 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  99 :   94 objets, 0.67 s (propagation 0.13 + focus 0.17 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme 100 :   83 objets, 0.67 s (propagation 0.12 + focus 0.17 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+
+100 hologrammes traites, resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N100\locate.csv.en_cours
+Localization saved: C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N100\locate.csv
+trackpy.linking.linking.link_iter:  Frame 2: 91 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 3: 90 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 4: 88 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 5: 91 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 6: 91 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 7: 88 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 8: 89 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 9: 89 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 10: 89 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 11: 84 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 12: 89 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 13: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 14: 84 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 15: 88 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 16: 91 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 17: 86 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 18: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 19: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 20: 89 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 21: 90 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 22: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 23: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 24: 90 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 25: 88 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 26: 90 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 27: 90 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 28: 90 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 29: 91 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 30: 90 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 31: 90 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 32: 84 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 33: 82 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 34: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 35: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 36: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 37: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 38: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 39: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 40: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 41: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 42: 84 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 43: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 44: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 45: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 46: 81 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 47: 84 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 48: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 49: 88 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 50: 86 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 51: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 52: 88 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 53: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 54: 82 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 55: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 56: 82 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 57: 82 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 58: 80 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 59: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 60: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 61: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 62: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 63: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 64: 84 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 65: 84 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 66: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 67: 82 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 68: 82 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 69: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 70: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 71: 84 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 72: 88 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 73: 84 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 74: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 75: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 76: 83 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 77: 86 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 78: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 79: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 80: 86 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 81: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 82: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 83: 86 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 84: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 85: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 86: 89 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 87: 85 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 88: 84 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 89: 88 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 90: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 91: 88 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 92: 86 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 93: 88 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 94: 92 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 95: 90 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 96: 89 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 97: 87 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 98: 91 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 99: 94 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 100: 83 trajectories present.
+Link: 8630/8630 detections assigned, 273 trajectories
+Trajectories saved: C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N100\tracks.csv
+== LINK_SIMU_STAT_N100 ==
+trajectoires 102 dont 15 nageuses (15%); points de nage 13%
+bacteries par image 82 ; concentration 2.5e+07 /mL
+Z nageuses p5/p50/p95 7.47 34.9 94 ; non-nageuses 3.75 32.5 95.6
+vitesse par trajectoire p10/p50/p90 0.969 1.12 1.2 um/image ; CV le long 0.203 ; correlation 3 images
+D_r 0.0178 rad2/image (persistance 28 images) ; angle par image p50/p90 2.78 6.87 deg
+virages: 16 ; 1 tous les 67 images de nage ; angle p25/p50/p75 105 142 166 ; demi-tours 44% ; vitesse min/avant 0.232
+rectitude 10/25/50 images: 0.995 0.984 0.9
+elevation du deplacement par distance a la paroi: 0-5 um 29; 5-10 um 38; 10-20 um 43; 20-35 um 34; 35-60 um 43
+non-nageuses: D_xy 0.00752 D_z 0.00881 um2/image ; sigma_xy 0.0639 sigma_z 0.131 um ; kurtosis pas z 21.8
+C:\Program Files\Python310\python.exe C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\holotracker_cli.py --dataset C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\HOLOGRAM_DATA\SIMULATION\SIMU FILM STATISTIQUE\SIMU_STAT_N200 --output-dir C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N200 --z-start 30.0 --window 9 --high-pass 15 --focus TENEGRAD --mad 14.99 --low-pass 244 --search-range 5 --memory 3 --min-length 0
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+C:\Program Files\Python310\lib\site-packages\cupyx\jit\_interface.py:171: FutureWarning: cupyx.jit.rawkernel is experimental. The interface can change in the future.
+  cupy._util.experimental('cupyx.jit.rawkernel')
+Locate: C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\code_locate\script_localisation_pipeline_local_MAD_CCL.py
+# --------------------------------------------------------------- holotracker_cli.py
+path = 'C:\\TRAVAIL\\RepositoriesGithub\\HOLOTRACKER\\HOLOGRAM_DATA\\SIMULATION\\SIMU FILM STATISTIQUE\\SIMU_STAT_N200'
+distance_ini = 2.9999999999999997e-05
+filtre_passe_bas = 244.0
+type_focus = Focus_type.TENEGRAD
+nb_StdVar_threshold = 14.99
+result_filename = 'C:\\TRAVAIL\\RepositoriesGithub\\HOLOTRACKER\\report_meilleurs_reglages\\trajectoires\\N200\\locate.csv.en_cours'
+
+
+hologramme   1 :  184 objets, 1.06 s (propagation 0.38 + focus 0.25 + mailles 0.13 + seuil interpole et CCL 0.24 + barycentres 0.04)
+hologramme   2 :  187 objets, 0.63 s (propagation 0.13 + focus 0.11 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme   3 :  191 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme   4 :  189 objets, 0.63 s (propagation 0.13 + focus 0.12 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme   5 :  197 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme   6 :  190 objets, 0.63 s (propagation 0.11 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme   7 :  193 objets, 0.63 s (propagation 0.11 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme   8 :  192 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme   9 :  197 objets, 0.63 s (propagation 0.13 + focus 0.12 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  10 :  193 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  11 :  190 objets, 0.63 s (propagation 0.12 + focus 0.12 + mailles 0.11 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  12 :  187 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  13 :  182 objets, 0.63 s (propagation 0.11 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  14 :  188 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  15 :  188 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  16 :  184 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  17 :  186 objets, 0.64 s (propagation 0.14 + focus 0.13 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  18 :  184 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  19 :  181 objets, 0.63 s (propagation 0.12 + focus 0.14 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  20 :  172 objets, 0.64 s (propagation 0.13 + focus 0.14 + mailles 0.07 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  21 :  178 objets, 0.65 s (propagation 0.15 + focus 0.11 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  22 :  176 objets, 0.63 s (propagation 0.12 + focus 0.14 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  23 :  175 objets, 0.63 s (propagation 0.13 + focus 0.12 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  24 :  172 objets, 0.63 s (propagation 0.11 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  25 :  173 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  26 :  179 objets, 0.64 s (propagation 0.11 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  27 :  184 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  28 :  185 objets, 0.64 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  29 :  186 objets, 0.64 s (propagation 0.14 + focus 0.11 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  30 :  186 objets, 0.63 s (propagation 0.13 + focus 0.12 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  31 :  195 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  32 :  183 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  33 :  181 objets, 0.64 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  34 :  183 objets, 0.63 s (propagation 0.12 + focus 0.14 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  35 :  175 objets, 0.64 s (propagation 0.13 + focus 0.13 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  36 :  178 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  37 :  181 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  38 :  173 objets, 0.64 s (propagation 0.15 + focus 0.11 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  39 :  179 objets, 0.64 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  40 :  180 objets, 0.64 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  41 :  176 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  42 :  179 objets, 0.64 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  43 :  173 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  44 :  183 objets, 0.63 s (propagation 0.12 + focus 0.12 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  45 :  185 objets, 0.64 s (propagation 0.12 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  46 :  181 objets, 0.64 s (propagation 0.13 + focus 0.12 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  47 :  177 objets, 0.63 s (propagation 0.13 + focus 0.12 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  48 :  174 objets, 0.64 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  49 :  176 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  50 :  183 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  51 :  188 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  52 :  184 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  53 :  185 objets, 0.64 s (propagation 0.14 + focus 0.11 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  54 :  180 objets, 0.63 s (propagation 0.11 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  55 :  180 objets, 0.63 s (propagation 0.14 + focus 0.15 + mailles 0.06 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  56 :  180 objets, 0.64 s (propagation 0.16 + focus 0.10 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  57 :  176 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  58 :  182 objets, 0.63 s (propagation 0.11 + focus 0.15 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  59 :  177 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  60 :  185 objets, 0.63 s (propagation 0.11 + focus 0.15 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  61 :  186 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  62 :  182 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  63 :  177 objets, 0.66 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.05)
+hologramme  64 :  182 objets, 0.63 s (propagation 0.13 + focus 0.12 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  65 :  184 objets, 0.64 s (propagation 0.13 + focus 0.12 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  66 :  183 objets, 0.64 s (propagation 0.14 + focus 0.11 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  67 :  188 objets, 0.63 s (propagation 0.11 + focus 0.15 + mailles 0.09 + seuil interpole et CCL 0.24 + barycentres 0.03)
+hologramme  68 :  183 objets, 0.64 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  69 :  180 objets, 0.63 s (propagation 0.11 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  70 :  183 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  71 :  185 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  72 :  183 objets, 0.63 s (propagation 0.11 + focus 0.15 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  73 :  178 objets, 0.64 s (propagation 0.13 + focus 0.13 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  74 :  183 objets, 0.63 s (propagation 0.13 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  75 :  177 objets, 0.63 s (propagation 0.12 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  76 :  185 objets, 0.63 s (propagation 0.11 + focus 0.15 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  77 :  181 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  78 :  181 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  79 :  183 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  80 :  184 objets, 0.64 s (propagation 0.12 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.04)
+hologramme  81 :  185 objets, 0.64 s (propagation 0.14 + focus 0.14 + mailles 0.08 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  82 :  190 objets, 0.63 s (propagation 0.11 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  83 :  188 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  84 :  186 objets, 0.64 s (propagation 0.13 + focus 0.12 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  85 :  185 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  86 :  185 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  87 :  188 objets, 0.64 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  88 :  188 objets, 0.63 s (propagation 0.11 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  89 :  185 objets, 0.64 s (propagation 0.12 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  90 :  182 objets, 0.64 s (propagation 0.14 + focus 0.12 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  91 :  181 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  92 :  187 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  93 :  187 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  94 :  191 objets, 0.63 s (propagation 0.11 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  95 :  191 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  96 :  189 objets, 0.63 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  97 :  188 objets, 0.63 s (propagation 0.11 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  98 :  188 objets, 0.64 s (propagation 0.11 + focus 0.15 + mailles 0.09 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme  99 :  188 objets, 0.63 s (propagation 0.12 + focus 0.13 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+hologramme 100 :  185 objets, 0.64 s (propagation 0.11 + focus 0.14 + mailles 0.10 + seuil interpole et CCL 0.25 + barycentres 0.03)
+
+100 hologrammes traites, resultats dans C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N200\locate.csv.en_cours
+Localization saved: C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N200\locate.csv
+trackpy.linking.linking.link_iter:  Frame 2: 187 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 3: 191 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 4: 189 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 5: 197 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 6: 190 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 7: 193 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 8: 192 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 9: 197 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 10: 193 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 11: 190 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 12: 187 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 13: 182 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 14: 188 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 15: 188 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 16: 184 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 17: 186 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 18: 184 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 19: 181 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 20: 172 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 21: 178 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 22: 176 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 23: 175 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 24: 172 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 25: 173 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 26: 179 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 27: 184 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 28: 185 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 29: 186 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 30: 186 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 31: 195 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 32: 183 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 33: 181 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 34: 183 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 35: 175 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 36: 178 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 37: 181 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 38: 173 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 39: 179 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 40: 180 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 41: 176 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 42: 179 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 43: 173 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 44: 183 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 45: 185 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 46: 181 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 47: 177 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 48: 174 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 49: 176 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 50: 183 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 51: 188 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 52: 184 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 53: 185 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 54: 180 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 55: 180 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 56: 180 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 57: 176 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 58: 182 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 59: 177 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 60: 185 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 61: 186 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 62: 182 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 63: 177 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 64: 182 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 65: 184 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 66: 183 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 67: 188 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 68: 183 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 69: 180 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 70: 183 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 71: 185 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 72: 183 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 73: 178 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 74: 183 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 75: 177 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 76: 185 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 77: 181 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 78: 181 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 79: 183 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 80: 184 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 81: 185 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 82: 190 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 83: 188 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 84: 186 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 85: 185 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 86: 185 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 87: 188 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 88: 188 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 89: 185 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 90: 182 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 91: 181 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 92: 187 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 93: 187 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 94: 191 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 95: 191 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 96: 189 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 97: 188 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 98: 188 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 99: 188 trajectories present.
+trackpy.linking.linking.link_iter:  Frame 100: 185 trajectories present.
+Link: 18346/18346 detections assigned, 529 trajectories
+Trajectories saved: C:\TRAVAIL\RepositoriesGithub\HOLOTRACKER\report_meilleurs_reglages\trajectoires\N200\tracks.csv
+== LINK_SIMU_STAT_N200 ==
+trajectoires 214 dont 32 nageuses (15%); points de nage 14%
+bacteries par image 175 ; concentration 5.2e+07 /mL
+Z nageuses p5/p50/p95 12 72.5 102 ; non-nageuses 3.82 33.3 86.9
+vitesse par trajectoire p10/p50/p90 0.671 0.941 1.08 um/image ; CV le long 0.227 ; correlation 3 images
+D_r 0.0162 rad2/image (persistance 31 images) ; angle par image p50/p90 3.88 12.7 deg
+virages: 46 ; 1 tous les 52 images de nage ; angle p25/p50/p75 121 147 165 ; demi-tours 43% ; vitesse min/avant 0.284
+rectitude 10/25/50 images: 0.992 0.978 0.69
+elevation du deplacement par distance a la paroi: 0-5 um 31; 5-10 um 37; 10-20 um 27; 20-35 um 26; 35-60 um 36
+non-nageuses: D_xy 0.00705 D_z 0.00855 um2/image ; sigma_xy 0.0583 sigma_z 0.139 um ; kurtosis pas z 14.9
+                                            0                1         2
+N                                          50              100       200
+focus                         SUM_OF_GRADIENT  SUM_OF_GRADIENT  TENEGRAD
+passe_bas                                   0                0       244
+K                                       32.29             41.7     14.99
+precision                                0.97            0.987     0.991
+rappel                                  0.985             0.96     0.946
+f1                                      0.977            0.973     0.968
+erreur_xy_um                            0.145            0.118     0.148
+erreur_z_um                             0.206            0.242     0.258
+biais_z_um                             -0.043           -0.047     -0.03
+trajectoires_link                         199              273       529
+trajectoires_link_20                       57              102       214
+purete_mediane                            1.0              1.0       1.0
+part_pures_95                             1.0             0.99     0.977
+nageuses_bacteries                         11               15        31
+nageuses_couverture                       1.0              1.0       1.0
+nageuses_suivies_80                       1.0            0.733     0.935
+nageuses_fragments_moyen                1.091            1.133     1.161
+nageuses_echanges_moyen                 0.182              0.4     0.194
+non_nageuses_bacteries                     45               84       177
+non_nageuses_couverture                   1.0              1.0      0.99
+non_nageuses_suivies_80                 0.867            0.714     0.684
+non_nageuses_fragments_moyen            1.178            1.429     1.463
+non_nageuses_echanges_moyen             0.733            1.071      1.04
+                           0        1        2        3       4        5
+N                         50       50      100      100     200      200
+source                verite     Link   verite     Link  verite     Link
+trajectoires              59       57      101      102     211      214
+nageuses                  14       11       17       15      32       32
+vitesse_mediane       0.9628   0.9609   1.1104    1.119  0.9598   0.9408
+cv_vitesse             0.198   0.2118   0.2031   0.2033  0.2187   0.2266
+D_r                   0.0064   0.0066   0.0165   0.0178  0.0156   0.0162
+angle_par_image_p50    2.332   2.8695   2.2147   2.7832  2.2071   3.8803
+virages                   10        9       16       16      40       46
+intervalle_virages      76.4  83.7778  70.5625   66.625  61.075  52.1304
+rectitude_25          0.9803    0.979   0.9872   0.9837  0.9864   0.9784
+D_xy_non_nageuses     0.0066   0.0065   0.0068   0.0075  0.0069   0.0071
+D_z_non_nageuses      0.0072   0.0068   0.0068   0.0088  0.0073   0.0086
+sigma_z_non_nageuses     0.0   0.1206   0.0191   0.1308  0.0232   0.1391
+kurtosis_pas_z        4.8822  17.4777  10.2218  21.8055  5.2925  14.8572

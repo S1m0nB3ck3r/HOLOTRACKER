@@ -37,6 +37,7 @@ statistiques/: trajectoires_LINK_SIMU_STAT_N<N>.csv et leur dossier de statistiq
 Usage:
     python report_meilleurs_reglages/analyse_trajectoires.py
     python report_meilleurs_reglages/analyse_trajectoires.py --sans-calcul   (relit locate/tracks)
+    python report_meilleurs_reglages/analyse_trajectoires.py --fond-reel     (jeu au fond reel)
 
 Author: Simon BECKER
 License: GNU General Public License v3.0
@@ -198,7 +199,16 @@ def resume_dynamique(source):
 def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n\n")[1])
     parser.add_argument("--sans-calcul", action="store_true", help="relit les tracks.csv deja calcules")
+    parser.add_argument("--fond-reel", action="store_true",
+                        help="films SIMU FILM STATISTIQUE FOND REEL (meme verite terrain, fond reel, bruit 0,011, "
+                             "pupille NA 0,9), sorties dans trajectoires_fond_reel/")
     a = parser.parse_args()
+    global FILMS, SORTIE
+    prefixe = "LINK_"
+    if a.fond_reel:
+        FILMS = FILMS + " FOND REEL"
+        SORTIE = SORTIE + "_fond_reel"
+        prefixe = "LINK_FOND_REEL_"
     meilleur = pd.read_csv(os.path.join(ICI, "meilleur_par_N.csv"))
     meilleur = meilleur[meilleur.jeu == "bacteries"]
 
@@ -230,7 +240,7 @@ def main():
         lignes_suivi.append(ligne)
 
         # dynamique: Link contre verite terrain
-        source = "LINK_SIMU_STAT_N{:03d}".format(n)
+        source = prefixe + "SIMU_STAT_N{:03d}".format(n)
         t = trajectoires_pour_statistiques(tracks, verite, source)
         t.to_csv(os.path.join(STATS, "trajectoires_{}.csv".format(source)), index=False)
         subprocess.run([sys.executable, os.path.join(RACINE, "report_bacteria_dynamics",
